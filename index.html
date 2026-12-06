@@ -180,14 +180,9 @@ a{color:#F4F2EC}a:hover{color:#C6A46A}
 .ex *{box-sizing:border-box}
 #expertise .grid{display:none}
 @media (min-width:761px){
-  /* four cards stand still in one row; the scroll raises them one after another */
-  #ex-track{left:calc(7.8472 * var(--u));width:calc(84.3 * var(--u));transform:none !important}
-  #expertise .pn{width:calc(21.075 * var(--u));height:calc(30.6 * var(--u));transition:none}
-  #expertise .ph{height:44%}
-  #expertise .pn:nth-child(3) .tt{white-space:normal}
-  #expertise .pn:nth-child(odd) .tx{padding-left:calc(2.4 * var(--u))}
-  #expertise .pn:nth-child(even) .tx{padding-right:calc(2.4 * var(--u))}
-  #expertise .ds{max-width:none}
+  /* original card size; the scroll raises the cards one after another */
+  #ex-track{left:calc(7.8472 * var(--u))}
+  #expertise .pn{transition:none}
 }
 .stage{--u:min(1cqw, calc(100vh / 56.25));position:sticky;top:0;left:0;width:100%;height:min(56.25cqw, 100vh);overflow:hidden}
 .grid{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
@@ -897,7 +892,7 @@ body{background:#1E332E}
         </a>
         <span class="nm" aria-hidden="true"><span id="ex-n0">01</span></span>
       </article>
-      <article class="pn" id="ex-c1" style="left: calc(21.075 * var(--u)); top: calc(22.917 * var(--u))">
+      <article class="pn" id="ex-c1" style="left: calc(29.167 * var(--u)); top: calc(22.917 * var(--u))">
         <a class="fr" href="#contact" aria-label="Maintenance And Operations" style="border-radius: 0 calc(10.792 * var(--u)) calc(10.792 * var(--u)) 0">
           <span class="ph"><span class="zm"><img id="ex-i1" src="assets/7baad713a3.jpg" alt="Engineering sculpture of steel pipes, valves and a pump on a stone plinth"></span></span>
           <span class="tx">
@@ -908,7 +903,7 @@ body{background:#1E332E}
         </a>
         <span class="nm" aria-hidden="true"><span id="ex-n1">02</span></span>
       </article>
-      <article class="pn" id="ex-c2" style="left: calc(42.150 * var(--u)); top: calc(16.667 * var(--u))">
+      <article class="pn" id="ex-c2" style="left: calc(58.333 * var(--u)); top: calc(16.667 * var(--u))">
         <a class="fr" href="#contact" aria-label="Financial Management And Control" style="border-radius: calc(10.792 * var(--u)) 0 0 calc(10.792 * var(--u))">
           <span class="ph"><span class="zm"><img id="ex-i2" src="assets/19de4259ca.jpg" alt="Balanced sculpture of a glass cube and a steel sphere on a stone fulcrum"></span></span>
           <span class="tx">
@@ -919,7 +914,7 @@ body{background:#1E332E}
         </a>
         <span class="nm" aria-hidden="true"><span id="ex-n2">03</span></span>
       </article>
-      <article class="pn" id="ex-c3" style="left: calc(63.225 * var(--u)); top: calc(22.917 * var(--u))">
+      <article class="pn" id="ex-c3" style="left: calc(87.500 * var(--u)); top: calc(22.917 * var(--u))">
         <a class="fr" href="#contact" aria-label="Single Point Of Contact" style="border-radius: 0 calc(10.792 * var(--u)) calc(10.792 * var(--u)) 0">
           <span class="ph"><span class="zm"><img id="ex-i3" src="assets/ex-keys.jpg" alt="Brass master key ring holding many keys on a travertine plinth, beside a stone seal"></span></span>
           <span class="tx">
@@ -1276,9 +1271,13 @@ class Component extends DCLogic {
     if (!this.shown && r.top < vh * .75) { this.shown = true; stage.classList.add('in'); }
     const room = Math.max(1, r.height - hs);
     const off = Math.min(room, Math.max(0, -r.top));
-    // nothing travels: card 1, 2, 3 and 4 rise in turn, each in its own slice of the pinned scroll; then all four rest
+    // card 1, 2, 3 and 4 rise in turn, each in its own slice of the pinned scroll; then all four rest.
+    // At their original size the four cards are wider than the screen, so while card 4 rises the row
+    // slides left just enough to bring it fully in.
     const q = off / room;
-    track.style.transform = '';
+    const e4 = 1 - Math.pow(1 - Math.min(1, Math.max(0, (q - .64) / .18)), 3);
+    const travel = Math.max(0, 7.8472 * u + 116.6667 * u - (w - 2.5 * u));
+    track.style.transform = 'translate3d(' + (-travel * e4).toFixed(1) + 'px,0,0)';
     const bar = document.getElementById('ex-prog');
     if (bar) bar.style.transform = 'scaleX(' + Math.min(1, q / .84).toFixed(4) + ')';
     for (let i = 0; i < 4; i++) {
