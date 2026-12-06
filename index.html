@@ -405,6 +405,19 @@ body{background:#15241F}
   .pjcat-n{font-size:2.8vw} .pjcat-t{font-size:8.4vw} .pjcat-m{margin-top:2.4vw;font-size:2.6vw} .pjcat-p{margin-top:4.4vw;padding:2.6vw 5vw 2.6vw 4vw;font-size:2.6vw;gap:2vw}
 }
 @media (prefers-reduced-motion: reduce){ .pjcat{transition:none} .pjcat > img{transition:none} }
+/* project cards: rounded corners, stronger type, two-line titles */
+.pjcat{border-radius:calc(1.6 * var(--u));isolation:isolate}
+.pjcat::after{border-radius:calc(.9 * var(--u))}
+.pjcat::before{background:linear-gradient(180deg,rgba(10,20,17,.5) 0%,rgba(10,20,17,.08) 22%,rgba(10,20,17,.1) 36%,rgba(10,20,17,.78) 62%,rgba(10,20,17,.96) 100%)}
+.pjcat-n,.pjcat-b{text-shadow:0 2px 6px rgba(6,12,10,.55),0 6px 28px rgba(6,12,10,.65)}
+.pjcat-t{font-size:calc(3.3 * var(--u));line-height:1.02}
+.pjcat-t em{display:block}
+.pjcat-m{color:#F4F1EA;opacity:.95}
+.pjcat-p{background:rgba(10,20,17,.38);border-color:rgba(244,241,234,.9);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);text-shadow:none}
+@media (max-width:760px){
+  .pjcat{border-radius:4vw} .pjcat::after{border-radius:2.4vw}
+  .pjcat-t{font-size:9vw}
+}
 /* ---- Financial ---- */
 
 @font-face{font-family:"NewFont";src:url("assets/6c84735001.otf") format("opentype");font-weight:400;font-display:swap}
