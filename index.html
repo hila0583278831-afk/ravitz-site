@@ -266,7 +266,7 @@ body{margin:0}
 }
 
 body{background:#1E332E}
-.pj{aspect-ratio:1440 / 5670;overflow:clip;background:#1E332E;color:#EFEBE3}
+.pj{aspect-ratio:1440 / 4018;overflow:clip;background:#1E332E;color:#EFEBE3}
 .pjs{--u:min(1cqw, calc(100vh / 56.25));position:sticky;top:0;width:100%;height:min(56.25cqw, 100vh);overflow:hidden;background:#1E332E}
 .cv{position:absolute;top:0;left:calc(50% - 50 * var(--u));width:calc(100 * var(--u));height:calc(56.25 * var(--u))}
 .outer{position:absolute;inset:0;background:#1E332E}
@@ -377,6 +377,34 @@ body{background:#15241F}
   .lab,.ptn{font-size:3vw} .h2{font-size:9vw !important} .ptt{font-size:6vw;white-space:normal} .ptd,.para{font-size:4.2vw !important}
 }
 
+/* inside the dot: the projects split into two areas, side by side */
+#projects .pjpan,#projects .pjbar{display:none !important}
+.pjcats{position:absolute;left:calc(50% - 50 * var(--u) + 7.8472 * var(--u));right:calc(50% - 50 * var(--u) + 7.8472 * var(--u));top:calc(7.4 * var(--u));bottom:calc(5.2 * var(--u));display:grid;grid-template-columns:1fr 1fr;gap:calc(2.4 * var(--u))}
+.pjcat{all:unset;box-sizing:border-box;position:relative;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;cursor:pointer;color:#F4F1EA;padding:calc(2.2 * var(--u)) calc(2.6 * var(--u));background:#1E332E;opacity:0;transform:translateY(calc(3 * var(--u)));transition:opacity .8s ease,transform 1.1s cubic-bezier(.2,.8,.2,1)}
+.pjcat + .pjcat{transition-delay:.15s}
+.inner:not([inert]) .pjcat{opacity:1;transform:none}
+.pjcat > img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.02);transition:transform 1.6s cubic-bezier(.2,.8,.2,1)}
+.pjcat::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,26,22,.45) 0%,rgba(14,26,22,.05) 24%,rgba(14,26,22,.08) 40%,rgba(14,26,22,.72) 70%,rgba(14,26,22,.92) 100%);pointer-events:none}
+.pjcat::after{content:"";position:absolute;inset:calc(1 * var(--u));border:1px solid rgba(198,164,106,.55);pointer-events:none;transition:inset .8s cubic-bezier(.2,.8,.2,1),border-color .5s}
+.pjcat:hover > img{transform:scale(1.07)}
+.pjcat:hover::after{inset:calc(.7 * var(--u));border-color:rgba(198,164,106,.9)}
+.pjcat:focus-visible{outline:2px solid #C6A46A;outline-offset:4px}
+.pjcat-n,.pjcat-b{position:relative;z-index:1;text-shadow:0 2px 18px rgba(8,16,13,.55)}
+.pjcat-n{font-size:calc(.9 * var(--u));letter-spacing:.26em;color:#E2C48F}
+.pjcat-n i{font-style:normal;color:rgba(244,241,234,.6)}
+.pjcat-t{display:block;margin:0;font-family:"TelAviv Brutalist Regular",sans-serif;font-weight:400;font-size:calc(3 * var(--u));line-height:1;letter-spacing:.01em;color:#F4F1EA}
+.pjcat-t em{font-style:normal;color:#E2C48F}
+.pjcat-m{display:block;margin-top:calc(.9 * var(--u));font-size:calc(.78 * var(--u));letter-spacing:.24em;color:rgba(244,241,234,.82)}
+.pjcat-p{display:inline-flex;align-items:center;gap:calc(.8 * var(--u));margin-top:calc(1.8 * var(--u));padding:calc(.9 * var(--u)) calc(2 * var(--u)) calc(.9 * var(--u)) calc(1.5 * var(--u));border:1px solid rgba(244,241,234,.75);border-radius:0 999px 999px 0;font-size:calc(.74 * var(--u));letter-spacing:.2em;transition:background .4s,color .4s,border-color .4s}
+.pjcat:hover .pjcat-p{background:#C6A46A;border-color:#C6A46A;color:#14231E}
+@media (max-width:760px){
+  .pjst{height:auto !important}
+  .pjcats{position:relative;left:auto;right:auto;top:auto;bottom:auto;display:flex;flex-direction:column;gap:5vw;padding:0 6vw}
+  .pjcat{height:112vw;padding:6vw;opacity:1;transform:none}
+  .pjcat::after{inset:3vw}
+  .pjcat-n{font-size:2.8vw} .pjcat-t{font-size:8.4vw} .pjcat-m{margin-top:2.4vw;font-size:2.6vw} .pjcat-p{margin-top:4.4vw;padding:2.6vw 5vw 2.6vw 4vw;font-size:2.6vw;gap:2vw}
+}
+@media (prefers-reduced-motion: reduce){ .pjcat{transition:none} .pjcat > img{transition:none} }
 /* ---- Financial ---- */
 
 @font-face{font-family:"NewFont";src:url("assets/6c84735001.otf") format("opentype");font-weight:400;font-display:swap}
@@ -880,7 +908,7 @@ body{background:#1E332E}
   </div>
 </section>
 </div></div>
-  <div class="dcw" style="aspect-ratio: 1440 / 5670"><div class="dcs" data-sec="Projects">
+  <div class="dcw" style="aspect-ratio: 1440 / 4018"><div class="dcs" data-sec="Projects">
 <section class="sx pj" id="projects" aria-labelledby="pj-h">
   <div class="pjs" id="pj-stg">
     <div class="outer" id="pj-outer">
@@ -901,6 +929,10 @@ body{background:#1E332E}
       <div class="cv"><svg class="grid" aria-hidden="true" viewBox="0 0 1440 810" preserveAspectRatio="none"><g stroke="#1E332E" stroke-opacity="0.09" stroke-width="1" fill="none" vector-effect="non-scaling-stroke"><path d="M180 0 V810"></path><path d="M360 0 V810"></path><path d="M540 0 V810"></path><path d="M720 0 V810"></path><path d="M900 0 V810"></path><path d="M1080 0 V810"></path><path d="M1260 0 V810"></path><path d="M0 162 H140 A40 40 0 0 0 180 122 M140 162 A40 40 0 0 1 180 202 M180 162 H320 A40 40 0 0 0 360 122 M320 162 A40 40 0 0 1 360 202 M360 162 H500 A40 40 0 0 0 540 122 M500 162 A40 40 0 0 1 540 202 M540 162 H680 A40 40 0 0 0 720 122 M680 162 A40 40 0 0 1 720 202 M720 162 H860 A40 40 0 0 0 900 122 M860 162 A40 40 0 0 1 900 202 M900 162 H1040 A40 40 0 0 0 1080 122 M1040 162 A40 40 0 0 1 1080 202 M1080 162 H1220 A40 40 0 0 0 1260 122 M1220 162 A40 40 0 0 1 1260 202 M1260 162 H1440"></path><path d="M0 324 H140 A40 40 0 0 0 180 284 M140 324 A40 40 0 0 1 180 364 M180 324 H320 A40 40 0 0 0 360 284 M320 324 A40 40 0 0 1 360 364 M360 324 H500 A40 40 0 0 0 540 284 M500 324 A40 40 0 0 1 540 364 M540 324 H680 A40 40 0 0 0 720 284 M680 324 A40 40 0 0 1 720 364 M720 324 H860 A40 40 0 0 0 900 284 M860 324 A40 40 0 0 1 900 364 M900 324 H1040 A40 40 0 0 0 1080 284 M1040 324 A40 40 0 0 1 1080 364 M1080 324 H1220 A40 40 0 0 0 1260 284 M1220 324 A40 40 0 0 1 1260 364 M1260 324 H1440"></path><path d="M0 486 H140 A40 40 0 0 0 180 446 M140 486 A40 40 0 0 1 180 526 M180 486 H320 A40 40 0 0 0 360 446 M320 486 A40 40 0 0 1 360 526 M360 486 H500 A40 40 0 0 0 540 446 M500 486 A40 40 0 0 1 540 526 M540 486 H680 A40 40 0 0 0 720 446 M680 486 A40 40 0 0 1 720 526 M720 486 H860 A40 40 0 0 0 900 446 M860 486 A40 40 0 0 1 900 526 M900 486 H1040 A40 40 0 0 0 1080 446 M1040 486 A40 40 0 0 1 1080 526 M1080 486 H1220 A40 40 0 0 0 1260 446 M1220 486 A40 40 0 0 1 1260 526 M1260 486 H1440"></path><path d="M0 648 H140 A40 40 0 0 0 180 608 M140 648 A40 40 0 0 1 180 688 M180 648 H320 A40 40 0 0 0 360 608 M320 648 A40 40 0 0 1 360 688 M360 648 H500 A40 40 0 0 0 540 608 M500 648 A40 40 0 0 1 540 688 M540 648 H680 A40 40 0 0 0 720 608 M680 648 A40 40 0 0 1 720 688 M720 648 H860 A40 40 0 0 0 900 608 M860 648 A40 40 0 0 1 900 688 M900 648 H1040 A40 40 0 0 0 1080 608 M1040 648 A40 40 0 0 1 1080 688 M1080 648 H1220 A40 40 0 0 0 1260 608 M1220 648 A40 40 0 0 1 1260 688 M1260 648 H1440"></path></g></svg>
       <span class="ilab">04 — OUR PROJECTS</span></div>
       <div class="pjst"><svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="pjG" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#C2925F"></stop><stop offset=".45" stop-color="#FDE6AA"></stop><stop offset="1" stop-color="#C98F5E"></stop></linearGradient></defs></svg>
+        <div class="pjcats">
+          <button type="button" class="pjcat" data-pj-area="0" aria-haspopup="dialog" aria-controls="pjg"><img src="assets/9f012a7b44.jpg" alt="" loading="lazy" decoding="async"><span class="pjcat-n">01 <i>/ 02</i></span><span class="pjcat-b"><span class="pjcat-t">SPIRIT <em>TOWER</em></span><span class="pjcat-m">JERUSALEM · RESIDENTIAL TOWER</span><span class="pjcat-p">VIEW THE PROJECT <span aria-hidden="true">→</span></span></span></button>
+          <button type="button" class="pjcat" data-pj-area="1" aria-haspopup="dialog" aria-controls="pjg"><img src="assets/e3744a5536.jpg" alt="" loading="lazy" decoding="async"><span class="pjcat-n">02 <i>/ 02</i></span><span class="pjcat-b"><span class="pjcat-t">PRIVATE <em>RESIDENCES</em></span><span class="pjcat-m">THREE PRIVATE APARTMENTS</span><span class="pjcat-p">VIEW THE PROJECT <span aria-hidden="true">→</span></span></span></button>
+        </div>
         <div class="pjpan" id="pj-pan"><div class="pjk" id="pjk0" role="img" aria-label="Spirit Tower"><figure class="pjp pjp0" data-k="0" style="width:calc(9.7222 * var(--u));margin-left:calc(-4.8611 * var(--u))"><img src="assets/462efcde70.jpg" alt="" loading="lazy" decoding="async"></figure><figure class="pjp pjp1" data-k="1" style="width:calc(12.6389 * var(--u));margin-left:calc(-6.3194 * var(--u))"><img src="assets/32d7dc1e7c.jpg" alt="" loading="lazy" decoding="async"></figure><figure class="pjp pjp2" data-k="2" style="width:calc(19.5833 * var(--u));margin-left:calc(-9.7917 * var(--u))"><img src="assets/9f012a7b44.jpg" alt="" loading="lazy" decoding="async"><span class="pjsig" aria-hidden="true"><svg viewBox="-3 -3 527 398"><path d="M11 0 H396 A125 104 0 0 1 400 208 H307 Z"></path><path d="M0 22 V392 H193 V294 L287 223 Z"></path><path d="M213 307 L280 392 H498 L365 228 H313 Z"></path></svg></span></figure><figure class="pjp pjp3" data-k="3" style="width:calc(12.6389 * var(--u));margin-left:calc(-6.3194 * var(--u))"><img src="assets/285d30cba2.jpg" alt="" loading="lazy" decoding="async"></figure><figure class="pjp pjp4" data-k="4" style="width:calc(9.7222 * var(--u));margin-left:calc(-4.8611 * var(--u))"><img src="assets/5ece153839.jpg" alt="" loading="lazy" decoding="async"></figure></div><div class="pjk" id="pjk1" role="img" aria-label="Private Residences"><figure class="pjp pjp0" data-k="0" style="width:calc(9.7222 * var(--u));margin-left:calc(-4.8611 * var(--u))"><img src="assets/41d731b8d6.jpg" alt="" loading="lazy" decoding="async"></figure><figure class="pjp pjp1" data-k="1" style="width:calc(12.6389 * var(--u));margin-left:calc(-6.3194 * var(--u))"><img src="assets/03a466dbc3.jpg" alt="" loading="lazy" decoding="async"></figure><figure class="pjp pjp2" data-k="2" style="width:calc(19.5833 * var(--u));margin-left:calc(-9.7917 * var(--u))"><img src="assets/e3744a5536.jpg" alt="" loading="lazy" decoding="async"><span class="pjsig" aria-hidden="true"><svg viewBox="-3 -3 527 398"><path d="M11 0 H396 A125 104 0 0 1 400 208 H307 Z"></path><path d="M0 22 V392 H193 V294 L287 223 Z"></path><path d="M213 307 L280 392 H498 L365 228 H313 Z"></path></svg></span></figure><figure class="pjp pjp3" data-k="3" style="width:calc(12.6389 * var(--u));margin-left:calc(-6.3194 * var(--u))"><img src="assets/8123896cd7.jpg" alt="" loading="lazy" decoding="async"></figure><figure class="pjp pjp4" data-k="4" style="width:calc(9.7222 * var(--u));margin-left:calc(-4.8611 * var(--u))"><img src="assets/b40ccc2baa.jpg" alt="" loading="lazy" decoding="async"></figure></div></div>
         <div class="pjbar">
           <div class="curs"><div class="cur" id="pjt0"><span class="cn">01 <i>/ 02</i></span><h3 class="cnm"><span class="mk"><span>SPIRIT <em>TOWER</em></span></span></h3><span class="cm">JERUSALEM · RESIDENTIAL TOWER</span></div><div class="cur" id="pjt1"><span class="cn">02 <i>/ 02</i></span><h3 class="cnm"><span class="mk"><span>PRIVATE <em>RESIDENCES</em></span></span></h3><span class="cm">THREE PRIVATE APARTMENTS</span></div></div><span class="sr-only" id="pj-live" aria-live="polite"></span>
@@ -1297,7 +1329,7 @@ class Component extends DCLogic {
       const W = sec.clientWidth, vh = window.innerHeight || 810, r = sec.getBoundingClientRect();
       const u = Math.min(W / 1440, vh / 810), ox = (W - 1440 * u) / 2;
       const room = Math.max(1, r.height - stg.getBoundingClientRect().height);
-      const p = Math.min(room, Math.max(0, -r.top)) / room;
+      const p = Math.min(room, Math.max(0, -r.top)) / room * .66;     // section shortened to 66%: same pace for the word and the dot
       // 1. travel along the word until its full stop sits at the centre
       const pan = ease(seg(p, .05, .36));
       const tx = (720 - DOTX) * pan;
@@ -1643,6 +1675,21 @@ class Component extends DCLogic {
 DC.mount(document.querySelector('[data-sec="Contact"]'), Component);
 })();
 </script>
+<!-- WHATSAPP: always on screen, bottom-right (the accessibility button sits bottom-left) -->
+<style>
+.wafab{position:fixed;right:20px;bottom:calc(20px + env(safe-area-inset-bottom));z-index:955;display:flex;align-items:center;flex-direction:row-reverse;gap:10px;text-decoration:none;font-family:"NewFont",sans-serif;transition:opacity .35s,transform .35s}
+.wafab-i{display:grid;place-items:center;width:56px;height:56px;border-radius:50%;background:#C6A46A;box-shadow:0 10px 28px rgba(8,16,13,.35),inset 0 0 0 1px rgba(255,255,255,.18);transition:transform .35s cubic-bezier(.2,.8,.2,1),background .35s}
+.wafab-i svg{width:28px;height:28px;fill:#15241F}
+.wafab-l{padding:9px 14px;border-radius:999px;background:#1E332E;box-shadow:0 8px 22px rgba(8,16,13,.3),inset 0 0 0 1px rgba(198,164,106,.55);font-size:11px;letter-spacing:.24em;color:#EFEBE3;white-space:nowrap;opacity:0;transform:translateX(8px);pointer-events:none;transition:opacity .35s,transform .45s cubic-bezier(.2,.8,.2,1)}
+.wafab:hover .wafab-i,.wafab:focus-visible .wafab-i{transform:scale(1.08);background:#D4B57D}
+.wafab:hover .wafab-l,.wafab:focus-visible .wafab-l{opacity:1;transform:none}
+.wafab:focus-visible{outline:none}
+.wafab:focus-visible .wafab-i{outline:2px solid #EFEBE3;outline-offset:3px}
+body:has(#rv-menu.is-open) .wafab{opacity:0;pointer-events:none;transform:translateY(10px)}
+@media (max-width:760px){ .wafab{right:16px;bottom:calc(16px + env(safe-area-inset-bottom))} .wafab-i{width:52px;height:52px} .wafab-l{display:none} }
+@media (prefers-reduced-motion: reduce){ .wafab,.wafab-i,.wafab-l{transition:none} }
+</style>
+<a class="wafab" href="https://wa.me/972545054046" target="_blank" rel="noopener" aria-label="Chat on WhatsApp (opens in a new tab)"><span class="wafab-i"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.25-.12-1.47-.72-1.7-.8s-.39-.12-.56.12-.64.8-.78.97-.29.18-.53.06a6.7 6.7 0 0 1-3.35-2.93c-.25-.44.25-.4.72-1.34a.45.45 0 0 0-.02-.43c-.06-.12-.56-1.34-.76-1.84s-.4-.42-.56-.43h-.48a.92.92 0 0 0-.67.31 2.8 2.8 0 0 0-.87 2.08 4.9 4.9 0 0 0 1.02 2.58 11.2 11.2 0 0 0 4.28 3.78c1.6.69 2.22.75 3.02.63a2.57 2.57 0 0 0 1.7-1.2 2.1 2.1 0 0 0 .14-1.2c-.06-.1-.22-.16-.47-.28z"></path></svg></span><span class="wafab-l" aria-hidden="true">WHATSAPP</span></a>
 <!-- PROJECT GALLERY: opens from "View the project" and lets visitors browse each project's photos -->
 <style>
 .pjg{position:fixed;inset:0;z-index:980;display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr) auto;background:rgba(12,22,19,.97);color:#EFEBE3;font-family:"NewFont",sans-serif;opacity:0;visibility:hidden;transition:opacity .45s ease,visibility 0s linear .45s}
@@ -1791,6 +1838,7 @@ DC.mount(document.querySelector('[data-sec="Contact"]'), Component);
     const k = +(document.getElementById('projects') || {}).dataset?.pj || 0;
     open(Math.min(AREAS.length - 1, Math.max(0, k)));
   });
+  document.querySelectorAll('[data-pj-area]').forEach((b) => b.addEventListener('click', () => open(+b.dataset.pjArea)));
   $('pjg-x').onclick = close;
   ['pjg-prev', 'pjg-prev2'].forEach((id) => { const b = $(id); if (b) b.onclick = () => show(ii - 1); });
   ['pjg-next', 'pjg-next2'].forEach((id) => { const b = $(id); if (b) b.onclick = () => show(ii + 1); });
