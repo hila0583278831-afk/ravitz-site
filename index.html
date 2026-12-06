@@ -176,9 +176,19 @@ a{color:#E8E5DE}a:hover{color:#C6A46A}
 @font-face{font-family:"TelAviv Brutalist";src:url("assets/f249efd1f1.ttf") format("truetype");font-weight:700;font-display:block}
 body{margin:0;background:#1E332E}
 a{color:#F4F2EC}a:hover{color:#C6A46A}
-.ex{container-type:inline-size;position:relative;width:100%;aspect-ratio:1440 / 2450;background:#1E332E;font-family:"NewFont",sans-serif;color:#F4F2EC}
+.ex{container-type:inline-size;position:relative;width:100%;aspect-ratio:1440 / 1810;background:#1E332E;font-family:"NewFont",sans-serif;color:#F4F2EC}
 .ex *{box-sizing:border-box}
 #expertise .grid{display:none}
+@media (min-width:761px){
+  /* four cards stand still in one row; the scroll raises them one after another */
+  #ex-track{left:calc(7.8472 * var(--u));width:calc(84.3 * var(--u));transform:none !important}
+  #expertise .pn{width:calc(21.075 * var(--u));height:calc(30.6 * var(--u));transition:none}
+  #expertise .ph{height:44%}
+  #expertise .pn:nth-child(3) .tt{white-space:normal}
+  #expertise .pn:nth-child(odd) .tx{padding-left:calc(2.4 * var(--u))}
+  #expertise .pn:nth-child(even) .tx{padding-right:calc(2.4 * var(--u))}
+  #expertise .ds{max-width:none}
+}
 .stage{--u:min(1cqw, calc(100vh / 56.25));position:sticky;top:0;left:0;width:100%;height:min(56.25cqw, 100vh);overflow:hidden}
 .grid{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 .hd{position:absolute;left:calc(7.6 * var(--u));top:calc(4.2 * var(--u));margin:0;font-family:"TelAviv Brutalist Regular",sans-serif;font-weight:400;font-size:calc(5.6 * var(--u));line-height:1;letter-spacing:.005em;
@@ -869,7 +879,7 @@ body{background:#1E332E}
   </div>
 </section>
 </div></div>
-  <div class="dcw" style="aspect-ratio: 1440 / 2450"><div class="dcs" data-sec="Expertise">
+  <div class="dcw" style="aspect-ratio: 1440 / 1810"><div class="dcs" data-sec="Expertise">
 <section class="ex" id="expertise" aria-labelledby="ex-h">
   <div class="stage" id="ex-stage">
     <svg class="grid" aria-hidden="true" viewBox="0 0 1440 810" preserveAspectRatio="none"><g stroke="#C6A46A" stroke-opacity=".6" stroke-width="1" vector-effect="non-scaling-stroke"><line x1="180" y1="0" x2="180" y2="810"></line><line x1="360" y1="0" x2="360" y2="810"></line><line x1="540" y1="0" x2="540" y2="810"></line><line x1="720" y1="0" x2="720" y2="810"></line><line x1="900" y1="0" x2="900" y2="810"></line><line x1="1080" y1="0" x2="1080" y2="810"></line><line x1="1260" y1="0" x2="1260" y2="810"></line></g></svg>
@@ -887,7 +897,7 @@ body{background:#1E332E}
         </a>
         <span class="nm" aria-hidden="true"><span id="ex-n0">01</span></span>
       </article>
-      <article class="pn" id="ex-c1" style="left: calc(29.167 * var(--u)); top: calc(22.917 * var(--u))">
+      <article class="pn" id="ex-c1" style="left: calc(21.075 * var(--u)); top: calc(22.917 * var(--u))">
         <a class="fr" href="#contact" aria-label="Maintenance And Operations" style="border-radius: 0 calc(10.792 * var(--u)) calc(10.792 * var(--u)) 0">
           <span class="ph"><span class="zm"><img id="ex-i1" src="assets/7baad713a3.jpg" alt="Engineering sculpture of steel pipes, valves and a pump on a stone plinth"></span></span>
           <span class="tx">
@@ -898,7 +908,7 @@ body{background:#1E332E}
         </a>
         <span class="nm" aria-hidden="true"><span id="ex-n1">02</span></span>
       </article>
-      <article class="pn" id="ex-c2" style="left: calc(58.333 * var(--u)); top: calc(16.667 * var(--u))">
+      <article class="pn" id="ex-c2" style="left: calc(42.150 * var(--u)); top: calc(16.667 * var(--u))">
         <a class="fr" href="#contact" aria-label="Financial Management And Control" style="border-radius: calc(10.792 * var(--u)) 0 0 calc(10.792 * var(--u))">
           <span class="ph"><span class="zm"><img id="ex-i2" src="assets/19de4259ca.jpg" alt="Balanced sculpture of a glass cube and a steel sphere on a stone fulcrum"></span></span>
           <span class="tx">
@@ -909,7 +919,7 @@ body{background:#1E332E}
         </a>
         <span class="nm" aria-hidden="true"><span id="ex-n2">03</span></span>
       </article>
-      <article class="pn" id="ex-c3" style="left: calc(87.500 * var(--u)); top: calc(22.917 * var(--u))">
+      <article class="pn" id="ex-c3" style="left: calc(63.225 * var(--u)); top: calc(22.917 * var(--u))">
         <a class="fr" href="#contact" aria-label="Single Point Of Contact" style="border-radius: 0 calc(10.792 * var(--u)) calc(10.792 * var(--u)) 0">
           <span class="ph"><span class="zm"><img id="ex-i3" src="assets/ex-keys.jpg" alt="Brass master key ring holding many keys on a travertine plinth, beside a stone seal"></span></span>
           <span class="tx">
@@ -1255,25 +1265,27 @@ class Component extends DCLogic {
     const stage = document.getElementById('ex-stage');
     const track = document.getElementById('ex-track');
     if (!sec || !stage || !track) return;
-    if (window.innerWidth <= 760) { stage.classList.add('in'); stage.style.transform = ''; track.style.transform = ''; return; }
+    if (window.innerWidth <= 760) {
+      stage.classList.add('in'); stage.style.transform = ''; track.style.transform = '';
+      for (let i = 0; i < 4; i++) { const c = document.getElementById('ex-c' + i); if (c) { c.style.opacity = ''; c.style.transform = ''; } }
+      return;
+    }
     const w = sec.clientWidth, vh = window.innerHeight || 810;
     const u = Math.min(w / 100, vh / 56.25);
     const r = sec.getBoundingClientRect(), hs = stage.getBoundingClientRect().height;
     if (!this.shown && r.top < vh * .75) { this.shown = true; stage.classList.add('in'); }
     const room = Math.max(1, r.height - hs);
     const off = Math.min(room, Math.max(0, -r.top));
-    // the strip travels during the first 72% of the hold (like the PROJECTS word), then card 04 rests on the left
-    const p = Math.min(1, Math.max(0, (off / room - .04) / .68));
-    const startL = 36.1111 * u, trackW = 116.6667 * u;
-    const travel = startL + 3 * 29.1667 * u - 7.8472 * u;      // travel until card 04 lines up with the heading on the left
-    const tx = -travel * p;
-    track.style.transform = 'translate3d(' + tx.toFixed(1) + 'px,0,0)';
+    // nothing travels: card 1, 2, 3 and 4 rise in turn, each in its own slice of the pinned scroll; then all four rest
+    const q = off / room;
+    track.style.transform = '';
     const bar = document.getElementById('ex-prog');
-    if (bar) bar.style.transform = 'scaleX(' + p.toFixed(4) + ')';
+    if (bar) bar.style.transform = 'scaleX(' + Math.min(1, q / .84).toFixed(4) + ')';
     for (let i = 0; i < 4; i++) {
-      const left = startL + i * 29.1667 * u + tx;
-      const v = Math.min(1, Math.max(0, (w - left) / (26 * u)));
+      const v = Math.min(1, Math.max(0, (q - (.04 + i * .2)) / .18));
       const e = 1 - Math.pow(1 - v, 3);
+      const c = document.getElementById('ex-c' + i);
+      if (c) { c.style.opacity = e.toFixed(3); c.style.transform = 'translateY(' + ((1 - e) * 7 * u).toFixed(1) + 'px)'; }
       const n = document.getElementById('ex-n' + i);
       if (n) n.style.transform = 'translateY(' + ((1 - e) * 100).toFixed(2) + '%)';
       const im = document.getElementById('ex-i' + i);
