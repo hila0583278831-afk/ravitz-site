@@ -420,10 +420,9 @@ body{background:#15241F}
   .pjcats:has(.pjcat:hover) .pjcat:not(:hover) .pjcat-b{transform:scale(.8)}
 }
 .pjcat-go{display:inline-block;margin-top:calc(1.3 * var(--u));padding:calc(.75 * var(--u)) calc(1.3 * var(--u));border:1px solid rgba(226,196,143,.85);border-radius:999px;font-size:calc(.82 * var(--u));letter-spacing:.08em;white-space:nowrap;color:#F4F1EA;transition:background .35s,color .35s}
-.pjcat-go.soon{border-color:transparent;padding-left:0;color:rgba(244,241,234,.75)}
 .pjcat-hit{position:absolute;inset:0;z-index:4;border:0;background:none;cursor:pointer;border-radius:inherit}
 .pjcat-hit:focus-visible{outline:3px solid #E2C48F;outline-offset:-6px}
-.pjcat:hover .pjcat-go:not(.soon){background:#C6A46A;color:#14231E}
+.pjcat:hover .pjcat-go{background:#C6A46A;color:#14231E}
 @media (max-width:760px){ .pjcat{height:82vw} .pjcat-go{margin-top:2.6vw;padding:1.8vw 2.8vw;font-size:2.7vw;letter-spacing:.04em} }
 @media (prefers-reduced-motion: reduce){ .pjcat,.pjcat-b{transition:none !important} }
 /* ---- Financial ---- */
@@ -687,13 +686,6 @@ body{background:#1E332E}
 .ktrule{position:absolute;left:7.8472cqw;right:7.8472cqw;top:46.3889cqw;height:1px;background:rgba(239,235,227,.16)}
 .ktwrap{position:absolute;left:7.8472cqw;top:49.4444cqw;width:84.3056cqw;height:13.7406cqw;overflow:hidden}
 .ktlogo{display:block;width:100%;height:auto;transform:translate3d(0,var(--ly,100%),0);will-change:transform}
-.ktft{position:absolute;left:7.8472cqw;right:7.8472cqw;top:65.0000cqw;display:flex;align-items:center;justify-content:center;font-size:.72cqw;letter-spacing:.24em;color:rgba(239,235,227,.5)}
-.ktft nav{display:flex;gap:2.0833cqw}
-.ktft a{color:inherit;text-decoration:none}
-.ktft a:hover{color:#C6A46A}
-.ktwa{color:rgba(239,235,227,.75) !important;display:inline-flex;align-items:center;gap:0.8333cqw;letter-spacing:.24em}
-.ktwa svg{box-sizing:border-box;width:3.0556cqw;height:3.0556cqw;padding:0.6944cqw;border-radius:50%;background:#C6A46A;fill:#15241F;transition:transform .35s}
-.ktwa:hover svg{transform:scale(1.08)}
 @media (prefers-reduced-motion: reduce){.ktlogo{transform:none}}
 @media (max-width:760px){
   .kt{aspect-ratio:auto;box-sizing:border-box;width:100%;padding:16vw 6vw 10vw}
@@ -701,10 +693,9 @@ body{background:#1E332E}
   .ktin > *{position:relative !important;left:auto !important;right:auto !important;top:auto !important;width:auto !important}
   .grid,.spark{display:none}
   .ktl,.ktk{font-size:3vw} .kth{font-size:9vw} .ktp{font-size:4.2vw}
-  .ktph{font-size:6.4vw;gap:3vw} .ktic{width:11vw;height:11vw} .ktem{margin-left:14vw;font-size:3.8vw} .ktf{font-size:2.8vw} .ktwa svg{width:11vw;height:11vw;padding:2.5vw}
+  .ktph{font-size:6.4vw;gap:3vw} .ktic{width:11vw;height:11vw} .ktem{margin-left:14vw;font-size:3.8vw} .ktf{font-size:2.8vw}
   .ktfm{grid-template-columns:1fr;row-gap:6vw} .ktf input,.ktf select{font-size:4.2vw;padding:2vw 0} .ktb{font-size:3vw;padding:4vw 6vw} .ktok{font-size:3.4vw}
   .ktwrap{height:auto;overflow:visible} .ktlogo{transform:none}
-  .ktft{flex-direction:column;gap:3vw;font-size:2.8vw}
   .ktlegal{flex-direction:column;align-items:flex-start;gap:5vw} .ktlegal nav{gap:5vw} .ktlegal .ktlk{font-size:2.8vw} .ktcr span{font-size:2.4vw} .ktcr img{height:5vw}
 }
 
@@ -968,9 +959,9 @@ body{background:#1E332E}
       <div class="pjst"><svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="pjG" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#C2925F"></stop><stop offset=".45" stop-color="#FDE6AA"></stop><stop offset="1" stop-color="#C98F5E"></stop></linearGradient></defs></svg>
         <div class="pjcats">
           <article class="pjcat"><img src="assets/9f012a7b44.jpg" alt="Spirit Tower at dusk" loading="lazy" decoding="async"><span class="pjcat-n" aria-hidden="true">01 <i>/ 04</i></span><div class="pjcat-b"><h3 class="pjcat-t">SPIRIT <em>TOWER</em></h3><span class="pjcat-m">RESIDENTIAL TOWER</span><span class="pjcat-go" aria-hidden="true">TAKE THE TOUR →</span></div><button type="button" class="pjcat-hit" data-tour="spirit" aria-haspopup="dialog" aria-label="Take the tour: Spirit Tower"></button></article>
-          <article class="pjcat"><img src="assets/gallery/res1/04.jpg" alt="Residence I, living room with lit shelves" loading="lazy" decoding="async"><span class="pjcat-n" aria-hidden="true">02 <i>/ 04</i></span><div class="pjcat-b"><h3 class="pjcat-t">RESIDENCE <em>I</em></h3><span class="pjcat-m">PRIVATE RESIDENCE</span><span class="pjcat-go" aria-hidden="true">TAKE THE TOUR →</span></div><button type="button" class="pjcat-hit" data-tour="res1" aria-haspopup="dialog" aria-label="Take the tour: Residence I"></button></article>
-          <article class="pjcat"><img src="assets/gallery/res2/01.jpg" alt="Residence II, bright living room with a curved sofa" loading="lazy" decoding="async"><span class="pjcat-n" aria-hidden="true">03 <i>/ 04</i></span><div class="pjcat-b"><h3 class="pjcat-t">RESIDENCE <em>II</em></h3><span class="pjcat-m">PRIVATE RESIDENCE</span><span class="pjcat-go" aria-hidden="true">TAKE THE TOUR →</span></div><button type="button" class="pjcat-hit" data-tour="res2" aria-haspopup="dialog" aria-label="Take the tour: Residence II"></button></article>
-          <article class="pjcat"><img src="assets/gallery/res3/03.jpg" alt="Residence III, dining area with a large painting" loading="lazy" decoding="async"><span class="pjcat-n" aria-hidden="true">04 <i>/ 04</i></span><div class="pjcat-b"><h3 class="pjcat-t">RESIDENCE <em>III</em></h3><span class="pjcat-m">PRIVATE RESIDENCE</span><span class="pjcat-go soon">COMING SOON</span></div></article>
+          <article class="pjcat"><img src="assets/gallery/res1/04.jpg" alt="Residence 1, living room with lit shelves" loading="lazy" decoding="async"><span class="pjcat-n" aria-hidden="true">02 <i>/ 04</i></span><div class="pjcat-b"><h3 class="pjcat-t">RESIDENCE <em>1</em></h3><span class="pjcat-m">PRIVATE RESIDENCE</span><span class="pjcat-go" aria-hidden="true">TAKE THE TOUR →</span></div><button type="button" class="pjcat-hit" data-tour="res1" aria-haspopup="dialog" aria-label="Take the tour: Residence 1"></button></article>
+          <article class="pjcat"><img src="assets/gallery/res2/01.jpg" alt="Residence 2, bright living room with a curved sofa" loading="lazy" decoding="async"><span class="pjcat-n" aria-hidden="true">03 <i>/ 04</i></span><div class="pjcat-b"><h3 class="pjcat-t">RESIDENCE <em>2</em></h3><span class="pjcat-m">PRIVATE RESIDENCE</span><span class="pjcat-go" aria-hidden="true">TAKE THE TOUR →</span></div><button type="button" class="pjcat-hit" data-tour="res2" aria-haspopup="dialog" aria-label="Take the tour: Residence 2"></button></article>
+          <article class="pjcat"><img src="assets/gallery/res3/03.jpg" alt="Residence 3, dining area with a large painting" loading="lazy" decoding="async"><span class="pjcat-n" aria-hidden="true">04 <i>/ 04</i></span><div class="pjcat-b"><h3 class="pjcat-t">RESIDENCE <em>3</em></h3><span class="pjcat-m">PRIVATE RESIDENCE</span><span class="pjcat-go" aria-hidden="true">TAKE THE TOUR →</span></div><button type="button" class="pjcat-hit" data-tour="res3" aria-haspopup="dialog" aria-label="Take the tour: Residence 3"></button></article>
         </div>
         <div class="pjpan" id="pj-pan"><div class="pjk" id="pjk0" role="img" aria-label="Spirit Tower"><figure class="pjp pjp0" data-k="0" style="width:calc(9.7222 * var(--u));margin-left:calc(-4.8611 * var(--u))"><img src="assets/462efcde70.jpg" alt="" loading="lazy" decoding="async"></figure><figure class="pjp pjp1" data-k="1" style="width:calc(12.6389 * var(--u));margin-left:calc(-6.3194 * var(--u))"><img src="assets/32d7dc1e7c.jpg" alt="" loading="lazy" decoding="async"></figure><figure class="pjp pjp2" data-k="2" style="width:calc(19.5833 * var(--u));margin-left:calc(-9.7917 * var(--u))"><img src="assets/9f012a7b44.jpg" alt="" loading="lazy" decoding="async"><span class="pjsig" aria-hidden="true"><svg viewBox="-3 -3 527 398"><path d="M11 0 H396 A125 104 0 0 1 400 208 H307 Z"></path><path d="M0 22 V392 H193 V294 L287 223 Z"></path><path d="M213 307 L280 392 H498 L365 228 H313 Z"></path></svg></span></figure><figure class="pjp pjp3" data-k="3" style="width:calc(12.6389 * var(--u));margin-left:calc(-6.3194 * var(--u))"><img src="assets/285d30cba2.jpg" alt="" loading="lazy" decoding="async"></figure><figure class="pjp pjp4" data-k="4" style="width:calc(9.7222 * var(--u));margin-left:calc(-4.8611 * var(--u))"><img src="assets/5ece153839.jpg" alt="" loading="lazy" decoding="async"></figure></div><div class="pjk" id="pjk1" role="img" aria-label="Private Residences"><figure class="pjp pjp0" data-k="0" style="width:calc(9.7222 * var(--u));margin-left:calc(-4.8611 * var(--u))"><img src="assets/41d731b8d6.jpg" alt="" loading="lazy" decoding="async"></figure><figure class="pjp pjp1" data-k="1" style="width:calc(12.6389 * var(--u));margin-left:calc(-6.3194 * var(--u))"><img src="assets/03a466dbc3.jpg" alt="" loading="lazy" decoding="async"></figure><figure class="pjp pjp2" data-k="2" style="width:calc(19.5833 * var(--u));margin-left:calc(-9.7917 * var(--u))"><img src="assets/e3744a5536.jpg" alt="" loading="lazy" decoding="async"><span class="pjsig" aria-hidden="true"><svg viewBox="-3 -3 527 398"><path d="M11 0 H396 A125 104 0 0 1 400 208 H307 Z"></path><path d="M0 22 V392 H193 V294 L287 223 Z"></path><path d="M213 307 L280 392 H498 L365 228 H313 Z"></path></svg></span></figure><figure class="pjp pjp3" data-k="3" style="width:calc(12.6389 * var(--u));margin-left:calc(-6.3194 * var(--u))"><img src="assets/8123896cd7.jpg" alt="" loading="lazy" decoding="async"></figure><figure class="pjp pjp4" data-k="4" style="width:calc(9.7222 * var(--u));margin-left:calc(-4.8611 * var(--u))"><img src="assets/b40ccc2baa.jpg" alt="" loading="lazy" decoding="async"></figure></div></div>
         <div class="pjbar">
@@ -1113,10 +1104,8 @@ body{background:#1E332E}
 <h4>Known limitations</h4><p>Some parts of the site may not yet be fully accessible, including some scroll-driven animations. If anything is hard to use, contact us and we will provide the information or service another way.</p>
 <h4>Accessibility coordinator</h4><p>Name: Zeev Ravitz<br>Phone: 054-505-4046<br>Email: office@zravitz.com</p>
 <p><em>This statement was last updated on 18 November 2026.</em></p></div></div>
-    <footer class="ktft">
-      <a class="ktwa" href="https://wa.me/972545054046" target="_blank" rel="noopener" aria-label="Chat on WhatsApp (opens in a new tab)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.25-.12-1.47-.72-1.7-.8s-.39-.12-.56.12-.64.8-.78.97-.29.18-.53.06a6.7 6.7 0 0 1-3.35-2.93c-.25-.44.25-.4.72-1.34a.45.45 0 0 0-.02-.43c-.06-.12-.56-1.34-.76-1.84s-.4-.42-.56-.43h-.48a.92.92 0 0 0-.67.31 2.8 2.8 0 0 0-.87 2.08 4.9 4.9 0 0 0 1.02 2.58 11.2 11.2 0 0 0 4.28 3.78c1.6.69 2.22.75 3.02.63a2.57 2.57 0 0 0 1.7-1.2 2.1 2.1 0 0 0 .14-1.2c-.06-.1-.22-.16-.47-.28z"></path></svg><span>WHATSAPP</span></a></footer>
-    <div class="ktlegal"><nav aria-label="Legal"><button type="button" class="ktlk" data-dlg="kt-privacy">Privacy policy</button><button type="button" class="ktlk" data-dlg="kt-access">Accessibility statement</button></nav>
-      <a class="ktcr" href="https://wa.me/972559653225" target="_blank" rel="noopener" aria-label="Website by HILA IVGY, chat on WhatsApp (opens in a new tab)"><span>WEBSITE BY</span><img src="assets/440505fbce.png" alt="HILA IVGY"></a></div>
+    <footer class="ktlegal"><nav aria-label="Legal"><button type="button" class="ktlk" data-dlg="kt-privacy">Privacy policy</button><button type="button" class="ktlk" data-dlg="kt-access">Accessibility statement</button></nav>
+      <a class="ktcr" href="https://wa.me/972559653225" target="_blank" rel="noopener" aria-label="Website by HILA IVGY, chat on WhatsApp (opens in a new tab)"><span>WEBSITE BY</span><img src="assets/440505fbce.png" alt="HILA IVGY"></a></footer>
   </div>
 </section>
 </div></div>
@@ -1799,18 +1788,19 @@ body:has(#rv-menu.is-open) .wafab{opacity:0;pointer-events:none;transform:transl
 (function(){
   const TOURS = {
     spirit: { name: 'SPIRIT TOWER', areas: ['THE TOWER', 'PARK & CITY VIEW', 'THE ENTRANCE', 'THE LOUNGE', 'THE LOBBY', 'GAMES ROOMS', 'PILATES & GYM', 'PLAYROOM', 'PARKING'] },
-    res1: { name: 'RESIDENCE I', areas: ['LIVING ROOM', 'KITCHEN', 'LOUNGE', 'BEDROOM', 'EN SUITE', 'SHOWER'] },
-    res2: { name: 'RESIDENCE II', areas: ['KITCHEN', 'LIVING ROOM', 'HALLWAY'] }
+    res1: { name: 'RESIDENCE 1', areas: ['LIVING ROOM', 'KITCHEN', 'LOUNGE', 'BEDROOM', 'EN SUITE', 'SHOWER'] },
+    res2: { name: 'RESIDENCE 2', areas: ['KITCHEN', 'LIVING ROOM', 'HALLWAY'] },
+    res3: { name: 'RESIDENCE 3', still: true, areas: ['LIVING ROOM', 'KITCHEN', 'FAMILY KITCHEN', 'KITCHEN ISLAND', 'DINING AREA', 'BREAKFAST BAR', 'MARBLE KITCHEN', 'BEDROOM'] }   // photos until its videos arrive
   };
   const $ = (id) => document.getElementById(id), box = $('tour'), sc = $('tour-sc'), cv = $('tour-cv'), fx = $('tour-fx'), list = $('tour-list');
   const g = cv.getContext('2d'), tiny = document.createElement('canvas'), tg = tiny.getContext('2d'), soft = document.createElement('canvas'), sg = soft.getContext('2d');
-  const FRAMES = 75, FADE = .07;                       // the last 7% of an area dissolves into the first frame of the next
+  const FRAMES = 75; let FADE = .07;                       // the last 7% of an area dissolves into the first frame of the next
   const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
   const calm = matchMedia('(prefers-reduced-motion: reduce)');
   let T = null, key = '', step = 1, sets = [], seg = 1, cur = 0, shown = -1, raf = 0, auto = null, drawn = '', opener = null, dirty = true;
 
   // ---- frames: coarse first, then the gaps, so an area can be scrubbed long before it has fully loaded
-  const url = (a, f) => 'assets/tour/' + key + '/' + (a + 1) + (step === 2 ? '/m/' : '/') + String(f + 1).padStart(2, '0') + '.webp?v=2';
+  const url = (a, f) => T.still ? 'assets/tour/' + key + (step === 2 ? '/m/' : '/') + (a + 1) + '.webp' : 'assets/tour/' + key + '/' + (a + 1) + (step === 2 ? '/m/' : '/') + String(f + 1).padStart(2, '0') + '.webp?v=2';
   function load(a, firstOnly) {
     if (!T || a < 0 || a >= T.areas.length) return;
     const s = sets[a] || (sets[a] = { im: [], ok: 0, want: 0, full: false });
@@ -1821,6 +1811,7 @@ body:has(#rv-menu.is-open) .wafab{opacity:0;pointer-events:none;transform:transl
       im.src = url(a, f);
     };
     get(0);
+    if (T.still) s.full = true;
     if (firstOnly || s.full) return;
     s.full = true;
     for (const st of [16, 8, 4, 2, 1]) for (let f = 0; f < FRAMES; f += st) if (f % step === 0) get(f);
@@ -1836,12 +1827,12 @@ body:has(#rv-menu.is-open) .wafab{opacity:0;pointer-events:none;transform:transl
   function size() {
     const d = Math.min(devicePixelRatio || 1, 1.5), w = Math.round(box.clientWidth * d), h = Math.round(box.clientHeight * d);
     if (cv.width !== w || cv.height !== h) { cv.width = fx.width = w; cv.height = fx.height = h; dirty = true; }
-    const n = innerHeight * 1.5;                       // scroll length of one area
+    const n = innerHeight * (T && T.still ? 1 : 1.5);                     // scroll length of one area
     if (T && Math.abs(n - seg) > 1) { const p = cur; seg = n; $('tour-len').style.height = (T.areas.length * seg + sc.clientHeight) + 'px'; sc.scrollTop = p * seg; }
   }
-  function paint(im, alpha) {
+  function paint(im, alpha, zoom = 1) {
     const W = cv.width, H = cv.height, w = im.naturalWidth, h = im.naturalHeight, inside = Math.min(W / w, H / h), cover = Math.max(W / w, H / h);
-    const s = Math.min(cover, inside * (W > H ? 1.5 : 2)), x = (W - w * s) / 2, y = (H - h * s) / 2;   // fill the screen, but never crop a square or tall video to pieces
+    const s = Math.min(cover, inside * (W > H ? 1.5 : 2)) * zoom, x = (W - w * s) / 2, y = (H - h * s) / 2;   // fill the screen, but never crop a square or tall video to pieces
     g.globalAlpha = alpha; g.imageSmoothingQuality = sg.imageSmoothingQuality = 'high';
     if (s >= cover) g.drawImage(im, x, y, w * s, h * s);
     else {                                             // the rest is a soft, dark blur of the same picture, and the edges melt into it
@@ -1860,8 +1851,8 @@ body:has(#rv-menu.is-open) .wafab{opacity:0;pointer-events:none;transform:transl
   function draw() {
     const a = Math.min(T.areas.length - 1, Math.floor(cur)), t = cur - a, last = a === T.areas.length - 1;
     const f = Math.round(clamp(t / (last ? 1 : 1 - FADE), 0, 1) * (FRAMES - 1)), mix = last ? 0 : clamp((t - (1 - FADE)) / FADE, 0, 1);
-    const im = near(a, Math.round(f / step) * step), nx = mix > 0 ? near(a + 1, 0) : null, id = a + '|' + (im && im.src) + '|' + mix.toFixed(2) + '|' + !!nx;
-    if (id !== drawn || dirty) { dirty = false; if (im) { drawn = id; paint(im, 1); if (nx) paint(nx, mix); } }
+    const im = near(a, Math.round(f / step) * step), nx = mix > 0 ? near(a + 1, 0) : null, id = a + '|' + (im && im.src) + '|' + mix.toFixed(2) + '|' + !!nx + (T.still ? t.toFixed(4) : ''), z = (k, u) => T.still && !calm.matches ? 1 + .13 * (k % 2 ? 1 - u : u) : 1;
+    if (id !== drawn || dirty) { dirty = false; if (im) { drawn = id; paint(im, 1, z(a, t)); if (nx) paint(nx, mix, z(a + 1, 0)); } }
     if (a !== shown) area(a);
     [...list.querySelectorAll('i')].forEach((b, k) => b.style.setProperty('--f', k < a ? 1 : k > a ? 0 : t.toFixed(3)));
   }
@@ -1881,7 +1872,7 @@ body:has(#rv-menu.is-open) .wafab{opacity:0;pointer-events:none;transform:transl
     raf = requestAnimationFrame(tick); const dt = Math.min(250, now - prev || 16); prev = now; size();
     if (auto) {
       const s = sets[auto.a];
-      if (auto.p > 0 || (s && s.ok >= Math.min(10, s.want))) auto.p = Math.min(1, auto.p + dt / 5200);
+      if (auto.p > 0 || (s && s.ok >= Math.min(10, s.want))) auto.p = Math.min(1, auto.p + dt / (T.still ? 3600 : 5200));
       const e = auto.p < .5 ? 2 * auto.p * auto.p : 1 - Math.pow(-2 * auto.p + 2, 2) / 2;
       cur = auto.a + (e * .6 + auto.p * .4) * (auto.a === T.areas.length - 1 ? 1 : 1 - FADE - .005);
       sc.scrollTop = cur * seg; if (auto.p >= 1) auto = null;
@@ -1901,7 +1892,7 @@ body:has(#rv-menu.is-open) .wafab{opacity:0;pointer-events:none;transform:transl
   // ---- open / close
   const behind = () => [...document.body.children].filter((e) => e !== box && !/^(SCRIPT|STYLE)$/.test(e.tagName));
   function open(k) {
-    if (!TOURS[k]) return; key = k; T = TOURS[k]; step = innerWidth <= 760 ? 2 : 1; sets = []; cur = 0; shown = -1; seg = 1; drawn = ''; dirty = true; auto = null; opener = document.activeElement;
+    if (!TOURS[k]) return; key = k; T = TOURS[k]; FADE = T.still ? .22 : .07; step = innerWidth <= 760 ? 2 : 1; sets = []; cur = 0; shown = -1; seg = 1; drawn = ''; dirty = true; auto = null; opener = document.activeElement;
     $('tour-p').textContent = T.name; $('tour-t').textContent = ''; box.classList.remove('moved'); g.clearRect(0, 0, cv.width, cv.height);
     list.innerHTML = ''; T.areas.forEach((n, i) => { const li = document.createElement('li'), b = document.createElement('button'), t = document.createElement('b'); b.type = 'button'; b.setAttribute('aria-label', n); t.textContent = n; b.append(t, document.createElement('i')); b.onclick = () => go(i, true); li.append(b); list.append(li); });
     box.classList.add('on'); behind().forEach((e) => { e.inert = true; }); size(); sc.scrollTop = 0; cancelAnimationFrame(raf); raf = requestAnimationFrame(tick); sc.focus({ preventScroll: true });
