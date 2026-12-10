@@ -13,7 +13,9 @@ const head = (file, title, desc) => cut('<meta charset', '<script type="applicat
   .replace(/(<meta name="description" content=")[^"]*/, '$1' + desc)
   .replace(/(<meta (?:property="og|name="twitter):title" content=")[^"]*/g, '$1' + title)
   .replace(/(<meta (?:property="og|name="twitter):description" content=")[^"]*/g, '$1' + desc)
-  .replace(/(<meta property="og:url" content=")[^"]*/, '$1' + url + file);
+  .replace(/(<meta property="og:url" content=")[^"]*/, '$1' + url + file)
+  .replaceAll('og-hero.jpg?v=2', 'og-' + file.replace('.html', '.jpg'))
+  .replace(/(<meta property="og:image:alt" content=")[^"]*/, '$1' + title);
 const css = cut('\nbody{margin:0;background:#1E332E}', '/* ---- About ---- */') + cut('/* ---- Contact ---- */', '</style>');
 const chrome = (file) => cut('<!-- MENU:', '</section>')
   .replace(/href="#(?!contact)([\w-]+)"/g, 'href="index.html#$1"')
