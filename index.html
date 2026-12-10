@@ -473,6 +473,29 @@ body{background:#15241F}
   .sub{font-size:max(12px,min(3vw,18px)) !important;line-height:1.5} .ilab{font-size:max(12px,min(3vw,18px)) !important}
   .pjcat-m,.pjcat-go{font-size:max(11px,min(2.9vw,16px)) !important} .pjcat-x,.pjcat-n{font-size:max(11px,min(2.8vw,16px)) !important} .pjcat-m{letter-spacing:.04em !important}
 }
+/* ---- Services in short: what every property gets, what apartments can order, and the sukkah terrace ---- */
+.hs{background:#15241F;font-family:"NewFont",sans-serif;container-type:inline-size}
+.hs *{box-sizing:border-box}
+.hs h2,.hs h3,.hs p,.hs ul{margin:0;padding:0;list-style:none}
+.hs-g{display:grid;grid-template-columns:1fr 1fr}
+.hs-a,.hs-b{position:relative;display:flex;flex-direction:column;justify-content:flex-end;min-height:46cqw;padding:7cqw 5cqw 4.4cqw 7.85cqw;overflow:hidden}
+.hs-a{background:#EFEBE3;color:#1E332E;border-top-right-radius:20cqw}
+.hs-b{padding-left:5cqw;padding-right:7.85cqw;color:#F4F1EA;border-top-left-radius:20cqw;isolation:isolate;background:#12201B}
+.hs-b > img{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.hs-b::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,rgba(10,20,17,.92) 0%,rgba(10,20,17,.7) 50%,rgba(10,20,17,.14) 100%)}
+.hs-l{display:block;font-size:max(12px,.9cqw);letter-spacing:.22em;color:#7A5A26} .hs-b .hs-l{color:#E2C48F}
+.hs h2,.hs h3{margin-top:1.2cqw;font-family:"TelAviv Brutalist Regular",sans-serif;font-weight:400;font-size:clamp(26px,2.95cqw,58px);line-height:1.06}
+.hs ul{margin-top:2.2cqw} .hs li{padding:.62cqw 0;border-top:1px solid rgba(30,51,46,.26);font-size:clamp(16px,1.3cqw,25px);line-height:1.35} .hs-b li{border-top-color:rgba(244,241,234,.28)}
+.hs-go{align-self:flex-start;display:inline-flex;align-items:center;min-height:48px;margin-top:2cqw;padding:0 28px;border:1px solid #1E332E;border-radius:0 999px 999px 0;font-size:max(13px,.9cqw);letter-spacing:.1em;text-decoration:none;color:#1E332E;transition:background .35s,color .35s,border-color .35s}
+.hs-go:hover{background:#1E332E;color:#EFEBE3} .hs-b .hs-go{background:#C6A46A;border-color:#C6A46A;color:#14231E} .hs-b .hs-go:hover{background:#DDC08B;color:#14231E}
+.hs-s{display:flex;align-items:center;justify-content:space-between;gap:3cqw;padding:1.9cqw 7.85cqw;background:#C6A46A;color:#14231E;text-decoration:none;transition:background .35s} .hs-s:hover{background:#D6B77F;color:#14231E}
+.hs-s b{font-family:"TelAviv Brutalist Regular",sans-serif;font-weight:400;font-size:clamp(20px,2cqw,40px);line-height:1.1} .hs-s span{font-size:clamp(16px,1.2cqw,23px);line-height:1.4} .hs-s u{flex:none;font-size:clamp(16px,1.2cqw,23px);text-underline-offset:.35em;text-decoration-thickness:1px} .hs-s:hover u{text-decoration-thickness:2px}
+@media (max-width:760px), (max-width:1100px) and (orientation:portrait){
+  .hs-g{grid-template-columns:1fr} .hs-a,.hs-b{min-height:0;padding:min(17vw,110px) 6vw min(11vw,72px)} .hs-a{border-top-right-radius:min(30vw,220px)} .hs-b{min-height:min(128vw,720px);border-radius:0}
+  .hs h2,.hs h3{margin-top:12px;font-size:min(8.6vw,52px)} .hs ul{margin-top:22px} .hs li{padding:11px 0;font-size:min(4.6vw,22px)} .hs-go{margin-top:26px}
+  .hs-s{display:block;padding:30px 6vw 32px} .hs-s b,.hs-s span{display:block} .hs-s b{font-size:min(6.4vw,36px)} .hs-s span{margin-top:8px} .hs-s u{display:inline-block;margin-top:14px}
+}
+
 /* ---- Financial ---- */
 
 @font-face{font-family:"NewFont";src:url("assets/6c84735001.woff2") format("woff2");font-weight:400;font-display:swap}
@@ -1058,6 +1081,17 @@ body{background:#1E332E}
   </div></div>
 </section>
 </div></div>
+  <div class="dcw"><section class="hs" id="what-you-receive" aria-labelledby="hs-h">
+    <div class="hs-g">
+      <div class="hs-a"><span class="hs-l">INCLUDED</span><h2 id="hs-h">EVERY PROPERTY<br>RECEIVES</h2>
+        <ul><li>Ongoing management</li><li>Bills and payments</li><li>Maintenance</li><li>Financial reports</li><li>One contact</li></ul>
+        <a class="hs-go" href="services.html">WHAT IS INCLUDED</a></div>
+      <div class="hs-b"><img src="assets/services/staff.jpg" alt="" loading="lazy" decoding="async"><span class="hs-l">ON REQUEST, BILLED SEPARATELY</span><h3>PRIVATE APARTMENTS<br>CAN ALSO ORDER</h3>
+        <ul><li>Airport pickup</li><li>A full fridge</li><li>Service staff</li><li>A private chef</li></ul>
+        <a class="hs-go" href="services.html#beyond">SEE THE SERVICES</a></div>
+    </div>
+    <a class="hs-s" href="projects.html#sukkah"><b>A SUKKAH TERRACE, AT SPIRIT TOWER</b><span>Set aside for Sukkot, inside the building.</span><u>See the terrace</u></a>
+  </section></div>
   <div class="dcw" style="aspect-ratio: 1440 / 2700"><div class="dcs" data-sec="Financial">
 <section class="sx fc" id="peace-of-mind" aria-labelledby="fc-h">
   <div class="fcs" id="fc-stage"><div class="fcv" id="fc-v">
