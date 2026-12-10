@@ -3,10 +3,6 @@
   const rm = matchMedia('(prefers-reduced-motion: reduce)'), phone = matchMedia('(max-width: 760px)');
   const calm = () => rm.matches || root.classList.contains('a11y-still');
 
-  // reveal on scroll
-  const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('on'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -12% 0px' });
-  document.querySelectorAll('.sv-in,.sv-w').forEach((e) => io.observe(e));
-
   // the form on this page opens on lifestyle services
   const sel = document.querySelector('#contact select[name="type"]');
   if (sel) [...sel.options].forEach((o) => { o.defaultSelected = /lifestyle/i.test(o.text); });

@@ -1,31 +1,4 @@
 /* ---- Services page ---- */
-.sv{--gold:#C6A46A;position:relative;width:100%;font-family:"NewFont",sans-serif;overflow:clip}
-.sv,.sv *{box-sizing:border-box}
-.sv h2,.sv h3,.sv p,.sv ol,.sv figure{margin:0;padding:0}
-.sv p{text-wrap:pretty}
-.sv-lab{display:block;font-size:max(12px,.9cqw);letter-spacing:.26em;color:var(--gold)}
-.sv-h{font-family:"TelAviv Brutalist Regular",sans-serif;font-weight:400;font-size:clamp(34px,5.2cqw,104px);line-height:1;letter-spacing:.005em}
-.sv-p{font-size:clamp(16px,1.25cqw,24px);line-height:1.55;text-wrap:pretty}
-.sv-go{display:inline-flex;align-items:center;gap:14px;min-height:48px;padding:0 28px;border:1px solid var(--gold);border-radius:0 999px 999px 0;background:none;color:inherit;font:inherit;font-size:max(13px,.9cqw);letter-spacing:.1em;text-decoration:none;cursor:pointer;transition:background .35s ease,color .35s ease}
-.sv-go:hover{background:var(--gold);color:#14231E}
-.sv-in{transition:opacity .9s ease,transform 1.1s cubic-bezier(.2,.8,.2,1);transition-delay:var(--d,0s)}
-.js .sv-in:not(.on){opacity:0;transform:translateY(28px)}
-
-/* hero: the word SERVICES has eight letters, the house grid has eight columns */
-.svh{aspect-ratio:16/9;background:#05070B;overflow:hidden;container-type:inline-size;position:relative;width:100%}
-.svh-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:svz 14s cubic-bezier(.2,.6,.2,1) both}
-@keyframes svz{from{transform:scale(1.09)}to{transform:none}}
-.svh-sh{position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,18,15,.7),rgba(8,18,15,.46) 60%,rgba(8,18,15,.56))}
-.svh-grid{position:absolute;inset:0;width:100%;height:100%}
-.svh-w{position:absolute;left:0;top:41.8%;width:100%;height:16.4%;filter:drop-shadow(0 6px 24px rgba(0,0,0,.3))}
-.svh-w svg{position:absolute;top:0;height:100%;width:10.25%;overflow:visible;animation:hg-in .9s ease both;animation-delay:calc(.15s + var(--i)*.09s)}
-.svh-w text{font-family:"TelAviv Brutalist",sans-serif;font-weight:700;font-size:1000px;fill:#fff}
-.svh-logo{position:absolute;left:0;top:0;width:12.5%;height:20%;background:#1E332E;display:flex;align-items:center;justify-content:center;padding:0 1.25cqw;box-sizing:border-box}
-.svh-logo img{display:block;width:100%;height:auto}
-.svh-st{position:absolute;left:12.5%;top:60%;width:50%;margin:0;box-sizing:border-box;padding:1.6cqw 1.125cqw;font-size:2.3cqw;line-height:1.18;letter-spacing:-.01em;color:#F1EBDD;text-shadow:0 2px 18px rgba(0,0,0,.4)}
-.svh-cta{position:absolute;left:75%;top:80%;width:12.5%;height:20%;background:#1E332E;display:flex;align-items:center;justify-content:center;padding:0 .8cqw;box-sizing:border-box;color:#F4F1EA;font-size:max(12px,.95cqw);line-height:1.35;text-align:center;text-decoration:underline;text-underline-offset:.35cqw;transition:background .4s,color .4s}
-.svh-cta:hover{background:#C2A468;color:#0B0E12}
-
 /* 01 the base */
 .svb{background:#EFEBE3;color:#1E332E;padding:9.5cqw 7.85cqw 9cqw;display:grid;grid-template-columns:34cqw 1fr;column-gap:6cqw;align-items:start}
 .svb .sv-lab{color:#7A5A26}
@@ -120,14 +93,6 @@
 .svt .su a:hover{text-decoration-thickness:2px}
 
 @media (max-width:760px){
-  .sv-lab{font-size:12px} .sv-h{font-size:10.6vw} .sv-p{font-size:17px}
-  .svh{aspect-ratio:auto;height:150vw;max-height:86svh}
-  .svh-bg{object-position:38% 50%}
-  .svh-sh{background:linear-gradient(0deg,rgba(8,18,15,.86),rgba(8,18,15,.34) 62%,rgba(8,18,15,.5))}
-  .svh-logo{width:37.5%;height:18vw;padding:0 4vw}
-  .svh-w{top:44%;height:15%}
-  .svh-st{left:0;top:62.5%;width:100%;padding:0 5vw;font-size:5.6vw;line-height:1.25}
-  .svh-cta{left:auto;right:0;top:auto;bottom:0;width:50%;height:15vw;font-size:14px;text-underline-offset:4px}
   .svb{display:block;padding:18vw 6vw 16vw} .svb-l{position:static}
   .svb-l .sv-h,.svr-t .sv-h,.svt .sv-h,.svf-in .sv-h{margin-top:4vw} .svb-l .sv-p,.svf-in .sv-p{margin-top:5vw;max-width:none}
   .svb-m{display:none} .svb ol{margin-top:10vw} .svb li{grid-template-columns:11vw 1fr;padding:6vw 0} .svb-n{padding-top:1vw} .svb li p{margin-top:2.4vw;max-width:none}
@@ -150,5 +115,5 @@
   .svt td{font-size:14px} .svt td span{gap:7px;align-items:flex-start} .svt td span::before{margin-top:.28em} .svt td.no span::before{margin-top:.65em}
   .svt .su th,.svt .su td{padding:5vw 2vw 5vw 0} .svt .su th{padding-left:3.4vw;font-size:4.7vw;line-height:1.2} .svt .su td:last-child{border-radius:0 8vw 8vw 0}
 }
-@media (prefers-reduced-motion:reduce){.svh-bg,.svh-w svg{animation:none}.sv-in,.svb li::before,.svb-m path,.svf-c span,.svf-end{transition:none !important}.svr figure img{transform:none}}
+@media (prefers-reduced-motion:reduce){.svb li::before,.svb-m path,.svf-c span,.svf-end{transition:none !important}.svr figure img{transform:none}}
 html.a11y-still .svr figure img{transform:none}
