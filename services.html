@@ -467,7 +467,7 @@ html.a11y-still .svr figure img{transform:none}
       <p class="sv-p">For our private apartments, the service begins long before you reach the door.</p>
     </div>
     <div class="svf-fr">
-      <video id="svf-v" muted playsinline preload="metadata" aria-label="Short film without sound: a driver meets a guest at the airport, they drive to Jerusalem, the apartment is lit and ready, a chef plates dinner, and the table is set."></video>
+      <video id="svf-v" muted playsinline preload="metadata" aria-label="Short film without sound: a driver meets a guest at the airport, they drive to Jerusalem, the apartment is lit and ready, the fridge is full, a chef plates dinner, and the table is set."></video>
       <div class="svf-sh" aria-hidden="true"></div>
       <div class="svf-end" id="svf-end" inert>
         <svg viewBox="0 0 1063 168" role="img" aria-label="RAVITZ">
@@ -479,12 +479,13 @@ html.a11y-still .svr figure img{transform:none}
       </div>
     </div>
     <div class="svf-ui" id="svf-ui">
-      <div class="svf-c" id="svf-c"><span>You land.</span><span>We are already there.</span><span>Home is ready.</span><span>Your chef is in the kitchen.</span><span>Everything is taken care of.</span></div>
+      <div class="svf-c" id="svf-c"><span>You land.</span><span>We are already there.</span><span>Home is ready.</span><span>The fridge is full.</span><span>Your chef is in the kitchen.</span><span>Everything is taken care of.</span></div>
       <div class="svf-k">
         <button type="button" class="svf-pp" id="svf-pp" aria-label="Play the film"><svg viewBox="0 0 16 16" aria-hidden="true"><path class="pa" d="M3 1h3.4v14H3zM9.6 1H13v14H9.6z"/><path class="pl" d="M3.5 1l10 7-10 7z"/></svg></button>
         <button type="button" class="svf-ch" aria-label="Arrival"><b>Arrival</b><i></i></button>
         <button type="button" class="svf-ch" aria-label="The drive"><b>The drive</b><i></i></button>
         <button type="button" class="svf-ch" aria-label="Home"><b>Home</b><i></i></button>
+        <button type="button" class="svf-ch" aria-label="The fridge"><b>The fridge</b><i></i></button>
         <button type="button" class="svf-ch" aria-label="The chef"><b>The chef</b><i></i></button>
         <button type="button" class="svf-ch" aria-label="The table"><b>The table</b><i></i></button>
       </div>
@@ -767,17 +768,17 @@ DC.mount(document.querySelector('[data-sec="Contact"]'), Component);
   // the film
   const sec = $('beyond'), v = $('svf-v'), ui = $('svf-ui'), end = $('svf-end'), pp = $('svf-pp');
   const caps = [...$('svf-c').children], chs = [...document.querySelectorAll('.svf-ch')];
-  const AT = [0, 4.6, 8.8, 13, 17.2, 21.4];            // where each scene begins (the middle of its dissolve)
+  const AT = [0, 4.6, 8.8, 13, 17.2, 21.4, 25.6], LAST = AT.length - 2;   // where each scene begins (the middle of its dissolve)
   let seen = false, held = false, ended = false, small = null, open = 1, lr = 0, raf = 0, was;
-  const source = () => { if (small === phone.matches) return; small = phone.matches; const s = small ? '-sm' : ''; v.poster = 'assets/services/film' + s + '.jpg'; v.src = 'assets/services/film' + s + '.mp4'; };
+  const source = () => { if (small === phone.matches) return; small = phone.matches; const s = small ? '-sm' : ''; v.poster = 'assets/services/film' + s + '.jpg'; v.src = 'assets/services/film' + s + '.mp4?v=2'; };
   const sync = () => { if (seen && !held && !ended && !calm()) { const p = v.play(); if (p) p.catch(() => {}); } else v.pause(); };
   const lock = () => { ui.inert = ended || open < .6; };
   const mark = () => { const p = v.paused; sec.classList.toggle('paused', p); pp.setAttribute('aria-label', p ? 'Play the film' : 'Pause the film'); };
   const finish = (on) => { ended = on; sec.classList.toggle('ended', on); end.inert = !on; lock(); };
   const start = (t) => { finish(false); held = false; v.currentTime = t; v.play().catch(() => {}); };
   function show() {
-    const t = v.currentTime; let k = 0; while (k < 4 && t >= AT[k + 1]) k++;
-    caps.forEach((c, i) => c.classList.toggle('on', i === k && (v.paused || (t - AT[k] > .45 && (k === 4 || AT[k + 1] - t > .55)))));
+    const t = v.currentTime; let k = 0; while (k < LAST && t >= AT[k + 1]) k++;
+    caps.forEach((c, i) => c.classList.toggle('on', i === k && (v.paused || (t - AT[k] > .45 && (k === LAST || AT[k + 1] - t > .55)))));
     chs.forEach((b, i) => { b.setAttribute('aria-current', String(i === k)); b.lastElementChild.style.setProperty('--f', i < k ? 1 : i > k ? 0 : clamp((t - AT[k]) / (AT[k + 1] - AT[k])).toFixed(3)); });
   }
   const loop = () => { cancelAnimationFrame(lr); const f = () => { show(); if (!v.paused) lr = requestAnimationFrame(f); }; f(); };

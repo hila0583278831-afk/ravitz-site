@@ -10,17 +10,17 @@
   // the film
   const sec = $('beyond'), v = $('svf-v'), ui = $('svf-ui'), end = $('svf-end'), pp = $('svf-pp');
   const caps = [...$('svf-c').children], chs = [...document.querySelectorAll('.svf-ch')];
-  const AT = [0, 4.6, 8.8, 13, 17.2, 21.4];            // where each scene begins (the middle of its dissolve)
+  const AT = [0, 4.6, 8.8, 13, 17.2, 21.4, 25.6], LAST = AT.length - 2;   // where each scene begins (the middle of its dissolve)
   let seen = false, held = false, ended = false, small = null, open = 1, lr = 0, raf = 0, was;
-  const source = () => { if (small === phone.matches) return; small = phone.matches; const s = small ? '-sm' : ''; v.poster = 'assets/services/film' + s + '.jpg'; v.src = 'assets/services/film' + s + '.mp4'; };
+  const source = () => { if (small === phone.matches) return; small = phone.matches; const s = small ? '-sm' : ''; v.poster = 'assets/services/film' + s + '.jpg'; v.src = 'assets/services/film' + s + '.mp4?v=2'; };
   const sync = () => { if (seen && !held && !ended && !calm()) { const p = v.play(); if (p) p.catch(() => {}); } else v.pause(); };
   const lock = () => { ui.inert = ended || open < .6; };
   const mark = () => { const p = v.paused; sec.classList.toggle('paused', p); pp.setAttribute('aria-label', p ? 'Play the film' : 'Pause the film'); };
   const finish = (on) => { ended = on; sec.classList.toggle('ended', on); end.inert = !on; lock(); };
   const start = (t) => { finish(false); held = false; v.currentTime = t; v.play().catch(() => {}); };
   function show() {
-    const t = v.currentTime; let k = 0; while (k < 4 && t >= AT[k + 1]) k++;
-    caps.forEach((c, i) => c.classList.toggle('on', i === k && (v.paused || (t - AT[k] > .45 && (k === 4 || AT[k + 1] - t > .55)))));
+    const t = v.currentTime; let k = 0; while (k < LAST && t >= AT[k + 1]) k++;
+    caps.forEach((c, i) => c.classList.toggle('on', i === k && (v.paused || (t - AT[k] > .45 && (k === LAST || AT[k + 1] - t > .55)))));
     chs.forEach((b, i) => { b.setAttribute('aria-current', String(i === k)); b.lastElementChild.style.setProperty('--f', i < k ? 1 : i > k ? 0 : clamp((t - AT[k]) / (AT[k + 1] - AT[k])).toFixed(3)); });
   }
   const loop = () => { cancelAnimationFrame(lr); const f = () => { show(); if (!v.paused) lr = requestAnimationFrame(f); }; f(); };
