@@ -398,6 +398,7 @@ body{background:#15241F}
 .pjcat::after{content:"";position:absolute;inset:calc(.8 * var(--u));z-index:2;border:1px solid rgba(198,164,106,.55);border-radius:calc(1 * var(--u));pointer-events:none}
 .pjcat-n,.pjcat-b{position:relative;z-index:3}
 .pjcat-n{font-size:calc(.85 * var(--u));letter-spacing:.26em;color:#E2C48F}
+.pjcat-x{position:absolute;z-index:3;right:calc(1.5 * var(--u));top:calc(1.5 * var(--u));padding:calc(.5 * var(--u)) calc(.8 * var(--u));border-radius:999px;background:#C6A46A;color:#14231E;font-size:calc(.72 * var(--u));line-height:1.2;letter-spacing:.05em;white-space:nowrap}
 .pjcat-n i{font-style:normal;color:rgba(244,241,234,.75)}
 .pjcat-t{margin:0;font-family:"TelAviv Brutalist Regular",sans-serif;font-weight:400;font-size:calc(2.2 * var(--u));line-height:1.06;letter-spacing:.01em;color:#F4F1EA}
 .pjcat-t em{display:block;font-style:normal;color:#E2C48F}
@@ -423,7 +424,7 @@ body{background:#15241F}
 .pjcat-hit{position:absolute;inset:0;z-index:4;border:0;background:none;cursor:pointer;border-radius:inherit}
 .pjcat-hit:focus-visible{outline:3px solid #E2C48F;outline-offset:-6px}
 .pjcat:hover .pjcat-go{background:#C6A46A;color:#14231E}
-@media (max-width:760px){ .pjcat{height:82vw} .pjcat-go{margin-top:2.6vw;padding:1.8vw 2.8vw;font-size:2.7vw;letter-spacing:.04em} }
+@media (max-width:760px){ .pjcat{height:82vw} .pjcat-x{top:9.5vw;right:auto;left:4vw;padding:1.2vw 2.2vw;font-size:2.5vw} .pjcat-go{margin-top:2.6vw;padding:1.8vw 2.8vw;font-size:2.7vw;letter-spacing:.04em} }
 @media (prefers-reduced-motion: reduce){ .pjcat,.pjcat-b{transition:none !important} }
 /* ---- Financial ---- */
 
@@ -948,7 +949,7 @@ body{background:#1E332E}
         <linearGradient id="lgold" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#B8854E"></stop><stop offset=".5" stop-color="#F0D49A"></stop><stop offset="1" stop-color="#C08B5C"></stop></linearGradient>
         <filter id="lsh" x="-10%" y="-10%" width="130%" height="130%"><feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#06100D" flood-opacity=".55"></feDropShadow></filter>
       </defs>
-      <g class="lt" filter="url(#lsh)"><g clip-path="url(#lc0)"><image class="kb" href="assets/9f012a7b44.jpg" x="90.0" y="288.0" width="509.8" height="405.0" preserveAspectRatio="xMidYMid slice"></image></g></g><text class="lo" x="110.0" y="663.0" font-size="600.0">P</text><g class="lt" filter="url(#lsh)"><g clip-path="url(#lc1)"><image class="kb" href="assets/e3744a5536.jpg" x="601.8" y="288.0" width="509.8" height="405.0" preserveAspectRatio="xMidYMid slice"></image></g></g><text class="lo" x="621.8" y="663.0" font-size="600.0">R</text><g class="lt" filter="url(#lsh)"><g clip-path="url(#lc2)"><image class="kb" href="assets/462efcde70.jpg" x="1113.6" y="288.0" width="545.8" height="405.0" preserveAspectRatio="xMidYMid slice"></image></g></g><text class="lo" x="1133.6" y="663.0" font-size="600.0">O</text><g class="lt" filter="url(#lsh)"><g clip-path="url(#lc3)"><image class="kb" href="assets/4fbcbb2295.jpg" x="1661.4" y="288.0" width="425.2" height="405.0" preserveAspectRatio="xMidYMid slice"></image></g></g><text class="lo" x="1681.4" y="663.0" font-size="600.0">J</text><g class="lt" filter="url(#lsh)"><g clip-path="url(#lc4)"><image class="kb" href="assets/8123896cd7.jpg" x="2088.6" y="288.0" width="475.6" height="405.0" preserveAspectRatio="xMidYMid slice"></image></g></g><text class="lo" x="2108.6" y="663.0" font-size="600.0">E</text><g class="lt" filter="url(#lsh)"><g clip-path="url(#lc5)"><image class="kb" href="assets/32d7dc1e7c.jpg" x="2566.2" y="288.0" width="523.0" height="405.0" preserveAspectRatio="xMidYMid slice"></image></g></g><text class="lo" x="2586.2" y="663.0" font-size="600.0">C</text><g class="lt" filter="url(#lsh)"><g clip-path="url(#lc6)"><image class="kb" href="assets/b40ccc2baa.jpg" x="3091.2" y="288.0" width="499.6" height="405.0" preserveAspectRatio="xMidYMid slice"></image></g></g><text class="lo" x="3111.2" y="663.0" font-size="600.0">T</text><g class="lt" filter="url(#lsh)"><g clip-path="url(#lc7)"><image class="kb" href="assets/41d731b8d6.jpg" x="3592.8" y="288.0" width="496.6" height="405.0" preserveAspectRatio="xMidYMid slice"></image></g></g><text class="lo" x="3612.8" y="663.0" font-size="600.0">S</text>
+      <g class="lt" filter="url(#lsh)"><g clip-path="url(#lc0)"><image class="kb" href="assets/9f012a7b44.jpg" x="90.0" y="288.0" width="509.8" height="405.0" preserveAspectRatio="xMidYMid slice"></image></g></g><text class="lo" x="110.0" y="663.0" font-size="600.0">P</text><g class="lt" filter="url(#lsh)"><g clip-path="url(#lc1)"><image class="kb" href="assets/e3744a5536.jpg?v=2" x="601.8" y="288.0" width="509.8" height="405.0" preserveAspectRatio="xMidYMid slice"></image></g></g><text class="lo" x="621.8" y="663.0" font-size="600.0">R</text><g class="lt" filter="url(#lsh)"><g clip-path="url(#lc2)"><image class="kb" href="assets/462efcde70.jpg" x="1113.6" y="288.0" width="545.8" height="405.0" preserveAspectRatio="xMidYMid slice"></image></g></g><text class="lo" x="1133.6" y="663.0" font-size="600.0">O</text><g class="lt" filter="url(#lsh)"><g clip-path="url(#lc3)"><image class="kb" href="assets/4fbcbb2295.jpg?v=2" x="1661.4" y="288.0" width="425.2" height="405.0" preserveAspectRatio="xMidYMid slice"></image></g></g><text class="lo" x="1681.4" y="663.0" font-size="600.0">J</text><g class="lt" filter="url(#lsh)"><g clip-path="url(#lc4)"><image class="kb" href="assets/8123896cd7.jpg" x="2088.6" y="288.0" width="475.6" height="405.0" preserveAspectRatio="xMidYMid slice"></image></g></g><text class="lo" x="2108.6" y="663.0" font-size="600.0">E</text><g class="lt" filter="url(#lsh)"><g clip-path="url(#lc5)"><image class="kb" href="assets/32d7dc1e7c.jpg" x="2566.2" y="288.0" width="523.0" height="405.0" preserveAspectRatio="xMidYMid slice"></image></g></g><text class="lo" x="2586.2" y="663.0" font-size="600.0">C</text><g class="lt" filter="url(#lsh)"><g clip-path="url(#lc6)"><image class="kb" href="assets/b40ccc2baa.jpg" x="3091.2" y="288.0" width="499.6" height="405.0" preserveAspectRatio="xMidYMid slice"></image></g></g><text class="lo" x="3111.2" y="663.0" font-size="600.0">T</text><g class="lt" filter="url(#lsh)"><g clip-path="url(#lc7)"><image class="kb" href="assets/41d731b8d6.jpg" x="3592.8" y="288.0" width="496.6" height="405.0" preserveAspectRatio="xMidYMid slice"></image></g></g><text class="lo" x="3612.8" y="663.0" font-size="600.0">S</text>
       <circle id="pj-dot" cx="4194.2" cy="592.2" r="70.8" fill="url(#lgold)" filter="url(#lsh)"></circle>
     </svg></div>
       <span class="hint" id="pj-hint">SCROLL →</span>
@@ -958,12 +959,12 @@ body{background:#1E332E}
       <span class="ilab">04 — OUR PROJECTS</span></div>
       <div class="pjst"><svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="pjG" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#C2925F"></stop><stop offset=".45" stop-color="#FDE6AA"></stop><stop offset="1" stop-color="#C98F5E"></stop></linearGradient></defs></svg>
         <div class="pjcats">
-          <article class="pjcat"><img src="assets/9f012a7b44.jpg" alt="Spirit Tower at dusk" loading="lazy" decoding="async"><span class="pjcat-n" aria-hidden="true">01 <i>/ 04</i></span><div class="pjcat-b"><h3 class="pjcat-t">SPIRIT <em>TOWER</em></h3><span class="pjcat-m">RESIDENTIAL TOWER</span><span class="pjcat-go" aria-hidden="true">TAKE THE TOUR →</span></div><button type="button" class="pjcat-hit" data-tour="spirit" aria-haspopup="dialog" aria-label="Take the tour: Spirit Tower"></button></article>
-          <article class="pjcat"><img src="assets/gallery/res1/04.jpg" alt="Residence 1, living room with lit shelves" loading="lazy" decoding="async"><span class="pjcat-n" aria-hidden="true">02 <i>/ 04</i></span><div class="pjcat-b"><h3 class="pjcat-t">RESIDENCE <em>1</em></h3><span class="pjcat-m">PRIVATE RESIDENCE</span><span class="pjcat-go" aria-hidden="true">TAKE THE TOUR →</span></div><button type="button" class="pjcat-hit" data-tour="res1" aria-haspopup="dialog" aria-label="Take the tour: Residence 1"></button></article>
+          <article class="pjcat"><img src="assets/9f012a7b44.jpg" alt="Spirit Tower at dusk" loading="lazy" decoding="async"><span class="pjcat-n" aria-hidden="true">01 <i>/ 04</i></span><span class="pjcat-x">+ SUKKAH TERRACE</span><div class="pjcat-b"><h3 class="pjcat-t">SPIRIT <em>TOWER</em></h3><span class="pjcat-m">RESIDENTIAL TOWER</span><span class="pjcat-go" aria-hidden="true">TAKE THE TOUR →</span></div><button type="button" class="pjcat-hit" data-tour="spirit" aria-haspopup="dialog" aria-label="Take the tour: Spirit Tower"></button></article>
+          <article class="pjcat"><img src="assets/gallery/res1/04.jpg?v=2" alt="Residence 1, living room with lit shelves" loading="lazy" decoding="async"><span class="pjcat-n" aria-hidden="true">02 <i>/ 04</i></span><div class="pjcat-b"><h3 class="pjcat-t">RESIDENCE <em>1</em></h3><span class="pjcat-m">PRIVATE RESIDENCE</span><span class="pjcat-go" aria-hidden="true">TAKE THE TOUR →</span></div><button type="button" class="pjcat-hit" data-tour="res1" aria-haspopup="dialog" aria-label="Take the tour: Residence 1"></button></article>
           <article class="pjcat"><img src="assets/gallery/res2/01.jpg" alt="Residence 2, bright living room with a curved sofa" loading="lazy" decoding="async"><span class="pjcat-n" aria-hidden="true">03 <i>/ 04</i></span><div class="pjcat-b"><h3 class="pjcat-t">RESIDENCE <em>2</em></h3><span class="pjcat-m">PRIVATE RESIDENCE</span><span class="pjcat-go" aria-hidden="true">TAKE THE TOUR →</span></div><button type="button" class="pjcat-hit" data-tour="res2" aria-haspopup="dialog" aria-label="Take the tour: Residence 2"></button></article>
           <article class="pjcat"><img src="assets/gallery/res3/03.jpg" alt="Residence 3, dining area with a large painting" loading="lazy" decoding="async"><span class="pjcat-n" aria-hidden="true">04 <i>/ 04</i></span><div class="pjcat-b"><h3 class="pjcat-t">RESIDENCE <em>3</em></h3><span class="pjcat-m">PRIVATE RESIDENCE</span><span class="pjcat-go" aria-hidden="true">TAKE THE TOUR →</span></div><button type="button" class="pjcat-hit" data-tour="res3" aria-haspopup="dialog" aria-label="Take the tour: Residence 3"></button></article>
         </div>
-        <div class="pjpan" id="pj-pan"><div class="pjk" id="pjk0" role="img" aria-label="Spirit Tower"><figure class="pjp pjp0" data-k="0" style="width:calc(9.7222 * var(--u));margin-left:calc(-4.8611 * var(--u))"><img src="assets/462efcde70.jpg" alt="" loading="lazy" decoding="async"></figure><figure class="pjp pjp1" data-k="1" style="width:calc(12.6389 * var(--u));margin-left:calc(-6.3194 * var(--u))"><img src="assets/32d7dc1e7c.jpg" alt="" loading="lazy" decoding="async"></figure><figure class="pjp pjp2" data-k="2" style="width:calc(19.5833 * var(--u));margin-left:calc(-9.7917 * var(--u))"><img src="assets/9f012a7b44.jpg" alt="" loading="lazy" decoding="async"><span class="pjsig" aria-hidden="true"><svg viewBox="-3 -3 527 398"><path d="M11 0 H396 A125 104 0 0 1 400 208 H307 Z"></path><path d="M0 22 V392 H193 V294 L287 223 Z"></path><path d="M213 307 L280 392 H498 L365 228 H313 Z"></path></svg></span></figure><figure class="pjp pjp3" data-k="3" style="width:calc(12.6389 * var(--u));margin-left:calc(-6.3194 * var(--u))"><img src="assets/285d30cba2.jpg" alt="" loading="lazy" decoding="async"></figure><figure class="pjp pjp4" data-k="4" style="width:calc(9.7222 * var(--u));margin-left:calc(-4.8611 * var(--u))"><img src="assets/5ece153839.jpg" alt="" loading="lazy" decoding="async"></figure></div><div class="pjk" id="pjk1" role="img" aria-label="Private Residences"><figure class="pjp pjp0" data-k="0" style="width:calc(9.7222 * var(--u));margin-left:calc(-4.8611 * var(--u))"><img src="assets/41d731b8d6.jpg" alt="" loading="lazy" decoding="async"></figure><figure class="pjp pjp1" data-k="1" style="width:calc(12.6389 * var(--u));margin-left:calc(-6.3194 * var(--u))"><img src="assets/03a466dbc3.jpg" alt="" loading="lazy" decoding="async"></figure><figure class="pjp pjp2" data-k="2" style="width:calc(19.5833 * var(--u));margin-left:calc(-9.7917 * var(--u))"><img src="assets/e3744a5536.jpg" alt="" loading="lazy" decoding="async"><span class="pjsig" aria-hidden="true"><svg viewBox="-3 -3 527 398"><path d="M11 0 H396 A125 104 0 0 1 400 208 H307 Z"></path><path d="M0 22 V392 H193 V294 L287 223 Z"></path><path d="M213 307 L280 392 H498 L365 228 H313 Z"></path></svg></span></figure><figure class="pjp pjp3" data-k="3" style="width:calc(12.6389 * var(--u));margin-left:calc(-6.3194 * var(--u))"><img src="assets/8123896cd7.jpg" alt="" loading="lazy" decoding="async"></figure><figure class="pjp pjp4" data-k="4" style="width:calc(9.7222 * var(--u));margin-left:calc(-4.8611 * var(--u))"><img src="assets/b40ccc2baa.jpg" alt="" loading="lazy" decoding="async"></figure></div></div>
+        <div class="pjpan" id="pj-pan"><div class="pjk" id="pjk0" role="img" aria-label="Spirit Tower"><figure class="pjp pjp0" data-k="0" style="width:calc(9.7222 * var(--u));margin-left:calc(-4.8611 * var(--u))"><img src="assets/462efcde70.jpg" alt="" loading="lazy" decoding="async"></figure><figure class="pjp pjp1" data-k="1" style="width:calc(12.6389 * var(--u));margin-left:calc(-6.3194 * var(--u))"><img src="assets/32d7dc1e7c.jpg" alt="" loading="lazy" decoding="async"></figure><figure class="pjp pjp2" data-k="2" style="width:calc(19.5833 * var(--u));margin-left:calc(-9.7917 * var(--u))"><img src="assets/9f012a7b44.jpg" alt="" loading="lazy" decoding="async"><span class="pjsig" aria-hidden="true"><svg viewBox="-3 -3 527 398"><path d="M11 0 H396 A125 104 0 0 1 400 208 H307 Z"></path><path d="M0 22 V392 H193 V294 L287 223 Z"></path><path d="M213 307 L280 392 H498 L365 228 H313 Z"></path></svg></span></figure><figure class="pjp pjp3" data-k="3" style="width:calc(12.6389 * var(--u));margin-left:calc(-6.3194 * var(--u))"><img src="assets/285d30cba2.jpg" alt="" loading="lazy" decoding="async"></figure><figure class="pjp pjp4" data-k="4" style="width:calc(9.7222 * var(--u));margin-left:calc(-4.8611 * var(--u))"><img src="assets/5ece153839.jpg" alt="" loading="lazy" decoding="async"></figure></div><div class="pjk" id="pjk1" role="img" aria-label="Private Residences"><figure class="pjp pjp0" data-k="0" style="width:calc(9.7222 * var(--u));margin-left:calc(-4.8611 * var(--u))"><img src="assets/41d731b8d6.jpg" alt="" loading="lazy" decoding="async"></figure><figure class="pjp pjp1" data-k="1" style="width:calc(12.6389 * var(--u));margin-left:calc(-6.3194 * var(--u))"><img src="assets/03a466dbc3.jpg" alt="" loading="lazy" decoding="async"></figure><figure class="pjp pjp2" data-k="2" style="width:calc(19.5833 * var(--u));margin-left:calc(-9.7917 * var(--u))"><img src="assets/e3744a5536.jpg?v=2" alt="" loading="lazy" decoding="async"><span class="pjsig" aria-hidden="true"><svg viewBox="-3 -3 527 398"><path d="M11 0 H396 A125 104 0 0 1 400 208 H307 Z"></path><path d="M0 22 V392 H193 V294 L287 223 Z"></path><path d="M213 307 L280 392 H498 L365 228 H313 Z"></path></svg></span></figure><figure class="pjp pjp3" data-k="3" style="width:calc(12.6389 * var(--u));margin-left:calc(-6.3194 * var(--u))"><img src="assets/8123896cd7.jpg" alt="" loading="lazy" decoding="async"></figure><figure class="pjp pjp4" data-k="4" style="width:calc(9.7222 * var(--u));margin-left:calc(-4.8611 * var(--u))"><img src="assets/b40ccc2baa.jpg" alt="" loading="lazy" decoding="async"></figure></div></div>
         <div class="pjbar">
           <div class="curs"><div class="cur" id="pjt0"><span class="cn">01 <i>/ 02</i></span><h3 class="cnm"><span class="mk"><span>SPIRIT <em>TOWER</em></span></span></h3><span class="cm">JERUSALEM · RESIDENTIAL TOWER</span></div><div class="cur" id="pjt1"><span class="cn">02 <i>/ 02</i></span><h3 class="cnm"><span class="mk"><span>PRIVATE <em>RESIDENCES</em></span></span></h3><span class="cm">THREE PRIVATE APARTMENTS</span></div></div><span class="sr-only" id="pj-live" aria-live="polite"></span>
           <div class="pjact"><button class="pill" id="pj-view" type="button" aria-haspopup="dialog" aria-controls="pjg">VIEW THE PROJECT <span aria-hidden="true">→</span></button>
@@ -987,7 +988,7 @@ body{background:#1E332E}
         <div class="ptx" id="ptx0"><h3 class="ptt">RESIDENTIAL TOWERS</h3><p class="ptd">Comprehensive management of high-rise residential towers, including daily operations, building systems and resident services.</p></div>
       </article>
       <article class="ptc" style="left:calc(40.9028 * var(--u));top:calc(16.1806 * var(--u));width:calc(18.1944 * var(--u))">
-        <figure class="ptw" id="ptw1" style="height:calc(22.0833 * var(--u));border-radius:calc(2.4 * var(--u))"><img src="assets/e3744a5536.jpg" alt="Luxury Apartments"></figure>
+        <figure class="ptw" id="ptw1" style="height:calc(22.0833 * var(--u));border-radius:calc(2.4 * var(--u))"><img src="assets/e3744a5536.jpg?v=2" alt="Luxury Apartments"></figure>
         <div class="ptx" id="ptx1"><h3 class="ptt">LUXURY APARTMENTS</h3><p class="ptd">Personalized property management, maintenance and preparation for owners, whether they are in Israel or abroad.</p></div>
       </article>
       <article class="ptc" style="left:calc(62.7778 * var(--u));top:calc(16.1806 * var(--u));width:calc(18.1944 * var(--u))">
@@ -1741,6 +1742,10 @@ body:has(#rv-menu.is-open) .wafab{opacity:0;pointer-events:none;transform:transl
 .tour-n{font-size:14px;letter-spacing:.2em;color:#E2C48F}
 .tour-t{margin:10px 0 0;font-family:"TelAviv Brutalist Regular",sans-serif;font-weight:400;font-size:clamp(34px,4.4vw,72px);line-height:1;letter-spacing:.01em;transition:opacity .25s ease}
 .tour-t.sw{opacity:0}
+.tour-d{margin:0;max-width:34ch;font-size:17px;line-height:1.55;color:#F4F1EA}
+.tour.bonus .tour-d{margin-top:20px} .tour.bonus .tour-hint{display:none}
+.tour.bonus .tour-cap{max-width:38vw;bottom:auto;top:50%;transform:translateY(-50%)}
+.tour-list .bn{margin-top:12px;padding-top:12px;border-top:1px solid rgba(226,196,143,.5)} .tour-list .bn button{color:#E2C48F}
 .tour-hint{margin:18px 0 0;font-size:14px;letter-spacing:.06em;color:rgba(244,241,234,.85);transition:opacity .5s}
 .tour.moved .tour-hint{opacity:0}
 /* right side: every area, then the button to the next one */
@@ -1763,7 +1768,9 @@ body:has(#rv-menu.is-open) .wafab{opacity:0;pointer-events:none;transform:transl
   .tour-top{left:20px;right:16px;top:calc(16px + env(safe-area-inset-top))}
   .tour-p{font-size:16px} .tour .tour-x{width:48px;height:48px}
   .tour-cap{left:20px;right:20px;max-width:none;bottom:calc(104px + env(safe-area-inset-bottom))}
-  .tour-hint{margin-top:10px}
+  .tour-hint{margin-top:10px} .tour.bonus .tour-cap{max-width:none;top:auto;transform:none;bottom:calc(104px + env(safe-area-inset-bottom))}
+  .tour.bonus .tour-sh{background:linear-gradient(180deg,rgba(10,20,17,.55) 0%,rgba(10,20,17,0) 24%,rgba(10,20,17,0) 40%,rgba(10,20,17,.8) 64%,rgba(10,20,17,.94) 100%)}
+  .tour.bonus .tour-d{margin-top:12px;font-size:16px;line-height:1.45} .tour-list .bn{margin-top:4px;padding-top:4px}
   .tour-side{left:20px;right:20px;top:auto;bottom:calc(20px + env(safe-area-inset-bottom));transform:none;align-items:stretch;gap:0}
   .tour-list{position:absolute;right:-8px;bottom:calc(50vh - 60px);transform:translateY(50%)}
   .tour-list button{min-width:40px;min-height:30px;justify-content:flex-end;padding-right:8px}
@@ -1779,7 +1786,7 @@ body:has(#rv-menu.is-open) .wafab{opacity:0;pointer-events:none;transform:transl
   <canvas id="tour-fx" aria-hidden="true"></canvas>
   <div class="tour-sh"></div>
   <div class="tour-top"><h2 class="tour-p" id="tour-p"></h2><button type="button" class="tour-x" id="tour-x" aria-label="Close the tour"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M2 2l14 14M16 2L2 16"/></svg></button></div>
-  <div class="tour-cap"><div class="tour-n" id="tour-n"></div><h3 class="tour-t" id="tour-t"></h3><p class="tour-hint">Scroll to walk through</p></div>
+  <div class="tour-cap"><div class="tour-n" id="tour-n"></div><h3 class="tour-t" id="tour-t"></h3><p class="tour-d" id="tour-d"></p><p class="tour-hint">Scroll to walk through</p></div>
   <div class="tour-side"><ol class="tour-list" id="tour-list"></ol><button type="button" class="tour-next" id="tour-next"><span><small id="tour-nl">Next area</small><b id="tour-nt" style="font-weight:400"></b></span><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M9 1v15M3 10l6 6 6-6"/></svg></button></div>
   <div class="tour-ld" id="tour-ld"></div>
   <p class="tour-sr" id="tour-live" aria-live="polite"></p>
@@ -1787,7 +1794,8 @@ body:has(#rv-menu.is-open) .wafab{opacity:0;pointer-events:none;transform:transl
 <script>
 (function(){
   const TOURS = {
-    spirit: { name: 'SPIRIT TOWER', areas: ['THE TOWER', 'PARK & CITY VIEW', 'THE ENTRANCE', 'THE LOUNGE', 'THE LOBBY', 'GAMES ROOMS', 'PILATES & GYM', 'PLAYROOM', 'PARKING'] },
+    spirit: { name: 'SPIRIT TOWER', areas: ['THE TOWER', 'PARK & CITY VIEW', 'THE ENTRANCE', 'THE LOUNGE', 'THE LOBBY', 'GAMES ROOMS', 'PILATES & GYM', 'PLAYROOM', 'PARKING', 'THE SUKKAH TERRACE'],
+      bonus: { at: 9, kicker: 'ONLY AT SPIRIT TOWER', next: 'The bonus', text: 'A full deck set aside for Sukkot, with long tables, lighting and heaters, so families can celebrate together without leaving the building.' } },
     res1: { name: 'RESIDENCE 1', areas: ['LIVING ROOM', 'KITCHEN', 'LOUNGE', 'BEDROOM', 'EN SUITE', 'SHOWER'] },
     res2: { name: 'RESIDENCE 2', areas: ['KITCHEN', 'LIVING ROOM', 'HALLWAY'] },
     res3: { name: 'RESIDENCE 3', still: true, areas: ['LIVING ROOM', 'KITCHEN', 'FAMILY KITCHEN', 'KITCHEN ISLAND', 'DINING AREA', 'BREAKFAST BAR', 'MARBLE KITCHEN', 'BEDROOM'] }   // photos until its videos arrive
@@ -1800,7 +1808,7 @@ body:has(#rv-menu.is-open) .wafab{opacity:0;pointer-events:none;transform:transl
   let T = null, key = '', step = 1, sets = [], seg = 1, cur = 0, shown = -1, raf = 0, auto = null, drawn = '', opener = null, dirty = true;
 
   // ---- frames: coarse first, then the gaps, so an area can be scrubbed long before it has fully loaded
-  const url = (a, f) => T.still ? 'assets/tour/' + key + (step === 2 ? '/m/' : '/') + (a + 1) + '.webp' : 'assets/tour/' + key + '/' + (a + 1) + (step === 2 ? '/m/' : '/') + String(f + 1).padStart(2, '0') + '.webp?v=2';
+  const url = (a, f) => T.still ? 'assets/tour/' + key + (step === 2 ? '/m/' : '/') + (a + 1) + '.webp' : 'assets/tour/' + key + '/' + (a + 1) + (step === 2 ? '/m/' : '/') + String(f + 1).padStart(2, '0') + '.webp?v=3';
   function load(a, firstOnly) {
     if (!T || a < 0 || a >= T.areas.length) return;
     const s = sets[a] || (sets[a] = { im: [], ok: 0, want: 0, full: false });
@@ -1848,11 +1856,22 @@ body:has(#rv-menu.is-open) .wafab{opacity:0;pointer-events:none;transform:transl
     }
     g.globalAlpha = 1;
   }
+  // the bonus: a phone video, so on a wide screen it sits in a gold frame beside its text instead of being stretched
+  function frame(im, alpha) {
+    const W = cv.width, H = cv.height; if (W < H * 1.2) return paint(im, alpha);
+    const w = im.naturalWidth, h = im.naturalHeight, vh = H * .8, vw = vh * w / h, x = W * .615 - vw / 2, y = (H - vh) / 2, r = H * .03, o = H * .014;
+    g.globalAlpha = alpha; g.imageSmoothingQuality = 'high'; tiny.width = 24; tiny.height = Math.max(2, Math.round(24 * H / W));
+    const c = Math.max(tiny.width / w, tiny.height / h); tg.drawImage(im, (tiny.width - w * c) / 2, (tiny.height - h * c) / 2, w * c, h * c);
+    g.drawImage(tiny, 0, 0, W, H); g.fillStyle = 'rgba(24,42,37,.88)'; g.fillRect(0, 0, W, H);
+    g.save(); g.beginPath(); g.roundRect(x, y, vw, vh, r); g.clip(); g.drawImage(im, x, y, vw, vh); g.restore();
+    g.strokeStyle = '#C6A46A'; g.lineWidth = Math.max(1, H / 700); g.beginPath(); g.roundRect(x - o, y - o, vw + 2 * o, vh + 2 * o, r + o); g.stroke(); g.globalAlpha = 1;
+  }
+  const isBonus = (a) => !!T.bonus && T.bonus.at === a;
   function draw() {
     const a = Math.min(T.areas.length - 1, Math.floor(cur)), t = cur - a, last = a === T.areas.length - 1;
     const f = Math.round(clamp(t / (last ? 1 : 1 - FADE), 0, 1) * (FRAMES - 1)), mix = last ? 0 : clamp((t - (1 - FADE)) / FADE, 0, 1);
     const im = near(a, Math.round(f / step) * step), nx = mix > 0 ? near(a + 1, 0) : null, id = a + '|' + (im && im.src) + '|' + mix.toFixed(2) + '|' + !!nx + (T.still ? t.toFixed(4) : ''), z = (k, u) => T.still && !calm.matches ? 1 + .13 * (k % 2 ? 1 - u : u) : 1;
-    if (id !== drawn || dirty) { dirty = false; if (im) { drawn = id; paint(im, 1, z(a, t)); if (nx) paint(nx, mix, z(a + 1, 0)); } }
+    if (id !== drawn || dirty) { dirty = false; if (im) { drawn = id; if (isBonus(a)) frame(im, 1); else paint(im, 1, z(a, t)); if (nx) { if (isBonus(a + 1)) frame(nx, mix); else paint(nx, mix, z(a + 1, 0)); } } }
     if (a !== shown) area(a);
     [...list.querySelectorAll('i')].forEach((b, k) => b.style.setProperty('--f', k < a ? 1 : k > a ? 0 : t.toFixed(3)));
   }
@@ -1860,10 +1879,10 @@ body:has(#rv-menu.is-open) .wafab{opacity:0;pointer-events:none;transform:transl
     shown = a; const n = T.areas.length, pad = (x) => String(x).padStart(2, '0'), h = $('tour-t'), first = !h.textContent;
     load(a); load(a + 1); load(a - 1); load(a + 2, true);
     sets.forEach((s, k) => { if (s && Math.abs(k - a) > 2) sets[k] = null; });   // let go of far areas
-    $('tour-n').textContent = pad(a + 1) + ' / ' + pad(n); $('tour-live').textContent = T.areas[a];
+    $('tour-n').textContent = isBonus(a) ? T.bonus.kicker : pad(a + 1) + ' / ' + pad(T.bonus ? n - 1 : n); box.classList.toggle('bonus', isBonus(a)); $('tour-d').textContent = isBonus(a) ? T.bonus.text : ''; $('tour-live').textContent = T.areas[a];
     clearTimeout(area.t); if (first) h.textContent = T.areas[a]; else { h.classList.add('sw'); area.t = setTimeout(() => { h.textContent = T.areas[a]; h.classList.remove('sw'); }, 240); }
     list.querySelectorAll('button').forEach((b, k) => b.setAttribute('aria-current', String(k === a)));
-    $('tour-nl').textContent = a < n - 1 ? 'Next area' : 'End of the tour'; $('tour-nt').textContent = a < n - 1 ? T.areas[a + 1] : 'Back to projects'; bar();
+    $('tour-nl').textContent = isBonus(a + 1) ? T.bonus.next : a < n - 1 ? 'Next area' : 'End of the tour'; $('tour-nt').textContent = a < n - 1 ? T.areas[a + 1] : 'Back to projects'; bar();
   }
 
   // ---- the loop: scroll sets the target, the camera glides to it
@@ -1894,7 +1913,7 @@ body:has(#rv-menu.is-open) .wafab{opacity:0;pointer-events:none;transform:transl
   function open(k) {
     if (!TOURS[k]) return; key = k; T = TOURS[k]; FADE = T.still ? .22 : .07; step = innerWidth <= 760 ? 2 : 1; sets = []; cur = 0; shown = -1; seg = 1; drawn = ''; dirty = true; auto = null; opener = document.activeElement;
     $('tour-p').textContent = T.name; $('tour-t').textContent = ''; box.classList.remove('moved'); g.clearRect(0, 0, cv.width, cv.height);
-    list.innerHTML = ''; T.areas.forEach((n, i) => { const li = document.createElement('li'), b = document.createElement('button'), t = document.createElement('b'); b.type = 'button'; b.setAttribute('aria-label', n); t.textContent = n; b.append(t, document.createElement('i')); b.onclick = () => go(i, true); li.append(b); list.append(li); });
+    list.innerHTML = ''; T.areas.forEach((n, i) => { const li = document.createElement('li'), b = document.createElement('button'), t = document.createElement('b'); b.type = 'button'; b.setAttribute('aria-label', n); t.textContent = n; b.append(t, document.createElement('i')); b.onclick = () => go(i, true); li.append(b); if (isBonus(i)) li.className = 'bn'; list.append(li); });
     box.classList.add('on'); behind().forEach((e) => { e.inert = true; }); size(); sc.scrollTop = 0; cancelAnimationFrame(raf); raf = requestAnimationFrame(tick); sc.focus({ preventScroll: true });
     history.pushState({ tour: k }, '');                // the phone's Back button closes the tour instead of leaving the site
   }
