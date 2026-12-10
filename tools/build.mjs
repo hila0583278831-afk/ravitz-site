@@ -19,7 +19,7 @@ const head = (file, title, desc) => cut('<meta charset', '<script type="applicat
 const css = cut('\nbody{margin:0;background:#1E332E}', '/* ---- About ---- */') + cut('/* ---- Contact ---- */', '</style>');
 const chrome = (file) => cut('<!-- MENU:', '</section>')
   .replace(/href="#(?!contact)([\w-]+)"/g, 'href="index.html#$1"')
-  .replace(`mlink" href="${file}"`, `mlink" href="${file}" aria-current="page"`);
+  .replaceAll(`href="${file}"`, `href="${file}" aria-current="page"`);
 const grid = cut('<svg aria-hidden="true" viewBox="0 0 1440 810"', '</svg>') + '</svg>';
 const ci = ix.indexOf('<section class="sx kt"'), contact = ix.slice(ix.lastIndexOf('<div class="dcw"', ci), ix.indexOf('</main>', ci)).replace('08 — CONTACT', '05 — CONTACT');
 const li = ix.indexOf('id="kt-logo"'), logo = ix.slice(ix.indexOf('>', li) + 1, ix.indexOf('</svg>', li)).replaceAll('ktG', 'svG');
