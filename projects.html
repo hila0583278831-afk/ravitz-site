@@ -325,7 +325,7 @@ body{background:#1E332E}
 .pk-b[inert] .sv-go{visibility:hidden}
 
 /* the residences: the room sits in the curve of the R */
-.pw-home{display:grid;grid-template-columns:54cqw 1fr;column-gap:5cqw;padding:8cqw 7.85cqw 8cqw 0;background:#EFEBE3;color:#1E332E}
+.pw-home{display:grid;grid-template-columns:54cqw 1fr;column-gap:5cqw;padding:6.5cqw 7.85cqw 4cqw 0;background:#EFEBE3;color:#1E332E}
 .pw-home .sv-lab{color:#7A5A26}
 .pw-home .pw-im{height:46cqw;max-height:calc(100vh - 60px);min-height:480px;border-radius:0 20cqw 0 0;transition:clip-path 1.5s cubic-bezier(.7,0,.2,1)}
 .js .pw-home .pw-im:not(.on){clip-path:inset(0 100% 0 0)}
@@ -337,16 +337,19 @@ body{background:#1E332E}
 .pw-home .pw-l button{min-height:max(36px,2.6cqw);font-size:clamp(17px,1.3cqw,25px)}
 .pw-home .pw-b .sv-go{margin-top:1.8cqw;background:#1E332E;border-color:#1E332E;color:#F4F1EA}
 .pw-home .pw-b .sv-go:hover{background:#C6A46A;border-color:#C6A46A;color:#14231E}
-.pw-home .pw-x{grid-column:1 / -1;display:grid;grid-template-columns:1fr 1fr;column-gap:5cqw;margin:4.4cqw 0 0 7.85cqw}
-.pw-home .pw-x > div{display:grid;grid-template-columns:14cqw 1fr;align-items:baseline;padding-top:1.5cqw;border-top:1px solid rgba(30,51,46,.42)}
-.pw-home .pw-x .pw-only{border-top:2px solid #C6A46A}
-.pw-home .pw-x p{grid-column:2;color:#6B4F22}
+/* what it comes with: two quiet lines under the room */
+.pw-home .pw-x{grid-column:1 / -1;margin:3cqw 0 0 7.85cqw}
+.pw-home .pw-x > div{display:flex;align-items:baseline;padding:.95cqw 0 1cqw;border-top:1px solid rgba(30,51,46,.42)}
+.pw-home .pw-x h3{flex:none;width:14cqw;font-size:clamp(15px,1.15cqw,22px)}
+.pw-home .pw-x ul{display:flex;flex-wrap:wrap;gap:.2em 2.6cqw}
+.pw-home .pw-x .pw-only{border-top-color:#C6A46A}
+.pw-home .pw-x p{margin-left:auto;color:#6B4F22}
 /* the middle one is mirrored, on green */
-.pw-dark{grid-template-columns:1fr 54cqw;padding:8cqw 0 8cqw 7.85cqw;background:#1E332E;color:#F4F1EA}
+.pw-dark{grid-template-columns:1fr 54cqw;padding:6.5cqw 0 4cqw 7.85cqw;background:#1E332E;color:#F4F1EA}
 .pw-dark .pw-im{order:2;border-radius:20cqw 0 0 0}
 .js .pw-dark .pw-im:not(.on){clip-path:inset(0 0 0 100%)}
 .pw-dark .sv-lab{color:#C6A46A} .pw-dark .sv-p{color:rgba(244,241,234,.88)}
-.pw-dark .pw-x{order:3;margin:4.4cqw 7.85cqw 0 0} .pw-dark .pw-x > div{border-top-color:rgba(244,241,234,.42)} .pw-dark .pw-x p{color:#E9D3A4}
+.pw-dark .pw-x{order:3;margin:3cqw 7.85cqw 0 0} .pw-dark .pw-x > div:not(.pw-only){border-top-color:rgba(244,241,234,.42)} .pw-dark .pw-x p{color:#E9D3A4}
 .pw-dark .pw-b .sv-go{background:#C6A46A;border-color:#C6A46A;color:#14231E}
 .pw-dark .pw-b .sv-go:hover{background:#DDC08B}
 
@@ -363,9 +366,9 @@ body{background:#1E332E}
   .pk-a{padding-left:6vw !important;font-size:7.6vw} .pk-f,.pk-o{left:calc(50% - var(--pw)/2);top:calc(26px + env(safe-area-inset-top))}
   .pk-b{left:6vw;right:6vw;width:auto;top:auto;bottom:calc(84px + env(safe-area-inset-bottom));transform:none} .pk-b .sv-h{font-size:6.9vw;white-space:nowrap} .pk-b .sv-h br{display:none}
   .pk-b ul{margin-top:2.2vw} .pk-b li{max-width:none;padding:1.5vw 0;font-size:14.5px;line-height:1.35} .pk-b li b{font-size:16px} .pk-b .sv-go{margin-top:2vw}
-  .pw-home,.pw-dark{display:block;padding:0 0 14vw} .pw-home .pw-im{height:100vw;min-height:0;max-height:none;border-radius:0 26vw 0 0} .pw-dark .pw-im{border-radius:26vw 0 0 0}
+  .pw-home,.pw-dark{display:block;padding:0 0 9vw} .pw-home .pw-im{height:100vw;min-height:0;max-height:none;border-radius:0 26vw 0 0} .pw-dark .pw-im{border-radius:26vw 0 0 0}
   .pw-home .pw-b{padding:9vw 6vw 0} .pw-home .sv-h{margin-top:3vw;font-size:10.6vw} .pw-home .sv-p{margin-top:4vw} .pw-home .pw-l{margin-top:7vw} .pw-home .pw-b .sv-go{margin-top:7vw}
-  .pw-home .pw-x{display:block;margin:11vw 6vw 0} .pw-home .pw-x > div{display:block;padding:5vw 0} .pw-home .pw-x ul{margin-top:2vw} .pw-home .pw-x p{margin-top:2vw} .pw-x a{display:inline-block;padding:5px 0}
+  .pw-home .pw-x{margin:9vw 6vw 0} .pw-home .pw-x > div{display:block;padding:4vw 0} .pw-home .pw-x h3{width:auto;font-size:17px} .pw-home .pw-x ul{margin-top:1.4vw;gap:0 5vw} .pw-home .pw-x p{margin-top:.6vw} .pw-x a{display:inline-block;padding:5px 0}
 }
 @media (max-width:760px) and (max-height:700px){ .pk-st{--ph:38svh} .pk-b li:nth-child(2){display:none} }
 @media (prefers-reduced-motion:reduce){.pjh span{animation:none}.pw-im img,.pw-home .pw-im,.pw-l button,.pw-l button::before{transition:none !important}}
