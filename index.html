@@ -711,8 +711,24 @@ body{background:#1E332E}
 <section class="hg" style="position: relative; width: 100%; aspect-ratio: 16 / 9; overflow: hidden; background: #05070B">
   <h1 style="position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap">RAVITZ — Luxury property management in Jerusalem: towers, residences and private homes, managed down to the last detail.</h1>
 
-  <!-- the tower -->
-  <img src="assets/982a5a6033.jpg" alt="Spirit Tower at dusk, seen from the street" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block">
+  <!-- the tower: a silent loop, the camera climbs the facade and comes back down, so there is no jump -->
+  <video id="hg-vid" role="img" aria-label="Spirit Tower at dusk, the camera rising along the facade" autoplay muted loop playsinline preload="auto" poster="assets/video/hero-tower.jpg" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block">
+    <source media="(max-width: 760px)" src="assets/video/hero-tower-sm.mp4" type="video/mp4">
+    <source src="assets/video/hero-tower.mp4" type="video/mp4">
+  </video>
+  <div aria-hidden="true" style="position: absolute; inset: 0; pointer-events: none; background: linear-gradient(90deg, rgba(5,13,20,.56) 0%, rgba(5,13,20,.5) 34%, rgba(5,13,20,.2) 62%, rgba(5,13,20,.42) 100%)"></div>
+  <script>
+  // plays only while the hero is on screen; stays still for "reduce motion" and for the site's own "Stop animations"
+  (function(){
+    const v = document.getElementById('hg-vid'), root = document.documentElement, rm = matchMedia('(prefers-reduced-motion: reduce)');
+    let seen = true;
+    const sync = () => { if (seen && !rm.matches && !root.classList.contains('a11y-still')) { const p = v.play(); if (p) p.catch(() => {}); } else v.pause(); };
+    new IntersectionObserver((e) => { seen = e[e.length - 1].isIntersecting; sync(); }).observe(v);
+    new MutationObserver(sync).observe(root, { attributes: true, attributeFilter: ['class'] });
+    rm.addEventListener('change', sync);
+    sync();
+  })();
+  </script>
 
   <!-- GRID: one continuous architectural layer over the photo, under type and UI -->
   <svg aria-hidden="true" viewBox="0 0 1440 810" preserveAspectRatio="none" style="position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none">
