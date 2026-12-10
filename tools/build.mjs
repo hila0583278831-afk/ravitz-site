@@ -65,7 +65,7 @@ ${wa}${o.tour || ''}</body>
 `); console.log(file + ' written'); };
 
 page('services.html', { name: 'services', word: 'SERVICES', title: 'Services | RAVITZ Property Management, Jerusalem',
-  desc: 'What RAVITZ includes for every property it manages in Jerusalem, and what it arranges on request for private apartments: airport pickup, service staff and a private chef.',
+  desc: 'What RAVITZ includes for every property it manages in Jerusalem, and what it arranges on request for private apartments: airport pickup, a full fridge, service staff and a private chef.',
   label: 'Services: what RAVITZ does for every property, and what we arrange on request', bg: '<img class="svh-bg" src="assets/services/hero.jpg" alt="" fetchpriority="high">',
   text: 'The care every property receives.<br>And the comforts kept for our residences.', body: get('tools/services.html').replace('{{LOGO}}', () => logo) });
 page('projects.html', { name: 'projects', word: 'PROJECTS', title: 'Projects | RAVITZ Property Management, Jerusalem',

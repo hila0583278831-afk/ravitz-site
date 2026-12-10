@@ -64,7 +64,7 @@ ${HOMES.map((h) => `
   </div>
   <div class="pw-x">
     <div><h3>INCLUDED</h3>${BASE}</div>
-    <div class="pw-only"><h3>ON REQUEST</h3><ul><li><a href="services.html#request">Airport pickup</a></li><li><a href="services.html#request">Service staff</a></li><li><a href="services.html#request">Private chef</a></li></ul><p>Billed separately.</p></div>
+    <div class="pw-only"><h3>ON REQUEST</h3><ul><li><a href="services.html#request">Airport pickup</a></li><li><a href="services.html#request">A full fridge</a></li><li><a href="services.html#request">Service staff</a></li><li><a href="services.html#request">Private chef</a></li></ul><p>Billed separately.</p></div>
   </div>
 </section></div>`).join('\n')}
 `;
