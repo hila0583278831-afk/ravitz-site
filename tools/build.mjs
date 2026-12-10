@@ -8,7 +8,7 @@ const ix = get('index.html');
 const cut = (a, b) => { const i = ix.indexOf(a); if (i < 0) throw Error('not found: ' + a); const j = ix.indexOf(b, i + a.length); if (j < 0) throw Error('not found: ' + b); return ix.slice(i, j); };
 
 const url = 'https://hila0583278831-afk.github.io/ravitz-site/';
-const head = (file, title, desc) => cut('<meta charset', '<script type="application/ld+json">')
+const head = (file, title, desc) => cut('<meta charset', '<script type="application/ld+json">').replace(/<link rel="preload" as="image"[^\n]*\n/, '')
   .replace(/<title>.*?<\/title>/, `<title>${title}</title>`)
   .replace(/(<meta name="description" content=")[^"]*/, '$1' + desc)
   .replace(/(<meta (?:property="og|name="twitter):title" content=")[^"]*/g, '$1' + title)
@@ -31,7 +31,8 @@ const wa = cut('<!-- WHATSAPP', '<!-- PROJECT TOUR'), tour = cut('<!-- PROJECT T
 // each glyph's own box in the 1000px font [left, width], so every letter fills its cell of the grid
 const BOX = { S: [31, 703], E: [63, 625], R: [63, 718], V: [0, 859], I: [63, 171], C: [31, 735], P: [63, 703], O: [31, 781], J: [16, 578], T: [31, 703] };
 const letters = (word) => [...word].map((l, i) => `<svg viewBox="0 0 ${BOX[l][1]} 578" preserveAspectRatio="none" style="${l === 'I' ? `left:${6.25 + 12.5 * i - 1.37}%;width:2.74%` : `left:${1.125 + 12.5 * i}%`};--i:${i}"><text x="${-BOX[l][0]}" y="578">${l}</text></svg>`).join('');
-const hero = (file, word, label, bg, text) => `<div class="dcw" data-sec="Main">
+const hero = (file, word, label, bg, text, skip) => `<a class="skip" href="#${skip}">Skip to the content</a>
+<div class="dcw" data-sec="Main">
 <section class="hg svh" aria-labelledby="svh-h">
   <h1 id="svh-h" class="sr-only">${label}</h1>
   ${bg}
@@ -56,7 +57,7 @@ ${get('tools/page.css')}${get(`tools/${o.name}.css`)}</style>
 </head>
 <body>
 <main style="width:100%;background:#1E332E">
-${hero(file, o.word, o.label, o.bg, o.text)}${o.body}
+${hero(file, o.word, o.label, o.bg, o.text, o.skip)}${o.body}
   ${contact}</main>
 <script>
 ${js0}
@@ -66,10 +67,10 @@ ${wa}${o.tour || ''}</body>
 </html>
 `); console.log(file + ' written'); };
 
-page('services.html', { name: 'services', word: 'SERVICES', title: 'Services | RAVITZ Property Management, Jerusalem',
+page('services.html', { name: 'services', skip: 'included', word: 'SERVICES', title: 'Services | RAVITZ Property Management, Jerusalem',
   desc: 'What RAVITZ includes for every property it manages in Jerusalem, and what it arranges on request for private apartments: airport pickup, a full fridge, service staff and a private chef.',
   label: 'Services: what RAVITZ does for every property, and what we arrange on request', bg: '<img class="svh-bg" src="assets/services/hero.jpg" alt="" fetchpriority="high">',
   text: 'The care every property receives.<br>And the comforts kept for our residences.', body: get('tools/services.html').replace('{{LOGO}}', () => logo) });
-page('projects.html', { name: 'projects', word: 'PROJECTS', title: 'Projects | RAVITZ Property Management, Jerusalem',
+page('projects.html', { name: 'projects', skip: 'spirit', word: 'PROJECTS', title: 'Projects | RAVITZ Property Management, Jerusalem',
   desc: 'Spirit Tower and three private residences in Jerusalem, managed by RAVITZ. Walk through every area and see what each project receives, including a sukkah terrace inside the tower.',
   label: 'Projects: Spirit Tower and three private residences in Jerusalem', bg: pj.hero, text: 'One tower. Three private residences.<br>Each with extras of its own.', body: pj.body, tour });

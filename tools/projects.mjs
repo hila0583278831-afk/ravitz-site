@@ -14,8 +14,8 @@ const pics = (a, first, eager) => a.map(([n, src], i) => `<img ${i === first ? '
 const list = (k, name, a, first) => `<ol class="pw-l">${a.map(([n], i) => `<li><button type="button" data-tour="${k}" data-area="${i}" data-i="${i}"${i === first ? ' class="on"' : ''} aria-haspopup="dialog" aria-label="${esc(n)}, open the tour of ${name} here">${esc(n)}</button></li>`).join('')}</ol>`;
 const BASE = '<ul><li>Ongoing management</li><li>Bills and payments</li><li>Maintenance</li><li>Financial reports</li><li>One contact</li></ul>';
 
-const strips = [f('spirit/1', 75), f('res1/1', '01'), f('spirit/5', 70), f('res2/2', 38), f('spirit/4', 20), f('res3', 1), f('res1/4', 38), f('res3', 5)];
-export const hero = `<div class="pjh" aria-hidden="true">${strips.map((s, i) => `<span style="--i:${i}"><img src="${s}" alt=""></span>`).join('')}</div>`;
+const strips = [1, 2, 3, 4, 5, 6, 7, 8].map((n) => `assets/projects/strip-${n}.webp`);   // column cut-outs of: spirit/1/75, res1/1/01, spirit/5/70, res2/2/38, spirit/4/20, res3/1, res1/4/38, res3/5
+export const hero = `<div class="pjh" aria-hidden="true">${strips.map((s, i) => `<span style="--i:${i}"><img src="${s}" alt="" onload="this.parentNode.classList.add('in')"${i % 2 ? ' loading="lazy"' : ' fetchpriority="high"'}></span>`).join('')}</div>`;
 
 export const body = `
 <div class="dcw"><section class="sv pw pw-full" id="spirit" aria-labelledby="pw-spirit">

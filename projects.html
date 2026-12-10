@@ -19,6 +19,8 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Projects | RAVITZ Property Management, Jerusalem">
 <meta name="twitter:image" content="https://hila0583278831-afk.github.io/ravitz-site/assets/og-projects.jpg">
+<link rel="preload" as="font" type="font/woff2" href="assets/f249efd1f1.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="assets/bb874b603b.woff2" crossorigin>
 <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon-64.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -30,17 +32,32 @@ body{margin:0;background:#1E332E}
 a{color:#E8E5DE}a:hover{color:#C6A46A}
 a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid #C6A46A;outline-offset:3px}
 .sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
-@media (max-width:760px){ main > div{aspect-ratio:auto !important} }
+@media (max-width:760px), (max-width:1100px) and (orientation:portrait){ main > div{aspect-ratio:auto !important} }
 
 main > .dcw{width:100%;container-type:inline-size;position:relative}
 .dcs{width:100%;height:100%}
 /* ---- Main ---- */
 
-@font-face{font-family:"Ping HL";src:url("assets/bb874b603b.ttf") format("truetype");font-weight:500;font-display:swap}
-@font-face{font-family:"TelAviv Brutalist";src:url("assets/f249efd1f1.ttf") format("truetype");font-weight:700;font-display:block}
+@font-face{font-family:"Ping HL";src:url("assets/bb874b603b.woff2") format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"TelAviv Brutalist";src:url("assets/f249efd1f1.woff2") format("woff2");font-weight:700;font-display:block}
 body{margin:0;background:#05070B}
 a{color:#F4F1EA}a:hover{color:#E9CF97}
 .hg{container-type:inline-size;font-family:'Ping HL',sans-serif}
+@media (max-width:760px){
+  #rv-burger:not(.mini){width:18vw !important;height:18vw !important;gap:8px !important}
+  #rv-burger:not(.mini) > span:first-child{width:26px !important;gap:6px !important} #rv-burger:not(.mini) > span:last-child{font-size:10px !important;letter-spacing:.14em !important}
+}
+.skip{position:absolute;left:16px;top:-80px;z-index:999;padding:14px 22px;background:#C6A46A;color:#14231E !important;font-family:'Ping HL',sans-serif;font-size:16px}
+.skip:focus{top:16px}
+@media (max-width:760px){
+  .hg:not(.svh){aspect-ratio:auto !important;height:150vw;max-height:86vh;max-height:86svh}
+  .hg:not(.svh) > div:has(> .l1) > svg{top:45% !important;height:11vw !important}
+  .hg:not(.svh) > a[aria-label^="RAVITZ"]{width:37.5% !important;height:18vw !important;padding:0 4vw !important}
+  .hg:not(.svh) > .cta{left:auto !important;right:0;top:auto !important;bottom:0;width:50% !important;height:15vw !important}
+  .hg:not(.svh) > .cta span{font-size:14px !important;text-underline-offset:4px !important}
+  .hg:not(.svh) > p.ui:not(.small){left:0 !important;top:calc(45% + 16vw) !important;width:100% !important;height:auto !important;padding:0 8vw 0 13.6vw !important;font-size:5.6vw !important;line-height:1.25 !important}
+  .hg:not(.svh) > p.small{display:none}
+}
 .small{font-size:0.86cqw;line-height:1.3;color:#F4F1EA}
 .navl{display:block;text-decoration:none;color:#F4F1EA;font-size:0.9cqw;line-height:1.9}
 .cta{transition:background .4s ease}
@@ -106,6 +123,10 @@ html{overflow-x:clip}
 .l3{animation:hg-in .9s ease .7s both}
 .ui{animation:hg-in 1s ease .9s both}
 @media (prefers-reduced-motion: reduce){ .l1,.l2,.l3,.ui{animation:none !important} }
+@media (min-width:761px){
+  .hg .small{font-size:max(12px,.86cqw)} .hg .cta span{font-size:max(13px,.9cqw) !important}
+  #rv-menu .mnum{font-size:max(12px,.85cqw) !important} #rv-menu .mcta{font-size:max(13px,.85cqw) !important} #rv-menu > div:last-child > span{font-size:max(13px,.95cqw) !important}
+}
 /* accessibility widget: a small, quiet button bottom-left that opens a panel of display options */
 .rva{position:fixed;left:20px;bottom:20px;z-index:960;font-family:'Ping HL',sans-serif}
 .rvab{width:48px;height:48px;border-radius:50%;border:0;background:#1E332E;box-shadow:0 8px 24px rgba(8,16,13,.3),inset 0 0 0 1px rgba(198,164,106,.55);display:grid;place-items:center;cursor:pointer;opacity:.82;transition:opacity .3s,transform .3s}
@@ -134,9 +155,9 @@ html.a11y-still *,html.a11y-still *::before,html.a11y-still *::after{animation:n
 
 /* ---- Contact ---- */
 
-@font-face{font-family:"NewFont";src:url("assets/6c84735001.otf") format("opentype");font-weight:400;font-display:swap}
-@font-face{font-family:"TelAviv Brutalist Regular";src:url("assets/f48350d134.ttf") format("truetype");font-weight:400;font-display:block}
-@font-face{font-family:"TelAviv Brutalist";src:url("assets/f249efd1f1.ttf") format("truetype");font-weight:700;font-display:block}
+@font-face{font-family:"NewFont";src:url("assets/6c84735001.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"TelAviv Brutalist Regular";src:url("assets/f48350d134.woff2") format("woff2");font-weight:400;font-display:block}
+@font-face{font-family:"TelAviv Brutalist";src:url("assets/f249efd1f1.woff2") format("woff2");font-weight:700;font-display:block}
 body{margin:0}
 .sx{container-type:inline-size;position:relative;width:100%;overflow:clip;font-family:"NewFont",sans-serif}
 .sx *{box-sizing:border-box}
@@ -158,22 +179,22 @@ body{margin:0}
 body{background:#1E332E}
 .kt{aspect-ratio:1440 / 1062;background:#1E332E;color:#EFEBE3;position:relative}
 .ktin{position:absolute;inset:0}
-.ktl{position:absolute;left:7.8472cqw;top:7.6389cqw;font-size:.9cqw;letter-spacing:.26em;color:#C6A46A}
+.ktl{position:absolute;left:7.8472cqw;top:7.6389cqw;font-size:max(12px,.9cqw);letter-spacing:.26em;color:#C6A46A}
 .kth{position:absolute;left:7.6389cqw;top:10.4167cqw;margin:0;font-family:"TelAviv Brutalist Regular",sans-serif;font-weight:400;font-size:3.3cqw;line-height:1.04}
-.ktp{position:absolute;left:7.8472cqw;top:21.2500cqw;width:29.1667cqw;margin:0;font-size:1.08cqw;line-height:1.6;color:rgba(239,235,227,.78)}
+.ktp{position:absolute;left:7.8472cqw;top:21.2500cqw;width:29.1667cqw;margin:0;font-size:max(15px,1.08cqw);line-height:1.6;color:rgba(239,235,227,.82)}
 .ktc{position:absolute;left:7.8472cqw;top:29.1667cqw;display:flex;flex-direction:column;gap:0.9722cqw}
 .ktph{display:inline-flex;align-items:center;gap:1.1111cqw;font-family:"TelAviv Brutalist Regular",sans-serif;font-size:2cqw;letter-spacing:.04em;color:#EFEBE3;text-decoration:none;transition:color .35s}
 .ktph:hover{color:#C6A46A}
 .ktic{display:grid;place-items:center;width:3.6111cqw;height:3.6111cqw;border-radius:50%;border:1px solid rgba(198,164,106,.6);transition:background .35s}
 .ktic svg{width:42%;fill:#C6A46A;transition:fill .35s}
 .ktph:hover .ktic{background:#C6A46A} .ktph:hover .ktic svg{fill:#15241F}
-.ktem{margin-left:4.7222cqw;font-size:.95cqw;letter-spacing:.06em;color:rgba(239,235,227,.6);text-decoration:none}
+.ktem{display:inline-block;margin-left:4.7222cqw;padding:5px 0;font-size:max(14px,.98cqw);letter-spacing:.06em;color:rgba(239,235,227,.8);text-decoration:none}
 .ktem:hover{color:#C6A46A}
 .ktfm{position:absolute;left:55.5556cqw;top:7.6389cqw;width:36.5972cqw;display:grid;grid-template-columns:1fr 1fr;column-gap:1.9444cqw;row-gap:1.8056cqw}
-.ktk{grid-column:1 / -1;font-size:.9cqw;letter-spacing:.26em;color:#C6A46A}
-.ktf{display:flex;flex-direction:column;gap:.5cqw;font-size:.72cqw;letter-spacing:.26em;color:rgba(239,235,227,.55)}
+.ktk{grid-column:1 / -1;font-size:max(12px,.9cqw);letter-spacing:.26em;color:#C6A46A}
+.ktf{display:flex;flex-direction:column;gap:.5cqw;font-size:max(12px,.8cqw);letter-spacing:.18em;color:rgba(239,235,227,.78)}
 .ktf.w{grid-column:1 / -1}
-.ktf input,.ktf select,.ktf textarea{all:unset;box-sizing:border-box;border-bottom:1px solid rgba(239,235,227,.28);padding:.55cqw 0;font-family:"NewFont",sans-serif;font-size:1.1cqw;letter-spacing:0;color:#EFEBE3;transition:border-color .35s}
+.ktf input,.ktf select,.ktf textarea{all:unset;box-sizing:border-box;border-bottom:1px solid rgba(239,235,227,.28);padding:.55cqw 0;font-family:"NewFont",sans-serif;font-size:max(16px,1.1cqw);letter-spacing:0;color:#EFEBE3;transition:border-color .35s}
 .ktf select option{color:#1E332E}
 .ktf input:focus,.ktf select:focus,.ktf textarea:focus{border-bottom-color:#C6A46A}
 .ktf textarea{resize:vertical;min-height:2.4em}
@@ -181,40 +202,48 @@ body{background:#1E332E}
 .ktnote{grid-column:1 / -1;margin:0;font-size:max(.75rem,.72cqw);line-height:1.6;color:rgba(239,235,227,.62)}
 .ktlegal{position:absolute;left:7.8472cqw;right:7.8472cqw;top:69.7222cqw;display:flex;align-items:center;justify-content:space-between}
 .ktlegal nav{display:flex;gap:1.9444cqw}
-.ktlegal .ktlk{color:rgba(239,235,227,.62);text-decoration:none;font-size:max(.7rem,.68cqw);letter-spacing:.2em;text-transform:uppercase}
+.ktlegal .ktlk{color:rgba(239,235,227,.74);text-decoration:none;font-size:max(12px,.76cqw);letter-spacing:.14em;text-transform:uppercase;padding:7px 0}
 .ktlegal .ktlk:hover{color:#C6A46A}
 .ktcr{display:inline-flex;align-items:center;gap:0.8333cqw;text-decoration:none;opacity:.75;transition:opacity .3s}
 .ktcr:hover{opacity:1}
-.ktcr span{font-size:max(.62rem,.6cqw);letter-spacing:.24em;color:rgba(239,235,227,.62)}
+.ktcr{min-height:28px;align-items:center}
+.ktcr span{font-size:max(11px,.66cqw);letter-spacing:.24em;color:rgba(239,235,227,.62)}
 .ktcr img{height:1.5278cqw;width:auto;display:block}
 .ktlk{all:unset;cursor:pointer;color:#C6A46A;text-decoration:underline;text-underline-offset:3px}
 .ktlk:focus-visible{outline:2px solid #C6A46A;outline-offset:3px}
 .ktdlg{position:fixed;inset:0;z-index:1000;display:none;place-items:center;background:rgba(15,26,22,.82);backdrop-filter:blur(4px)}
 .ktdlg.on{display:grid}
-.ktdb{position:relative;box-sizing:border-box;width:min(760px,92vw);max-height:84vh;overflow:auto;padding:44px 48px;background:#EFEBE3;color:#1E332E;border-radius:6px;font-size:15px;line-height:1.65}
+.ktdb{font-family:"NewFont",sans-serif;position:relative;box-sizing:border-box;width:min(760px,92vw);max-height:84vh;overflow:auto;padding:44px 48px;background:#EFEBE3;color:#1E332E;border-radius:6px;font-size:15px;line-height:1.65}
 .ktdb h3{margin:0 0 14px;font-family:"TelAviv Brutalist Regular",sans-serif;font-weight:400;font-size:24px;letter-spacing:.04em}
 .ktdb h4{margin:20px 0 4px;font-size:15px}
 .ktdb p{margin:0 0 8px}
 .ktdb ul{margin:0 0 8px;padding-left:20px}
 .ktdx{position:absolute;right:16px;top:14px;width:40px;height:40px;border-radius:50%;border:1px solid rgba(30,51,46,.35);background:none;color:#1E332E;font-size:20px;cursor:pointer}
-.ktb{grid-column:1 / -1;justify-self:start;display:inline-flex;align-items:center;gap:1cqw;margin-top:0.5556cqw;padding:1.05cqw 2.2cqw;border:0;border-radius:99px;background:#C6A46A;color:#15241F;font:inherit;font-size:.8cqw;letter-spacing:.24em;cursor:pointer;transition:background .35s}
+.ktb{grid-column:1 / -1;justify-self:start;display:inline-flex;align-items:center;gap:1cqw;margin-top:0.5556cqw;padding:1.05cqw 2.2cqw;border:0;border-radius:99px;background:#C6A46A;color:#15241F;font:inherit;font-size:max(13px,.85cqw);letter-spacing:.16em;cursor:pointer;transition:background .35s}
 .ktb:hover{background:#D8B87E}
 .ktb:focus-visible{outline:1px solid #EFEBE3;outline-offset:4px}
-.ktok{grid-column:1 / -1;min-height:1cqw;font-size:.85cqw;color:#C6A46A}
+.ktok{grid-column:1 / -1;min-height:1.4em;font-size:max(14px,.95cqw);line-height:1.5;color:#E2C48F}
 .ktrule{position:absolute;left:7.8472cqw;right:7.8472cqw;top:46.3889cqw;height:1px;background:rgba(239,235,227,.16)}
 .ktwrap{position:absolute;left:7.8472cqw;top:49.4444cqw;width:84.3056cqw;height:13.7406cqw;overflow:hidden}
 .ktlogo{display:block;width:100%;height:auto;transform:translate3d(0,var(--ly,100%),0);will-change:transform}
 @media (prefers-reduced-motion: reduce){.ktlogo{transform:none}}
+@media (min-width:761px) and (max-width:1100px){
+  .kt{aspect-ratio:auto;padding:64px 7.85cqw 40px;box-sizing:border-box} main > div:has(> .dcs > .kt){aspect-ratio:auto !important}
+  .ktin{position:relative;display:grid;grid-template-columns:1fr 1fr;column-gap:6cqw;align-items:start}
+  .ktin > *{position:relative !important;left:auto !important;right:auto !important;top:auto !important;width:auto !important}
+  .ktl,.kth,.ktp,.ktc{grid-column:1} .kth{margin-top:14px;font-size:4.2cqw} .ktp{margin-top:20px} .ktc{margin-top:28px} .ktic{width:48px;height:48px} .ktph{font-size:24px;gap:14px} .ktem{margin-left:62px}
+  .ktfm{grid-column:2;grid-row:1 / 6;row-gap:22px} .ktwrap{grid-column:1 / -1;margin-top:48px} .ktlegal{grid-column:1 / -1;margin-top:32px}
+}
 @media (max-width:760px){
-  .kt{aspect-ratio:auto;box-sizing:border-box;width:100%;padding:16vw 6vw 10vw}
+  .kt{aspect-ratio:auto;box-sizing:border-box;width:100%;padding:16vw 6vw calc(92px + env(safe-area-inset-bottom))}
   .ktin{position:relative;display:flex;flex-direction:column;gap:6vw}
   .ktin > *{position:relative !important;left:auto !important;right:auto !important;top:auto !important;width:auto !important}
   .grid,.spark{display:none}
-  .ktl,.ktk{font-size:3vw} .kth{font-size:9vw} .ktp{font-size:4.2vw}
-  .ktph{font-size:6.4vw;gap:3vw} .ktic{width:11vw;height:11vw} .ktem{margin-left:14vw;font-size:3.8vw} .ktf{font-size:2.8vw}
-  .ktfm{grid-template-columns:1fr;row-gap:6vw} .ktf input,.ktf select{font-size:4.2vw;padding:2vw 0} .ktb{font-size:3vw;padding:4vw 6vw} .ktok{font-size:3.4vw}
+  .ktl,.ktk{font-size:max(12px,3vw)} .kth{font-size:9vw} .ktp{font-size:4.2vw}
+  .ktph{font-size:6.4vw;gap:3vw} .ktic{width:11vw;height:11vw} .ktem{margin-left:14vw;font-size:max(15px,4vw);padding:6px 0} .ktf{font-size:max(12px,3.2vw);letter-spacing:.16em}
+  .ktfm{grid-template-columns:1fr;row-gap:6vw} .ktf input,.ktf select,.ktf textarea{font-size:max(16px,4.2vw);padding:2vw 0} .ktf textarea{min-height:22vw} .ktb{font-size:max(13px,3.4vw);letter-spacing:.14em;padding:4.4vw 6vw} .ktok{font-size:3.4vw}
   .ktwrap{height:auto;overflow:visible} .ktlogo{transform:none}
-  .ktlegal{flex-direction:column;align-items:flex-start;gap:5vw} .ktlegal nav{gap:5vw} .ktlegal .ktlk{font-size:2.8vw} .ktcr span{font-size:2.4vw} .ktcr img{height:5vw}
+  .ktlegal{flex-direction:column;align-items:flex-start;gap:5vw} .ktlegal nav{gap:5vw} .ktlegal .ktlk{font-size:13px;letter-spacing:.08em;padding:8px 0} .ktcr{min-height:32px} .ktcr span{font-size:12px} .ktcr img{height:5vw}
 }
 
 
@@ -252,8 +281,8 @@ body{background:#1E332E}
   .svh-bg{object-position:38% 50%}
   .svh-sh{background:linear-gradient(0deg,rgba(8,18,15,.86),rgba(8,18,15,.34) 62%,rgba(8,18,15,.5))}
   .svh-logo{width:37.5%;height:18vw;padding:0 4vw}
-  .svh-w{top:44%;height:15%}
-  .svh-st{left:0;top:62.5%;width:100%;padding:0 5vw;font-size:5.6vw;line-height:1.25}
+  .svh-w{top:45%;height:11vw}
+  .svh-st{left:0;top:calc(45% + 16vw);width:100%;padding:0 5vw;font-size:5.6vw;line-height:1.25}
   .svh-cta{left:auto;right:0;top:auto;bottom:0;width:50%;height:15vw;font-size:14px;text-underline-offset:4px}
 }
 @media (prefers-reduced-motion:reduce){.svh-bg,.svh-w svg{animation:none}.sv-in{transition:none !important}}
@@ -269,6 +298,8 @@ body{background:#1E332E}
 .pjh img{width:100%;height:100%;object-fit:cover;display:block}
 @keyframes pjh{from{clip-path:inset(0 0 100% 0)}to{clip-path:inset(0)}}
 @keyframes pjh2{from{clip-path:inset(100% 0 0 0)}to{clip-path:inset(0)}}
+
+.js .pjh span:not(.in){animation-play-state:paused}
 
 /* a project: its areas are a list; pointing at one shows it, pressing it opens the tour there */
 .pw-im{position:relative;isolation:isolate;overflow:hidden;background:#0C1613}
@@ -287,7 +318,7 @@ body{background:#1E332E}
 
 /* the tower fills the screen */
 .pw-full{background:#15241F;color:#F4F1EA}
-.pw-st{position:relative;height:100vh;min-height:620px}
+.pw-st{position:relative;height:100vh;height:100svh;min-height:620px}
 .pw-st .pw-im{position:absolute;inset:0}
 .pw-sh{position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,18,15,.84) 0%,rgba(8,18,15,.52) 36%,rgba(8,18,15,.18) 58%,rgba(8,18,15,.76) 100%),linear-gradient(0deg,rgba(8,18,15,.5),rgba(8,18,15,0) 40%)}
 .pw-full .pw-b{position:absolute;inset:0 7.85cqw;display:flex;align-items:center;justify-content:space-between}
@@ -304,14 +335,19 @@ body{background:#1E332E}
 .pw-full .pw-x .pw-only{padding-left:3cqw;background:#C6A46A;color:#14231E}
 
 /* the sukkah terrace: first the lack, then the frame opens */
-.pk{height:420vh;background:#12201B;color:#F4F1EA}
-.pk-st{--ph:min(80vh,56cqw);--pw:calc(var(--ph)*.5624);position:sticky;top:0;height:100vh;overflow:hidden;background:radial-gradient(circle at 64% 50%,#21392F 0%,#15261F 46%,#101C18 100%)}
+.pk{background:#12201B;color:#F4F1EA}
+.js .pk{height:420vh}
+html.a11y-still .pk{height:auto}
+html:not(.js) .pk-a,html:not(.js) .pk-f,html:not(.js) .pk-o{display:none}
+.pk-st{--ph:min(80vh,56cqw);--pw:calc(var(--ph)*.5624);position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:radial-gradient(circle at 64% 50%,#21392F 0%,#15261F 46%,#101C18 100%)}
 .pk-a{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding-left:7.85cqw !important;font-family:"TelAviv Brutalist Regular",sans-serif;font-size:clamp(28px,6cqw,120px);line-height:1.08;white-space:nowrap;opacity:calc(1 - var(--out,0));transform:translateY(calc(var(--out,0)*-6vh))}
 .pk-a span{opacity:var(--a,1)}
 .pk-a span:nth-child(1){--a:var(--a1,1)} .pk-a span:nth-child(2){--a:var(--a2,1)} .pk-a span:nth-child(3){--a:var(--a3,1)}
 .pk-f,.pk-o{position:absolute;left:calc(66cqw - var(--pw)/2);top:calc(50vh - var(--ph)/2);width:var(--pw);height:var(--ph)}
 .pk-f{overflow:hidden;border-radius:0 calc(var(--pw)*.42) 0 0;clip-path:inset(0 calc((1 - var(--op,1))*50%))}
-.pk-f canvas{display:block;width:100%;height:100%}
+/* the phone video is cold and grey: warmed to sit with the rest of the site */
+.pk-f canvas{display:block;width:100%;height:100%;filter:sepia(.26) saturate(1.12) contrast(1.06) brightness(1.03)}
+.pk-f::after{content:"";position:absolute;inset:0;background:radial-gradient(120% 90% at 50% 42%,rgba(21,38,31,0) 55%,rgba(21,38,31,.55) 100%)}
 .pk-o{overflow:visible}
 .pk-o rect{fill:none;stroke:#C6A46A;stroke-width:1.5}
 .pk-o path{fill:none;stroke:#C6A46A;stroke-width:1.5;stroke-dasharray:1;stroke-dashoffset:calc(1 - var(--dr,1))}
@@ -322,7 +358,7 @@ body{background:#1E332E}
 .pk-b li b{display:block;font-family:"TelAviv Brutalist Regular",sans-serif;font-weight:400;font-size:clamp(19px,1.7cqw,33px);line-height:1.2;color:#F0D9A8}
 .pk-b li:nth-child(1){--k:var(--k1,1)} .pk-b li:nth-child(2){--k:var(--k2,1)} .pk-b li:nth-child(3){--k:var(--k3,1)}
 .pk-b .sv-go{margin-top:1.6cqw;opacity:var(--k4,1)}
-.pk-b[inert] .sv-go{visibility:hidden}
+.pk-b.off .sv-go{pointer-events:none}
 
 /* the residences: the room sits in the curve of the R */
 .pw-home{display:grid;grid-template-columns:54cqw 1fr;column-gap:5cqw;padding:6.5cqw 7.85cqw 4cqw 0;background:#EFEBE3;color:#1E332E}
@@ -340,7 +376,7 @@ body{background:#1E332E}
 /* what it comes with: two quiet lines under the room */
 .pw-home .pw-x{grid-column:1 / -1;margin:3cqw 0 0 7.85cqw}
 .pw-home .pw-x > div{display:flex;align-items:baseline;padding:.95cqw 0 1cqw;border-top:1px solid rgba(30,51,46,.42)}
-.pw-home .pw-x h3{flex:none;width:14cqw;font-size:clamp(15px,1.15cqw,22px)}
+.pw-home .pw-x h3{flex:none;width:max(14cqw,132px);font-size:clamp(15px,1.15cqw,22px)}
 .pw-home .pw-x ul{display:flex;flex-wrap:wrap;gap:.2em 2.6cqw}
 .pw-home .pw-x .pw-only{border-top-color:#C6A46A}
 .pw-home .pw-x p{margin-left:auto;color:#6B4F22}
@@ -353,6 +389,7 @@ body{background:#1E332E}
 .pw-dark .pw-b .sv-go{background:#C6A46A;border-color:#C6A46A;color:#14231E}
 .pw-dark .pw-b .sv-go:hover{background:#DDC08B}
 
+@media (min-width:761px) and (max-width:1100px){ .pw-sh{background:linear-gradient(90deg,rgba(8,18,15,.84),rgba(8,18,15,.5) 46%,rgba(8,18,15,.8))} .pw-full .sv-lab{letter-spacing:.14em} .pw-home .pw-x p{flex:none;padding-left:16px} }
 @media (max-width:760px){
   .pjh span{width:25.1%;left:calc(var(--i)*12.5%)} .pjh span:nth-child(even){display:none}
   .pw-l button.on{padding-left:0} .pw-l button::before{display:none}
@@ -362,7 +399,7 @@ body{background:#1E332E}
   .pw-full .pw-b{position:relative;inset:auto;display:block;margin-top:-34vw;padding:0 6vw 14vw} .pw-full .pw-b > div:first-child,.pw-full .pw-b > div:last-child{width:auto}
   .pw-full .sv-h{margin-top:3vw;font-size:14.5vw} .pw-full .sv-p{max-width:none;margin-top:5vw} .pw-full .sv-gold{margin-top:6vw} .pw-full .pw-l{margin-top:9vw} .pw-su{margin-top:6vw;padding:5vw 0 0;font-size:18px}
   .pw-full .pw-x{display:block} .pw-full .pw-x > div,.pw-full .pw-x .pw-only{padding:9vw 6vw} .pw-full .pw-x ul{display:block;margin-top:3vw} .pw-x h3{font-size:19px} .pw-x li,.pw-x p{font-size:17px;line-height:1.65}
-  .pk{height:400vh} .pk-st{--ph:min(46svh,104vw);height:100vh;height:100svh}
+  .js .pk{height:400vh} .pk-st{--ph:min(46svh,104vw);height:100vh;height:100svh}
   .pk-a{padding-left:6vw !important;font-size:7.6vw} .pk-f,.pk-o{left:calc(50% - var(--pw)/2);top:calc(26px + env(safe-area-inset-top))}
   .pk-b{left:6vw;right:6vw;width:auto;top:auto;bottom:calc(84px + env(safe-area-inset-bottom));transform:none} .pk-b .sv-h{font-size:6.9vw;white-space:nowrap} .pk-b .sv-h br{display:none}
   .pk-b ul{margin-top:2.2vw} .pk-b li{max-width:none;padding:1.5vw 0;font-size:14.5px;line-height:1.35} .pk-b li b{font-size:16px} .pk-b .sv-go{margin-top:2vw}
@@ -371,16 +408,17 @@ body{background:#1E332E}
   .pw-home .pw-x{margin:9vw 6vw 0} .pw-home .pw-x > div{display:block;padding:4vw 0} .pw-home .pw-x h3{width:auto;font-size:17px} .pw-home .pw-x ul{margin-top:1.4vw;gap:0 5vw} .pw-home .pw-x p{margin-top:.6vw} .pw-x a{display:inline-block;padding:5px 0}
 }
 @media (max-width:760px) and (max-height:700px){ .pk-st{--ph:38svh} .pk-b li:nth-child(2){display:none} }
-@media (prefers-reduced-motion:reduce){.pjh span{animation:none}.pw-im img,.pw-home .pw-im,.pw-l button,.pw-l button::before{transition:none !important}}
+@media (prefers-reduced-motion:reduce){.js .pk{height:auto}.pjh span{animation:none}.pw-im img,.pw-home .pw-im,.pw-l button,.pw-l button::before{transition:none !important}}
 </style>
 <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
 <main style="width:100%;background:#1E332E">
+<a class="skip" href="#spirit">Skip to the content</a>
 <div class="dcw" data-sec="Main">
 <section class="hg svh" aria-labelledby="svh-h">
   <h1 id="svh-h" class="sr-only">Projects: Spirit Tower and three private residences in Jerusalem</h1>
-  <div class="pjh" aria-hidden="true"><span style="--i:0"><img src="assets/tour/spirit/1/75.webp?v=3" alt=""></span><span style="--i:1"><img src="assets/tour/res1/1/01.webp?v=3" alt=""></span><span style="--i:2"><img src="assets/tour/spirit/5/70.webp?v=3" alt=""></span><span style="--i:3"><img src="assets/tour/res2/2/38.webp?v=3" alt=""></span><span style="--i:4"><img src="assets/tour/spirit/4/20.webp?v=3" alt=""></span><span style="--i:5"><img src="assets/tour/res3/1.webp?v=3" alt=""></span><span style="--i:6"><img src="assets/tour/res1/4/38.webp?v=3" alt=""></span><span style="--i:7"><img src="assets/tour/res3/5.webp?v=3" alt=""></span></div>
+  <div class="pjh" aria-hidden="true"><span style="--i:0"><img src="assets/projects/strip-1.webp" alt="" onload="this.parentNode.classList.add('in')" fetchpriority="high"></span><span style="--i:1"><img src="assets/projects/strip-2.webp" alt="" onload="this.parentNode.classList.add('in')" loading="lazy"></span><span style="--i:2"><img src="assets/projects/strip-3.webp" alt="" onload="this.parentNode.classList.add('in')" fetchpriority="high"></span><span style="--i:3"><img src="assets/projects/strip-4.webp" alt="" onload="this.parentNode.classList.add('in')" loading="lazy"></span><span style="--i:4"><img src="assets/projects/strip-5.webp" alt="" onload="this.parentNode.classList.add('in')" fetchpriority="high"></span><span style="--i:5"><img src="assets/projects/strip-6.webp" alt="" onload="this.parentNode.classList.add('in')" loading="lazy"></span><span style="--i:6"><img src="assets/projects/strip-7.webp" alt="" onload="this.parentNode.classList.add('in')" fetchpriority="high"></span><span style="--i:7"><img src="assets/projects/strip-8.webp" alt="" onload="this.parentNode.classList.add('in')" loading="lazy"></span></div>
   <div class="svh-sh" aria-hidden="true"></div>
   <svg class="svh-grid" aria-hidden="true" viewBox="0 0 1440 810" preserveAspectRatio="none" style="position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none">
     <g stroke="#F1EBDD" stroke-opacity="0.3" stroke-width="1" fill="none" stroke-linecap="butt" vector-effect="non-scaling-stroke" style="vector-effect: non-scaling-stroke">
@@ -708,10 +746,12 @@ class Component extends DCLogic {
     window.addEventListener('resize', this.onScroll);
     // privacy / accessibility dialogs
     let opener = null;
-    const closeAll = () => { document.querySelectorAll('#contact .ktdlg.on').forEach((d) => d.classList.remove('on')); if (opener) opener.focus({ preventScroll: true }); opener = null; };
-    document.querySelectorAll('#contact .ktlk').forEach((b) => b.addEventListener('click', () => { const d = document.getElementById(b.dataset.dlg); if (!d) return; opener = b; d.classList.add('on'); const x = d.querySelector('.ktdx'); x && x.focus(); }));
-    document.querySelectorAll('#contact .ktdlg').forEach((d) => d.addEventListener('click', (e) => { if (e.target === d || e.target.classList.contains('ktdx')) closeAll(); }));
-    this.onKey = (e) => { if (e.key === 'Escape' && document.querySelector('#contact .ktdlg.on')) closeAll(); };
+    const dlgs = [...document.querySelectorAll('#contact .ktdlg')]; document.body.append(...dlgs);   // out of the section: a filter on it (high contrast, grayscale) would trap them
+    const behind = (v) => [...document.body.children].forEach((e) => { if (!/^(SCRIPT|STYLE)$/.test(e.tagName) && !e.classList.contains('ktdlg')) e.inert = v; });
+    const closeAll = () => { if (!dlgs.some((d) => d.classList.contains('on'))) return; dlgs.forEach((d) => d.classList.remove('on')); behind(false); if (opener && opener.focus) opener.focus({ preventScroll: true }); opener = null; };
+    document.querySelectorAll('#contact .ktlk').forEach((b) => b.addEventListener('click', () => { const d = document.getElementById(b.dataset.dlg); if (!d) return; const f = document.activeElement; opener = f && f !== document.body ? f : b; behind(true); d.classList.add('on'); const x = d.querySelector('.ktdx'); x && x.focus(); }));
+    dlgs.forEach((d) => d.addEventListener('click', (e) => { if (e.target === d || e.target.classList.contains('ktdx')) closeAll(); }));
+    this.onKey = (e) => { if (e.key === 'Escape') closeAll(); };
     document.addEventListener('keydown', this.onKey);
     this.update();
   }
@@ -726,7 +766,7 @@ class Component extends DCLogic {
     lg.style.setProperty('--ly', ((1 - e) * 100).toFixed(2) + '%');
   }
   renderVals() {
-    const msg = { sending: 'Sending…', sent: 'Thank you. Your request was sent, we will be in touch shortly.', mail: 'Your email app has opened with your request. Please press send to complete it.' };
+    const msg = { sending: 'Sending…', sent: 'Thank you. Your request was sent, we will be in touch shortly.', mail: 'The form could not be sent. Please send the request from the email that opened, write to office@zravitz.com, or message us on WhatsApp: 054-505-4046.' };
     return { status: msg[this.state.st] || '', submit: (e) => this.send(e) };
   }
   send(e) {
@@ -734,16 +774,19 @@ class Component extends DCLogic {
     e.preventDefault();
     const f = e.currentTarget || e.target;
     if (f.checkValidity && !f.checkValidity()) { f.reportValidity(); return; }
-    const d = Object.fromEntries(new FormData(f).entries());
+    if (this.state.st === 'sending') return;   // one request per click
+    const d = Object.fromEntries(new FormData(f).entries()), btn = f.querySelector('[type="submit"]'); btn.disabled = true;
     this.setState({ st: 'sending' });
     const body = { _subject: 'RAVITZ website: private meeting request from ' + (d.name || ''), _template: 'table', _captcha: 'false', Name: d.name, Phone: d.phone, Email: d.email || '-', 'I am': d.type, Message: d.message || '-' };
     fetch('https://formsubmit.co/ajax/office@zravitz.com', { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(body) })
-      .then((r) => { if (!r.ok) throw new Error(r.status); this.setState({ st: 'sent' }); f.reset(); })
+      .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then((j) => { if (String(j.success) !== 'true') throw new Error(j.message); this.setState({ st: 'sent' }); f.reset(); })
       .catch(() => {
         const text = 'Name: ' + (d.name || '') + '\nPhone: ' + (d.phone || '') + '\nEmail: ' + (d.email || '') + '\nI am: ' + (d.type || '') + '\n\n' + (d.message || '');
         window.location.href = 'mailto:office@zravitz.com?subject=' + encodeURIComponent('Private meeting request') + '&body=' + encodeURIComponent(text);
         this.setState({ st: 'mail' });
-      });
+      })
+      .finally(() => { btn.disabled = false; });
   }
 }
 
@@ -772,7 +815,9 @@ DC.mount(document.querySelector('[data-sec="Contact"]'), Component);
       if (m.complete && m.naturalWidth) go(); else m.decode().then(go, go);
     };
     bs.forEach((b, i) => { b.addEventListener('pointerenter', (e) => { if (e.pointerType === 'mouse') { hold = true; show(i); } }); b.addEventListener('focus', () => { if (b.matches(':focus-visible')) { hold = true; show(i); } }); });
-    p.querySelector('.pw-l').addEventListener('pointerleave', () => { hold = false; });
+    const pl = p.querySelector('.pw-l'); let t = 0;
+    pl.addEventListener('pointerleave', (e) => { if (e.pointerType === 'mouse') hold = false; });
+    ['touchstart', 'touchmove', 'touchend', 'touchcancel'].forEach((n) => pl.addEventListener(n, () => { hold = true; clearTimeout(t); t = setTimeout(() => { hold = false; }, 7000); }, { passive: true }));   // a finger on the list stops it from moving by itself
     p.querySelector('.pw-l').addEventListener('focusout', () => { hold = false; });
     new IntersectionObserver((e) => { seen = e[e.length - 1].isIntersecting; if (seen) get((k + 1) % ims.length); }, { threshold: .25 }).observe(p.querySelector('.pw-im'));
     setInterval(() => { if (seen && !hold && !calm() && !document.hidden && !$('tour').classList.contains('on')) show((k + 1) % ims.length); }, 4200);
@@ -781,7 +826,7 @@ DC.mount(document.querySelector('[data-sec="Contact"]'), Component);
   // the sukkah terrace: scroll tells it
   const sec = $('sukkah'), st = $('pk-st'), cv = $('pk-cv'), g = cv.getContext('2d'), copy = st.querySelector('.pk-b'), svg = st.querySelector('.pk-o');
   const N = 75, im = []; let step = 1, raf = 0, last = null, asked = false;
-  const load = () => { if (asked) return; asked = true; step = phone.matches ? 2 : 1; for (const s of [16, 8, 4, 2, 1]) for (let f = 0; f < N; f += s) if (f % step === 0 && !im[f]) { const i = im[f] = new Image(); i.onload = () => { i.ok = true; draw(); }; i.src = 'assets/tour/spirit/10/' + (step === 2 ? 'm/' : '') + String(f + 1).padStart(2, '0') + '.webp?v=3'; } };
+  const load = () => { if (asked) return; asked = true; step = phone.matches || (innerWidth <= 1100 && matchMedia('(pointer:coarse)').matches) ? 2 : 1; for (const s of [16, 8, 4, 2, 1]) for (let f = 0; f < N; f += s) if (f % step === 0 && !im[f]) { const i = im[f] = new Image(); i.onload = () => { i.ok = true; draw(); }; i.src = 'assets/tour/spirit/10/' + (step === 2 ? 'm/' : '') + String(f + 1).padStart(2, '0') + '.webp?v=3'; } };
   let at = 0;
   const draw = () => {
     for (let d = 0; d < N; d++) { const i = im[at - d] && im[at - d].ok ? im[at - d] : im[at + d] && im[at + d].ok ? im[at + d] : null; if (!i) continue; if (i === last) return; last = i; if (cv.width !== i.naturalWidth) { cv.width = i.naturalWidth; cv.height = i.naturalHeight; } g.drawImage(i, 0, 0); return; }
@@ -795,8 +840,9 @@ DC.mount(document.querySelector('[data-sec="Contact"]'), Component);
     if (r.top < vh * 2.5 && r.bottom > -vh) load(); else return;
     const p = calm() ? 1 : clamp(-r.top / (r.height - vh)), s = (a, b) => { const t = clamp((p - a) / (b - a)); return (t * t * (3 - 2 * t)).toFixed(3); }, v = { a1: calm() ? 1 : .35 + .65 * s(-.12, .02), a2: s(.02, .08), a3: s(.08, .14), out: s(.22, .3), dr: s(.26, .42), op: s(.36, .5), b: s(.4, .5), k1: s(.5, .57), k2: s(.57, .64), k3: s(.64, .71), k4: s(.7, .76) };
     for (const k in v) st.style.setProperty('--' + k, v[k]);
-    copy.inert = p < .7; at = Math.round(clamp((p - .36) / .6) * (N - 1) / step) * step; draw();
+    copy.classList.toggle('off', p < .7); at = Math.round(clamp((p - .36) / .6) * (N - 1) / step) * step; draw();
   }
+  copy.addEventListener('focusin', () => { if (copy.classList.contains('off')) setTimeout(() => scrollTo({ top: sec.getBoundingClientRect().top + scrollY + (sec.offsetHeight - innerHeight) * .85, behavior: 'auto' }), 60); });
   const on = () => { if (!raf) raf = requestAnimationFrame(update); };
   addEventListener('scroll', on, { passive: true }); addEventListener('resize', on); update();
   new MutationObserver(on).observe(root, { attributes: true, attributeFilter: ['class'] });
@@ -898,7 +944,7 @@ body:has(#rv-menu.is-open) .wafab{opacity:0;pointer-events:none;transform:transl
   const g = cv.getContext('2d'), tiny = document.createElement('canvas'), tg = tiny.getContext('2d'), soft = document.createElement('canvas'), sg = soft.getContext('2d');
   const FRAMES = 75; let FADE = .07;                       // the last 7% of an area dissolves into the first frame of the next
   const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
-  const calm = matchMedia('(prefers-reduced-motion: reduce)');
+  const rmq = matchMedia('(prefers-reduced-motion: reduce)'), calm = { get matches() { return rmq.matches || document.documentElement.classList.contains('a11y-still'); } };
   let T = null, key = '', step = 1, sets = [], seg = 1, cur = 0, shown = -1, raf = 0, auto = null, drawn = '', opener = null, dirty = true;
 
   // ---- frames: coarse first, then the gaps, so an area can be scrubbed long before it has fully loaded
@@ -1005,7 +1051,7 @@ body:has(#rv-menu.is-open) .wafab{opacity:0;pointer-events:none;transform:transl
   // ---- open / close
   const behind = () => [...document.body.children].filter((e) => e !== box && !/^(SCRIPT|STYLE)$/.test(e.tagName));
   function open(k) {
-    if (!TOURS[k]) return; key = k; T = TOURS[k]; FADE = T.still ? .22 : .07; step = innerWidth <= 760 ? 2 : 1; sets = []; cur = 0; shown = -1; seg = 1; drawn = ''; dirty = true; auto = null; opener = document.activeElement;
+    if (!TOURS[k]) return; key = k; T = TOURS[k]; FADE = T.still ? .22 : .07; step = innerWidth <= 760 || (innerWidth <= 1100 && matchMedia('(pointer:coarse)').matches) ? 2 : 1; sets = []; cur = 0; shown = -1; seg = 1; drawn = ''; dirty = true; auto = null; opener = document.activeElement;
     $('tour-p').textContent = T.name; $('tour-t').textContent = ''; box.classList.remove('moved'); g.clearRect(0, 0, cv.width, cv.height);
     list.innerHTML = ''; T.areas.forEach((n, i) => { const li = document.createElement('li'), b = document.createElement('button'), t = document.createElement('b'); b.type = 'button'; b.setAttribute('aria-label', n); t.textContent = n; b.append(t, document.createElement('i')); b.onclick = () => go(i, true); li.append(b); if (isBonus(i)) li.className = 'bn'; list.append(li); });
     box.classList.add('on'); behind().forEach((e) => { e.inert = true; }); size(); sc.scrollTop = 0; cancelAnimationFrame(raf); raf = requestAnimationFrame(tick); sc.focus({ preventScroll: true });
@@ -1016,8 +1062,8 @@ body:has(#rv-menu.is-open) .wafab{opacity:0;pointer-events:none;transform:transl
     box.classList.remove('on'); cancelAnimationFrame(raf); auto = null; behind().forEach((e) => { e.inert = false; }); setTimeout(() => { if (!box.classList.contains('on')) sets = []; }, 600);
     if (opener && opener.focus) opener.focus({ preventScroll: true });
   }
-  const close = () => { if (history.state && history.state.tour) history.back(); else shut(); };
-  addEventListener('popstate', shut);
+  let closing = false; const close = () => { if (closing || !box.classList.contains('on')) return; if (history.state && history.state.tour) { closing = true; history.back(); } else shut(); };
+  addEventListener('popstate', () => { closing = false; shut(); });
   $('tour-x').onclick = close; $('tour-next').onclick = () => { const a = Math.max(0, shown); if (a < T.areas.length - 1) go(a + 1, true); else close(); };
   document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && box.classList.contains('on')) close(); });
   document.querySelectorAll('[data-tour]').forEach((b) => b.addEventListener('click', () => { const a = +b.dataset.area || 0; open(b.dataset.tour); if (a) { size(); go(a, true); } }));

@@ -32,8 +32,8 @@
   .svh-bg{object-position:38% 50%}
   .svh-sh{background:linear-gradient(0deg,rgba(8,18,15,.86),rgba(8,18,15,.34) 62%,rgba(8,18,15,.5))}
   .svh-logo{width:37.5%;height:18vw;padding:0 4vw}
-  .svh-w{top:44%;height:15%}
-  .svh-st{left:0;top:62.5%;width:100%;padding:0 5vw;font-size:5.6vw;line-height:1.25}
+  .svh-w{top:45%;height:11vw}
+  .svh-st{left:0;top:calc(45% + 16vw);width:100%;padding:0 5vw;font-size:5.6vw;line-height:1.25}
   .svh-cta{left:auto;right:0;top:auto;bottom:0;width:50%;height:15vw;font-size:14px;text-underline-offset:4px}
 }
 @media (prefers-reduced-motion:reduce){.svh-bg,.svh-w svg{animation:none}.sv-in{transition:none !important}}

@@ -14,9 +14,9 @@
   let seen = false, held = false, ended = false, small = null, open = 1, lr = 0, raf = 0, was;
   const source = () => { if (small === phone.matches) return; small = phone.matches; const s = small ? '-sm' : ''; v.poster = 'assets/services/film' + s + '.jpg'; v.src = 'assets/services/film' + s + '.mp4?v=2'; };
   const sync = () => { if (seen && !held && !ended && !calm()) { const p = v.play(); if (p) p.catch(() => {}); } else v.pause(); };
-  const lock = () => { ui.inert = ended || open < .6; };
+  const lock = () => { ui.inert = ended && !phone.matches; ui.classList.toggle('off', open < .6); };   // reachable by keyboard before the frame has opened
   const mark = () => { const p = v.paused; sec.classList.toggle('paused', p); pp.setAttribute('aria-label', p ? 'Play the film' : 'Pause the film'); };
-  const finish = (on) => { ended = on; sec.classList.toggle('ended', on); end.inert = !on; lock(); };
+  const finish = (on) => { const held = on && ui.contains(document.activeElement); ended = on; sec.classList.toggle('ended', on); end.inert = !on; lock(); if (held) $('svf-again').focus({ preventScroll: true }); };
   const start = (t) => { finish(false); held = false; v.currentTime = t; v.play().catch(() => {}); };
   function show() {
     const t = v.currentTime; let k = 0; while (k < LAST && t >= AT[k + 1]) k++;
@@ -29,6 +29,7 @@
   pp.onclick = () => { if (v.paused) { held = false; v.play().catch(() => {}); } else { held = true; v.pause(); } };
   $('svf-again').onclick = () => { start(0); pp.focus({ preventScroll: true }); };
   chs.forEach((b, i) => { b.onclick = () => start(i ? AT[i] + .1 : 0); });
+  ui.addEventListener('focusin', () => { if (open < .6) setTimeout(() => scrollTo({ top: sec.getBoundingClientRect().top + scrollY + innerHeight, behavior: 'auto' }), 60); });
   source(); phone.addEventListener('change', () => { source(); sync(); }); show();
 
   // scroll: the frame opens; photos drift inside their cells

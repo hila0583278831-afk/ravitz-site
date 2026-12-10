@@ -19,8 +19,9 @@
 @media (hover:hover){.svb li:hover h3{transform:translateX(.9cqw)}}
 
 /* 02 the film: opens in the curve of the R, grows to the whole screen */
-.svf{background:#15241F;color:#F4F1EA;height:280vh}
-.svf-st{position:sticky;top:0;height:100vh;overflow:hidden;background:#15241F}
+.svf{background:#15241F;color:#F4F1EA}
+.js .svf{height:280vh}
+.svf-st{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:#15241F}
 .svf-fr{position:absolute;inset:0;background:#0C1613;clip-path:inset(var(--t,0) var(--r,0) var(--b,0) var(--l,0) round 0 var(--q,0) 0 0)}
 .svf-fr video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;transform:translateX(var(--x,0))}
 .svf-sh{position:absolute;inset:0;background:linear-gradient(0deg,rgba(8,16,13,.82) 0%,rgba(8,16,13,.34) 30%,rgba(8,16,13,0) 52%);opacity:var(--o,0)}
@@ -29,7 +30,7 @@
 .svf-in .sv-h{margin-top:1.6cqw;font-size:clamp(30px,4.3cqw,88px);white-space:nowrap}
 .svf-in .sv-p{margin-top:2.2cqw;max-width:30cqw;color:rgba(244,241,234,.86)}
 .svf-ui{position:absolute;left:7.85cqw;right:7.85cqw;bottom:34px;opacity:var(--o,0)}
-.svf-ui[inert]{visibility:hidden}
+.svf-ui[inert]{visibility:hidden} .svf-ui.off{pointer-events:none}
 .svf-c{position:relative;height:clamp(34px,4.6cqw,92px);margin-bottom:3cqw;font-family:"TelAviv Brutalist Regular",sans-serif;font-size:clamp(28px,4cqw,80px);line-height:1.1;text-shadow:0 2px 20px rgba(0,0,0,.4)}
 .svf-c span{position:absolute;left:0;bottom:0;white-space:nowrap;opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .8s cubic-bezier(.2,.8,.2,1)}
 .svf-c span.on{opacity:1;transform:none}
@@ -62,7 +63,7 @@
 .svr figure{position:relative;overflow:hidden}
 .svr figure img{position:absolute;left:0;top:-7%;width:100%;height:114%;object-fit:cover;transform:translate3d(0,var(--y,0),0);will-change:transform}
 .svr-b{display:flex;flex-direction:column;align-items:flex-start;padding:2.6cqw 2.8cqw 2.4cqw}
-.svr-n{font-family:"TelAviv Brutalist",sans-serif;font-weight:700;font-size:clamp(40px,4.6cqw,92px);line-height:1;color:#B08350}
+.svr-n{font-family:"TelAviv Brutalist",sans-serif;font-weight:700;font-size:clamp(40px,4.6cqw,92px);line-height:1;color:#9C6F3C}
 .svr h3{margin-top:1.5cqw;font-family:"TelAviv Brutalist Regular",sans-serif;font-weight:400;font-size:clamp(24px,2.5cqw,50px);line-height:1.05}
 .svr .svr-d{margin-top:1.1cqw;font-size:clamp(16px,1.2cqw,23px);line-height:1.5;color:rgba(30,51,46,.86)}
 .svr .svr-w{margin-top:.8cqw;font-size:clamp(15px,1.05cqw,20px);line-height:1.45;color:#6B4F22}
@@ -73,6 +74,7 @@
 /* 04 at a glance */
 .svt{background:#15241F;color:#F4F1EA;padding:9.5cqw 7.85cqw 10cqw}
 .svt .sv-h{margin-top:1.6cqw}
+.svt .svt-n{display:none;margin-top:5vw;font-size:16px;line-height:1.5;color:#E9D3A4}
 .svt table{width:100%;margin-top:4.6cqw;border-collapse:collapse;text-align:left}
 .svt th,.svt td{padding:1.35cqw 0;border-bottom:1px solid rgba(244,241,234,.2);font-weight:400;vertical-align:middle}
 .svt thead > tr > *{padding-bottom:1.5cqw;border-bottom-color:rgba(198,164,106,.8)}
@@ -97,12 +99,12 @@
   .svb-l .sv-h,.svr-t .sv-h,.svt .sv-h,.svf-in .sv-h{margin-top:4vw} .svb-l .sv-p,.svf-in .sv-p{margin-top:5vw;max-width:none}
   .svb-m{display:none} .svb ol{margin-top:10vw} .svb li{grid-template-columns:11vw 1fr;padding:6vw 0} .svb-n{padding-top:1vw} .svb li p{margin-top:2.4vw;max-width:none}
   /* phones: the film is cut upright and fills the width, no pinning */
-  .svf{height:auto} .svf-st{position:relative;height:auto;padding-top:18vw}
+  .js .svf{height:auto} .svf-st{position:relative;height:auto;padding-top:18vw}
   .svf-in .sv-h{font-size:10.6vw} .svf-fr video{transform:none}
   .svf-in{position:static;width:auto;transform:none;padding:0 6vw 9vw} .svf-in > *{opacity:1;transform:none}
   .svf-fr{position:relative;inset:auto;aspect-ratio:4/5;clip-path:inset(0 0 0 0 round 0 26vw 0 0)} .svf-sh{opacity:1}
   .svf-ui{position:relative;left:auto;right:auto;bottom:auto;opacity:1;padding:0 6vw 14vw;margin-top:-17vw}
-  .svf-c{height:11vw;margin-bottom:9vw;font-size:6.6vw} .svf-ui[inert]{visibility:visible} .svf.ended .svf-c{visibility:hidden}
+  .svf-c{height:11vw;margin-bottom:9vw;font-size:6.6vw} .svf.ended .svf-c{visibility:hidden}
   .svf-k{gap:8px;align-items:center} .svf-k .svf-ch{justify-content:center} .svf-ch b{display:none}
   .svf-end svg{width:58vw}
   .svr-t .sv-h{font-size:8.9vw}
@@ -111,9 +113,9 @@
   .svr article:nth-of-type(even){border-radius:26vw 0 0 0} .svr article:nth-of-type(even) figure{order:0}
   .svr figure{height:74vw} .svr-b{padding:7vw 6vw} .svr-n{display:none} .svr h3{margin:0;font-size:7vw} .svr .svr-d,.svr .svr-w{margin-top:3vw} .svr .sv-go{margin-top:7vw}
   .svr .svr-f{margin-top:9vw}
-  .svt{padding:18vw 6vw 16vw} .svt table{margin-top:9vw;table-layout:fixed} .svt th,.svt td{padding:4vw 2vw 4vw 0} .svt thead th{font-size:3.1vw;vertical-align:bottom} .svt thead th:first-child{width:38%} .svt thead th:not(:first-child),.svt td{width:31%}
-  .svt td{font-size:14px} .svt td span{gap:7px;align-items:flex-start} .svt td span::before{margin-top:.28em} .svt td.no span::before{margin-top:.65em}
-  .svt .su th,.svt .su td{padding:5vw 2vw 5vw 0} .svt .su th{padding-left:3.4vw;font-size:4.7vw;line-height:1.2} .svt .su td:last-child{border-radius:0 8vw 8vw 0}
+  .svt{padding:18vw 6vw 16vw} .svt table{margin-top:9vw;table-layout:fixed} .svt th,.svt td{padding:4vw 2vw 4vw 0} .svt thead th{font-size:max(12px,3.2vw);vertical-align:bottom} .svt thead th:first-child{width:38%} .svt thead th:not(:first-child),.svt td{width:31%}
+  .svt .bs{display:none} .svt-n{display:block !important} .svt td{font-size:15px} .svt td span{gap:7px;align-items:flex-start} .svt td span::before{margin-top:.28em} .svt td.no span::before{margin-top:.65em}
+  .svt .su th,.svt .su td{padding:5vw 2vw 5vw 0} .svt .su th{padding-left:3.4vw;font-size:4.7vw;line-height:1.2} .svt .su td:last-child{border-radius:0 8vw 8vw 0} .svt .su td.no span::before{display:none}
 }
 @media (prefers-reduced-motion:reduce){.svb li::before,.svb-m path,.svf-c span,.svf-end{transition:none !important}.svr figure img{transform:none}}
 html.a11y-still .svr figure img{transform:none}
