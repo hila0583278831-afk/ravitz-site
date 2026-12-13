@@ -12,7 +12,7 @@ const HOMES = [
 const esc = (s) => s.replace(/&/g, '&amp;');
 const pics = (a, first, eager) => a.map(([n, src], i) => `<img ${i === first ? 'class="on" ' : ''}${i === first ? `src="${src}"` : `data-src="${src}"`} alt="${i === first ? esc(n) : ''}"${eager ? '' : ' loading="lazy"'} decoding="async">`).join('');
 const list = (k, name, a, first) => `<ol class="pw-l">${a.map(([n], i) => `<li><button type="button" data-tour="${k}" data-area="${i}" data-i="${i}"${i === first ? ' class="on"' : ''} aria-haspopup="dialog" aria-label="${esc(n)}, open the tour of ${name} here">${esc(n)}</button></li>`).join('')}</ol>`;
-const BASE = '<ul><li>Ongoing management</li><li>Bills and payments</li><li>Maintenance</li><li>Financial reports</li><li>One contact</li></ul>';
+const BASE = (rep) => `<ul><li>Ongoing management</li><li>Bills and payments</li><li>Maintenance</li><li>${rep}</li><li>One contact</li></ul>`;   // the tower reports every six months, the residences every month
 
 const strips = [1, 2, 3, 4, 5, 6, 7, 8].map((n) => `assets/projects/strip-${n}.webp`);   // column cut-outs of: spirit/1/75, res1/1/01, spirit/5/70, res2/2/38, spirit/4/20, res3/1, res1/4/38, res3/5
 export const hero = `<div class="pjh" aria-hidden="true">${strips.map((s, i) => `<span style="--i:${i}"><img src="${s}" alt="" onload="this.parentNode.classList.add('in')"${i % 2 ? ' loading="lazy"' : ' fetchpriority="high"'}></span>`).join('')}</div>`;
@@ -31,7 +31,7 @@ export const body = `
     </div>
   </div>
   <div class="pw-x">
-    <div><h3>INCLUDED</h3>${BASE}</div>
+    <div><h3>INCLUDED</h3>${BASE('Reports every six months')}</div>
     <div class="pw-only"><h3>ONLY AT SPIRIT</h3><p>A terrace set aside for Sukkot, inside the building.</p></div>
   </div>
 </section></div>
@@ -63,7 +63,7 @@ ${HOMES.map((h) => `
     <button type="button" class="sv-go" data-tour="${h.k}" aria-haspopup="dialog">TAKE THE TOUR</button>
   </div>
   <div class="pw-x">
-    <div><h3>INCLUDED</h3>${BASE}</div>
+    <div><h3>INCLUDED</h3>${BASE('A monthly report')}</div>
     <div class="pw-only"><h3>ON REQUEST</h3><ul><li><a href="services.html#request">Airport pickup</a></li><li><a href="services.html#request">A full fridge</a></li><li><a href="services.html#request">Service staff</a></li><li><a href="services.html#request">Private chef</a></li></ul><p>Billed separately.</p></div>
   </div>
 </section></div>`).join('\n')}

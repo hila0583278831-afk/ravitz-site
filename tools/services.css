@@ -140,3 +140,6 @@ html.a11y-still .svr figure img{transform:none}
 }
 .svt-k{display:inline-flex;align-items:center;gap:8px;margin:10px 18px 0 0;white-space:nowrap;color:rgba(244,241,234,.9)}
 .svt-k i{width:12px;height:12px;border-radius:50%;background:var(--gold)} .svt-k.rq i{background:none;box-shadow:inset 0 0 0 2px var(--gold)}
+/* financial reports: how often, not just a dot */
+.svt .rp td span::before{display:none}
+@media (max-width:760px){ .svt tbody tr.rp{display:table-row} .svt .rp td span{font-size:15px;line-height:1.35} }
