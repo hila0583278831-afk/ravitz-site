@@ -2,6 +2,7 @@
   const root = document.documentElement, clamp = (v) => Math.min(1, Math.max(0, v)), $ = (id) => document.getElementById(id);
   const rm = matchMedia('(prefers-reduced-motion: reduce)'), phone = matchMedia('(max-width: 760px)');
   const calm = () => rm.matches || root.classList.contains('a11y-still');
+  const still = () => calm() || phone.matches;   // phones show the sukkah as one still block
 
   // each project: the list drives the picture; left alone, the pictures change by themselves
   document.querySelectorAll('.pw').forEach((p) => {
@@ -38,11 +39,11 @@
   function update() {
     raf = 0; const vh = innerHeight, r = sec.getBoundingClientRect(); outline();
     if (r.top < vh * 2.5 && r.bottom > -vh) load(); else return;
-    const p = calm() ? 1 : clamp(-r.top / (r.height - vh)), s = (a, b) => { const t = clamp((p - a) / (b - a)); return (t * t * (3 - 2 * t)).toFixed(3); }, v = { a1: calm() ? 1 : .35 + .65 * s(-.12, .02), a2: s(.02, .08), a3: s(.08, .14), out: s(.22, .3), dr: s(.26, .42), op: s(.36, .5), b: s(.4, .5), k1: s(.5, .57), k2: s(.57, .64), k3: s(.64, .71), k4: s(.7, .76) };
+    const p = still() ? 1 : clamp(-r.top / (r.height - vh)), s = (a, b) => { const t = clamp((p - a) / (b - a)); return (t * t * (3 - 2 * t)).toFixed(3); }, v = { a1: still() ? 1 : .35 + .65 * s(-.12, .02), a2: s(.02, .08), a3: s(.08, .14), out: s(.22, .3), dr: s(.26, .42), op: s(.36, .5), b: s(.4, .5), k1: s(.5, .57), k2: s(.57, .64), k3: s(.64, .71), k4: s(.7, .76) };
     for (const k in v) st.style.setProperty('--' + k, v[k]);
     copy.classList.toggle('off', p < .7); at = Math.round(clamp((p - .36) / .6) * (N - 1) / step) * step; draw();
   }
-  copy.addEventListener('focusin', () => { if (copy.classList.contains('off')) setTimeout(() => scrollTo({ top: sec.getBoundingClientRect().top + scrollY + (sec.offsetHeight - innerHeight) * .85, behavior: 'auto' }), 60); });
+  copy.addEventListener('focusin', () => { if (!still() && copy.classList.contains('off')) setTimeout(() => scrollTo({ top: sec.getBoundingClientRect().top + scrollY + (sec.offsetHeight - innerHeight) * .85, behavior: 'auto' }), 60); });
   const on = () => { if (!raf) raf = requestAnimationFrame(update); };
   addEventListener('scroll', on, { passive: true }); addEventListener('resize', on); update();
   new MutationObserver(on).observe(root, { attributes: true, attributeFilter: ['class'] });

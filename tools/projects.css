@@ -121,3 +121,21 @@ html:not(.js) .pk-a,html:not(.js) .pk-f,html:not(.js) .pk-o{display:none}
 }
 @media (max-width:760px) and (max-height:700px){ .pk-st{--ph:38svh} .pk-b li:nth-child(2){display:none} }
 @media (prefers-reduced-motion:reduce){.js .pk{height:auto}.pjh span{animation:none}.pw-im img,.pw-home .pw-im,.pw-l button,.pw-l button::before{transition:none !important}}
+/* phones, tidy: the sukkah is one calm block, the lists say it once, the area chips fade at the edge */
+@media (max-width:760px){
+  .pw .pw-l{-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 6vw,#000 calc(100% - 14vw),transparent);mask-image:linear-gradient(90deg,transparent 0,#000 6vw,#000 calc(100% - 14vw),transparent)}
+  .pw-full .pw-only{display:none}
+  .pw-full .pw-x ul,.pw-home .pw-x ul{display:grid;grid-template-columns:1fr 1fr;gap:0 5vw}
+  #residence-1 .pw-x,#residence-2 .pw-x{display:none}
+  #residence-3 .pw-x::before{content:"FOR EVERY RESIDENCE";display:block;margin-bottom:3vw;font-size:12px;letter-spacing:.26em;color:#7A5A26}
+  .js .pk{height:auto}
+  .pk-st{--pw:min(60vw,340px);--ph:calc(var(--pw) / .5624);position:relative;height:auto;padding:16vw 6vw}
+  .pk-a{display:none}
+  .pk-f{position:relative;left:auto;top:auto;clip-path:none}
+  .pk-o{left:6vw;top:16vw}
+  .pk-b{position:relative;left:auto;right:auto;top:auto;bottom:auto;margin-top:9vw}
+  .pk-b .sv-h{font-size:9vw;white-space:normal}
+  .pk-b li{padding:3.4vw 0;font-size:15px;line-height:1.45} .pk-b li b{font-size:17px}
+  .pk-b .sv-go{margin-top:6vw}
+  .pk-b li:nth-child(2){display:block !important}
+}

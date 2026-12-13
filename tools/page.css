@@ -37,3 +37,8 @@
   .svh-cta{left:auto;right:0;top:auto;bottom:0;width:50%;height:15vw;font-size:14px;text-underline-offset:4px}
 }
 @media (prefers-reduced-motion:reduce){.svh-bg,.svh-w svg{animation:none}.sv-in{transition:none !important}}
+/* phones: the same heading size as the home page; the big word keeps to the page margin */
+@media (max-width:760px){
+  .sv-h{font-size:9vw}
+  .svh-w{left:6vw;width:88vw;top:46%;height:9.7vw}
+}
