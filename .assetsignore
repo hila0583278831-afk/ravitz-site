@@ -7,3 +7,6 @@ README.md
 .git
 .wrangler
 node_modules
+.claude
+*.backup*
+*.ps1

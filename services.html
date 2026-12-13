@@ -13,19 +13,21 @@
 <meta property="og:title" content="Services | RAVITZ Property Management, Jerusalem">
 <meta property="og:description" content="What RAVITZ includes for every property it manages in Jerusalem, and what it arranges on request for private apartments: airport pickup, a full fridge, service staff and a private chef.">
 <meta property="og:locale" content="en_US">
-<meta property="og:url" content="https://hila0583278831-afk.github.io/ravitz-site/services.html">
-<meta property="og:image" content="https://hila0583278831-afk.github.io/ravitz-site/assets/og-services.jpg">
+<meta property="og:url" content="https://ravitz-site.hila0583278831.workers.dev/services">
+<meta property="og:image" content="https://ravitz-site.hila0583278831.workers.dev/assets/og-services.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Services | RAVITZ Property Management, Jerusalem">
-<meta name="twitter:image" content="https://hila0583278831-afk.github.io/ravitz-site/assets/og-services.jpg">
+<meta property="og:image:alt" content="What RAVITZ includes for every property it manages in Jerusalem, and what it arranges on request for private apartments: airport pickup, a full fridge, service staff and a private chef.">
+<meta name="twitter:image" content="https://ravitz-site.hila0583278831.workers.dev/assets/og-services.jpg">
 <link rel="preload" as="font" type="font/woff2" href="assets/f249efd1f1.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="assets/bb874b603b.woff2" crossorigin>
+<link rel="canonical" href="https://ravitz-site.hila0583278831.workers.dev/services">
 <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon-64.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Services | RAVITZ Property Management, Jerusalem">
 <meta name="twitter:description" content="What RAVITZ includes for every property it manages in Jerusalem, and what it arranges on request for private apartments: airport pickup, a full fridge, service staff and a private chef.">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://ravitz-site.hila0583278831.workers.dev/services","url":"https://ravitz-site.hila0583278831.workers.dev/services","name":"Services | RAVITZ Property Management, Jerusalem","description":"What RAVITZ includes for every property it manages in Jerusalem, and what it arranges on request for private apartments: airport pickup, a full fridge, service staff and a private chef.","about":{"@id":"https://ravitz-site.hila0583278831.workers.dev/#org"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://ravitz-site.hila0583278831.workers.dev/"},{"@type":"ListItem","position":2,"name":"Services","item":"https://ravitz-site.hila0583278831.workers.dev/services"}]}]}</script>
 <style>
 
 body{margin:0;background:#1E332E}
@@ -89,8 +91,10 @@ html{overflow-x:clip}
 .menu.is-open .mi:nth-child(7){transition-delay:.77s}
 .menu.is-open .mi:nth-child(8){transition-delay:.84s}
 .mlink[aria-current="page"]{color:#C2A468 !important}
-/* phones: the half-screen panel becomes a full-screen menu with thumb-sized links */
-@media (max-width:760px){
+/* phones and portrait tablets: the half-screen panel becomes a full-screen menu with thumb-sized links */
+#rv-menu{overflow-y:auto;overscroll-behavior:contain}
+@media (max-height:700px) and (min-width:761px){ #rv-menu{padding-top:96px !important} #rv-menu .mlink{padding-top:.5cqw !important;padding-bottom:.5cqw !important} }
+@media (max-width:760px), (max-width:1100px) and (orientation:portrait){
   #rv-menu{width:100vw !important;height:100vh !important;height:100dvh !important;padding:108px 28px calc(84px + env(safe-area-inset-bottom)) !important;overflow-y:auto}
   #rv-menu nav{margin-top:auto;margin-bottom:auto}
   #rv-menu .mlink{gap:16px !important;padding:13px 0 !important;font-size:clamp(20px, 6.6vw, 34px) !important;line-height:1.05 !important;white-space:nowrap}
@@ -134,7 +138,7 @@ html{overflow-x:clip}
 .rvab svg{width:24px;height:24px;fill:#C6A46A}
 .rvap{position:absolute;left:0;bottom:60px;width:272px;box-sizing:border-box;padding:18px;background:#EFEBE3;color:#1E332E;border-radius:10px;box-shadow:0 20px 50px rgba(8,16,13,.35);display:none}
 .rvap.on{display:block}
-.rvap h2{margin:0 0 12px;font-family:'TelAviv Brutalist Regular',sans-serif;font-weight:400;font-size:14px;letter-spacing:.16em}
+.rvap h2,.rvap .rvah{margin:0 0 12px;font-family:'TelAviv Brutalist Regular',sans-serif;font-weight:400;font-size:14px;letter-spacing:.16em}
 .rvag{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .rvao{all:unset;box-sizing:border-box;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;min-height:64px;padding:8px;border:1px solid rgba(30,51,46,.2);border-radius:8px;font-size:12px;line-height:1.2;text-align:center;cursor:pointer;color:#1E332E}
 .rvao:hover{border-color:#9A7638}
@@ -151,6 +155,12 @@ html.a11y-contrast.a11y-gray main > div:not(:first-child){filter:grayscale(1) co
 html.a11y-links a{text-decoration:underline !important;text-underline-offset:3px}
 html.a11y-font body *:not(svg):not(svg *){font-family:Arial,Helvetica,sans-serif !important;letter-spacing:.02em !important}
 html.a11y-still *,html.a11y-still *::before,html.a11y-still *::after{animation:none !important;transition:none !important;scroll-behavior:auto !important}
+html.a11y-still .ab-frame path{stroke-dashoffset:0 !important}
+html.a11y-contrast.a11y-gray section.hg > *:not(#rv-menu):not(#rv-burger):not(.rva){filter:grayscale(1) contrast(1.35)}
+html.a11y-gray .wafab{filter:grayscale(1)}
+/* larger text: the reading text grows by a sixth */
+html.a11y-text :is(main p,main li,main label,main td,main th,main blockquote,main figcaption,.ds,.hs-r span,.ktdb){zoom:1.16}
+@media (min-width:1101px), (min-width:761px) and (orientation:landscape){ html.a11y-text .pn .ds{zoom:1.06} }   /* the desktop cards have a fixed height */
 /* phones, every page: one small menu button and WhatsApp only; the accessibility options open from the menu */
 .m-a11y{display:none}
 @media (max-width:760px), (max-width:1100px) and (orientation:portrait){
@@ -211,6 +221,10 @@ body{background:#1E332E}
 .ktf input:focus,.ktf select:focus,.ktf textarea:focus{border-bottom-color:#C6A46A}
 .ktf textarea{resize:vertical;min-height:2.4em}
 .ktf input,.ktf select,.ktf textarea{border-bottom-color:rgba(239,235,227,.5) !important}
+.ktf input:focus-visible,.ktf select:focus-visible,.ktf textarea:focus-visible{outline:2px solid #C6A46A;outline-offset:4px;border-bottom-color:#C6A46A !important}
+.ktf select{padding-right:28px !important;cursor:pointer;background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='14' height='9' viewBox='0 0 14 9'><path d='M1 1l6 6 6-6' fill='none' stroke='%23C6A46A' stroke-width='1.6'/></svg>") no-repeat right 4px center}
+.kthp{position:absolute !important;left:-9999px !important;width:1px;height:1px;overflow:hidden}
+@media (max-width:480px){ .ktdb{padding:56px 22px 28px} }
 .ktnote{grid-column:1 / -1;margin:0;font-size:max(.75rem,.72cqw);line-height:1.6;color:rgba(239,235,227,.62)}
 .ktlegal{position:absolute;left:7.8472cqw;right:7.8472cqw;top:69.7222cqw;display:flex;align-items:center;justify-content:space-between}
 .ktlegal nav{display:flex;gap:1.9444cqw}
@@ -308,6 +322,8 @@ body{background:#1E332E}
   .sv-h{font-size:9vw}
   .svh-w{left:6vw;width:88vw;top:46%;height:9.7vw}
 }
+/* portrait tablets keep the desktop layout of the inner pages: long headings may wrap instead of being cut */
+@media (min-width:761px) and (max-width:1100px){ .pw-home .sv-h,.svr-t .sv-h,.svf-in .sv-h{white-space:normal} }
 /* ---- Services page ---- */
 /* 01 the base */
 .svb{background:#EFEBE3;color:#1E332E;padding:9.5cqw 7.85cqw 9cqw;display:grid;grid-template-columns:34cqw 1fr;column-gap:6cqw;align-items:start}
@@ -480,19 +496,19 @@ html.a11y-still .svr figure img{transform:none}
     </g>
   </svg>
   <div class="svh-w" aria-hidden="true"><svg viewBox="0 0 703 578" preserveAspectRatio="none" style="left:1.125%;--i:0"><text x="-31" y="578">S</text></svg><svg viewBox="0 0 625 578" preserveAspectRatio="none" style="left:13.625%;--i:1"><text x="-63" y="578">E</text></svg><svg viewBox="0 0 718 578" preserveAspectRatio="none" style="left:26.125%;--i:2"><text x="-63" y="578">R</text></svg><svg viewBox="0 0 859 578" preserveAspectRatio="none" style="left:38.625%;--i:3"><text x="0" y="578">V</text></svg><svg viewBox="0 0 171 578" preserveAspectRatio="none" style="left:54.88%;width:2.74%;--i:4"><text x="-63" y="578">I</text></svg><svg viewBox="0 0 735 578" preserveAspectRatio="none" style="left:63.625%;--i:5"><text x="-31" y="578">C</text></svg><svg viewBox="0 0 625 578" preserveAspectRatio="none" style="left:76.125%;--i:6"><text x="-63" y="578">E</text></svg><svg viewBox="0 0 703 578" preserveAspectRatio="none" style="left:88.625%;--i:7"><text x="-31" y="578">S</text></svg></div>
-  <a class="svh-logo" href="index.html" aria-label="RAVITZ, home page"><img src="assets/7a06afe971.png" alt=""></a>
+  <a class="svh-logo" href="./" aria-label="RAVITZ, home page"><img src="assets/7a06afe971.png" alt=""></a>
   <p class="svh-st ui">The care every property receives.<br>And the comforts kept for our residences.</p>
   <a class="svh-cta" href="#contact">Book a private meeting</a>
   <!-- MENU: full right half, opens from the burger in the top-right cell -->
   <div id="rv-menu" data-bind-class="menuClass" role="dialog" aria-modal="true" aria-label="Menu" style="position: fixed; top: 0; right: 0; width: 50vw; height: 100vh; z-index: 940; padding-top: 11cqw !important; background: #1E332E; box-sizing: border-box; padding: 11cqw 4cqw 3cqw 5cqw; display: flex; flex-direction: column; justify-content: space-between">
     <nav aria-label="Main" style="display: flex; flex-direction: column">
-      <a class="mi mlink" href="index.html#about" data-on-click="go" style="display: flex; align-items: baseline; gap: 1.4cqw; padding: 0.55cqw 0; border-top: 1px solid rgba(241,235,221,0.14); text-decoration: none; color: #F1EBDD; font-family: 'TelAviv Brutalist', sans-serif; font-weight: 700; font-size: 2.5cqw; line-height: 1.1"><span class="mnum" style="font-family: 'Ping HL', sans-serif; font-weight: 500; font-size: 0.85cqw; color: #A3A9AE">01</span>ABOUT</a>
-      <a class="mi mlink" href="index.html#expertise" data-on-click="go" style="display: flex; align-items: baseline; gap: 1.4cqw; padding: 0.55cqw 0; border-top: 1px solid rgba(241,235,221,0.14); text-decoration: none; color: #F1EBDD; font-family: 'TelAviv Brutalist', sans-serif; font-weight: 700; font-size: 2.5cqw; line-height: 1.1"><span class="mnum" style="font-family: 'Ping HL', sans-serif; font-weight: 500; font-size: 0.85cqw; color: #A3A9AE">02</span>EXPERTISE</a>
+      <a class="mi mlink" href="./#about" data-on-click="go" style="display: flex; align-items: baseline; gap: 1.4cqw; padding: 0.55cqw 0; border-top: 1px solid rgba(241,235,221,0.14); text-decoration: none; color: #F1EBDD; font-family: 'TelAviv Brutalist', sans-serif; font-weight: 700; font-size: 2.5cqw; line-height: 1.1"><span class="mnum" style="font-family: 'Ping HL', sans-serif; font-weight: 500; font-size: 0.85cqw; color: #A3A9AE">01</span>ABOUT</a>
+      <a class="mi mlink" href="./#expertise" data-on-click="go" style="display: flex; align-items: baseline; gap: 1.4cqw; padding: 0.55cqw 0; border-top: 1px solid rgba(241,235,221,0.14); text-decoration: none; color: #F1EBDD; font-family: 'TelAviv Brutalist', sans-serif; font-weight: 700; font-size: 2.5cqw; line-height: 1.1"><span class="mnum" style="font-family: 'Ping HL', sans-serif; font-weight: 500; font-size: 0.85cqw; color: #A3A9AE">02</span>EXPERTISE</a>
       <a class="mi mlink" href="services.html" aria-current="page" style="display: flex; align-items: baseline; gap: 1.4cqw; padding: 0.55cqw 0; border-top: 1px solid rgba(241,235,221,0.14); text-decoration: none; color: #F1EBDD; font-family: 'TelAviv Brutalist', sans-serif; font-weight: 700; font-size: 2.5cqw; line-height: 1.1"><span class="mnum" style="font-family: 'Ping HL', sans-serif; font-weight: 500; font-size: 0.85cqw; color: #A3A9AE">03</span>SERVICES</a>
       <a class="mi mlink" href="projects.html" style="display: flex; align-items: baseline; gap: 1.4cqw; padding: 0.55cqw 0; border-top: 1px solid rgba(241,235,221,0.14); text-decoration: none; color: #F1EBDD; font-family: 'TelAviv Brutalist', sans-serif; font-weight: 700; font-size: 2.5cqw; line-height: 1.1"><span class="mnum" style="font-family: 'Ping HL', sans-serif; font-weight: 500; font-size: 0.85cqw; color: #A3A9AE">04</span>PROJECTS</a>
-      <a class="mi mlink" href="index.html#property-types" data-on-click="go" style="display: flex; align-items: baseline; gap: 1.4cqw; padding: 0.55cqw 0; border-top: 1px solid rgba(241,235,221,0.14); text-decoration: none; color: #F1EBDD; font-family: 'TelAviv Brutalist', sans-serif; font-weight: 700; font-size: 2.5cqw; line-height: 1.1"><span class="mnum" style="font-family: 'Ping HL', sans-serif; font-weight: 500; font-size: 0.85cqw; color: #A3A9AE">05</span>PROPERTY TYPES</a>
-      <a class="mi mlink" href="index.html#peace-of-mind" data-on-click="go" style="display: flex; align-items: baseline; gap: 1.4cqw; padding: 0.55cqw 0; border-top: 1px solid rgba(241,235,221,0.14); text-decoration: none; color: #F1EBDD; font-family: 'TelAviv Brutalist', sans-serif; font-weight: 700; font-size: 2.5cqw; line-height: 1.1"><span class="mnum" style="font-family: 'Ping HL', sans-serif; font-weight: 500; font-size: 0.85cqw; color: #A3A9AE">06</span>PEACE OF MIND</a>
-      <a class="mi mlink" href="index.html#testimonials" data-on-click="go" style="display: flex; align-items: baseline; gap: 1.4cqw; padding: 0.55cqw 0; border-top: 1px solid rgba(241,235,221,0.14); text-decoration: none; color: #F1EBDD; font-family: 'TelAviv Brutalist', sans-serif; font-weight: 700; font-size: 2.5cqw; line-height: 1.1"><span class="mnum" style="font-family: 'Ping HL', sans-serif; font-weight: 500; font-size: 0.85cqw; color: #A3A9AE">07</span>TESTIMONIALS</a>
+      <a class="mi mlink" href="./#property-types" data-on-click="go" style="display: flex; align-items: baseline; gap: 1.4cqw; padding: 0.55cqw 0; border-top: 1px solid rgba(241,235,221,0.14); text-decoration: none; color: #F1EBDD; font-family: 'TelAviv Brutalist', sans-serif; font-weight: 700; font-size: 2.5cqw; line-height: 1.1"><span class="mnum" style="font-family: 'Ping HL', sans-serif; font-weight: 500; font-size: 0.85cqw; color: #A3A9AE">05</span>PROPERTY TYPES</a>
+      <a class="mi mlink" href="./#peace-of-mind" data-on-click="go" style="display: flex; align-items: baseline; gap: 1.4cqw; padding: 0.55cqw 0; border-top: 1px solid rgba(241,235,221,0.14); text-decoration: none; color: #F1EBDD; font-family: 'TelAviv Brutalist', sans-serif; font-weight: 700; font-size: 2.5cqw; line-height: 1.1"><span class="mnum" style="font-family: 'Ping HL', sans-serif; font-weight: 500; font-size: 0.85cqw; color: #A3A9AE">06</span>PEACE OF MIND</a>
+      <a class="mi mlink" href="./#testimonials" data-on-click="go" style="display: flex; align-items: baseline; gap: 1.4cqw; padding: 0.55cqw 0; border-top: 1px solid rgba(241,235,221,0.14); text-decoration: none; color: #F1EBDD; font-family: 'TelAviv Brutalist', sans-serif; font-weight: 700; font-size: 2.5cqw; line-height: 1.1"><span class="mnum" style="font-family: 'Ping HL', sans-serif; font-weight: 500; font-size: 0.85cqw; color: #A3A9AE">07</span>TESTIMONIALS</a>
       <a class="mi mlink" href="#contact" data-on-click="go" style="display: flex; align-items: baseline; gap: 1.4cqw; padding: 0.55cqw 0; border-top: 1px solid rgba(241,235,221,0.14); border-bottom: 1px solid rgba(241,235,221,0.14); text-decoration: none; color: #F1EBDD; font-family: 'TelAviv Brutalist', sans-serif; font-weight: 700; font-size: 2.5cqw; line-height: 1.1"><span class="mnum" style="font-family: 'Ping HL', sans-serif; font-weight: 500; font-size: 0.85cqw; color: #A3A9AE">08</span>CONTACT</a>
     </nav>
     <div style="display: flex; align-items: center; justify-content: space-between; gap: 2cqw">
@@ -508,8 +524,8 @@ html.a11y-still .svr figure img{transform:none}
   <!-- ACCESSIBILITY: small fixed button, bottom-left -->
   <div class="rva">
     <button type="button" class="rvab" id="rva-b" aria-expanded="false" aria-controls="rva-p" aria-label="Accessibility options"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="4" r="2"></circle><path d="M20 8.6c-2.6.6-5.3.9-8 .9s-5.4-.3-8-.9l-.5 1.9c2.1.5 4.3.8 6.5.9V14l-2 7.4 1.9.6L12 15.6l2.1 6.3 1.9-.6-2-7.4v-2.6c2.2-.1 4.4-.4 6.5-.9z"></path></svg></button>
-    <div class="rvap" id="rva-p" role="dialog" aria-label="Accessibility options">
-      <h2>ACCESSIBILITY</h2>
+    <div class="rvap" id="rva-p" role="dialog" aria-modal="false" aria-labelledby="rva-h">
+      <p class="rvah" id="rva-h">ACCESSIBILITY</p>
       <div class="rvag">
         <button type="button" class="rvao" data-a="text" aria-pressed="false"><b>A+</b>Larger text</button>
         <button type="button" class="rvao" data-a="contrast" aria-pressed="false"><b>◐</b>High contrast</button>
@@ -640,6 +656,7 @@ html.a11y-still .svr figure img{transform:none}
       <a class="ktwa" href="https://wa.me/972545054046" target="_blank" rel="noopener" aria-label="WhatsApp (opens in a new tab)">WhatsApp</a>
     </div>
     <form class="ktfm" id="kt-form" data-on-submit="submit">
+      <label class="kthp" aria-hidden="true">Leave this empty<input name="_honey" type="text" tabindex="-1" autocomplete="off"></label>
       <span class="ktk">PRIVATE MEETING REQUEST</span>
       <label class="ktf">FULL NAME *<input name="name" type="text" autocomplete="name" required></label><label class="ktf">PHONE *<input name="phone" type="tel" autocomplete="tel" required></label>
       <label class="ktf w">EMAIL<input name="email" type="email" autocomplete="email"></label>
@@ -664,18 +681,18 @@ html.a11y-still .svr figure img{transform:none}
   <g fill="url(#ktG)" transform="scale(0.41837)"><path d="M11 0 H396 A125 104 0 0 1 400 208 H307 Z"></path><path d="M0 22 V392 H193 V294 L287 223 Z"></path><path d="M213 307 L280 392 H498 L365 228 H313 Z"></path></g><path fill="#FFFFFF" fill-rule="evenodd" d="M879.33 4.17 L878.50 7.00 L878.50 25.50 L879.17 28.17 L881.17 29.50 L1007.33 29.50 L1008.50 30.00 L1008.83 31.00 L875.00 144.50 L873.67 148.17 L873.50 163.17 L874.00 165.50 L875.17 167.00 L876.50 167.50 L1059.83 167.50 L1061.83 166.17 L1062.50 164.33 L1062.50 144.67 L1061.33 142.67 L1059.17 141.83 L927.50 141.83 L926.00 140.83 L927.83 138.17 L1058.00 28.33 L1059.33 26.33 L1060.00 23.50 L1060.00 6.83 L1059.00 4.00 L1057.00 3.17 L881.17 3.17 Z M654.17 5.83 L654.17 28.33 L654.83 29.83 L656.83 31.00 L741.17 31.00 L743.67 32.83 L744.17 34.33 L744.17 164.50 L744.67 166.00 L747.17 167.50 L772.50 167.50 L774.50 166.67 L775.50 164.67 L775.50 34.67 L776.17 32.67 L778.67 31.00 L863.00 31.00 L865.17 29.50 L865.67 28.17 L865.67 6.17 L865.00 4.17 L863.00 3.17 L656.83 3.17 L655.33 3.67 Z M612.67 3.17 L610.50 4.33 L609.83 6.33 L609.83 164.50 L610.83 166.67 L612.50 167.50 L638.83 167.50 L640.83 166.17 L641.50 164.50 L641.50 6.50 L640.83 4.33 L638.83 3.17 Z M377.83 5.17 L465.00 165.17 L468.83 167.50 L510.17 167.50 L512.50 166.67 L515.50 162.50 L600.33 7.17 L601.17 4.67 L599.50 3.17 L570.17 3.17 L567.00 4.67 L495.50 136.50 L492.33 138.17 L486.17 138.00 L484.33 137.17 L482.17 134.83 L412.17 4.83 L408.83 3.17 L379.50 3.17 L378.00 4.00 Z M229.17 165.17 L229.33 166.67 L230.50 167.50 L260.00 167.50 L263.67 165.17 L332.17 35.50 L335.50 32.33 L340.33 31.67 L344.17 32.50 L347.17 35.67 L383.17 102.17 L416.17 165.17 L420.00 167.50 L449.50 167.50 L451.00 166.33 L449.17 161.50 L363.67 5.33 L361.83 3.67 L360.17 3.17 L319.00 3.17 L315.50 5.00 Z "></path></svg></div>
     <div class="ktdlg" id="kt-privacy" role="dialog" aria-modal="true" aria-labelledby="kt-privacy-h"><div class="ktdb"><button type="button" class="ktdx" aria-label="Close">×</button><h3 id="kt-privacy-h">PRIVACY POLICY</h3><p><em>Last updated: November 18, 2026</em></p>
 <p>This website is operated by [LEGAL ENTITY NAME] ("RAVITZ", "we"), [COMPANY / BUSINESS ID], [REGISTERED ADDRESS], Israel. Contact for privacy matters: office@zravitz.com.</p>
-<h4>What we collect</h4><p>When you send a meeting request we receive your full name, phone number, email address, the option you choose under "I am" and your message. If you contact us by phone, email or WhatsApp, we receive the details you share there. We do not use cookies, analytics or advertising trackers on this website. Our hosting provider, GitHub Pages (GitHub, Inc.), processes technical data such as your IP address to deliver the site securely.</p>
+<h4>What we collect</h4><p>When you send a meeting request we receive your full name, phone number, email address, the option you choose under "I am" and your message. If you contact us by phone, email or WhatsApp, we receive the details you share there. We do not use cookies, analytics or advertising trackers on this website. If you change the accessibility options, your choice is saved in your own browser (local storage) so it stays the same on the next page; it is never sent to us. Our hosting providers, Cloudflare, Inc. and GitHub Pages (GitHub, Inc.), process technical data such as your IP address to deliver the site securely.</p>
 <h4>Why we use it</h4><p>Only to reply to your enquiry, arrange a meeting and, if you become a client, provide our property-management services. You are not legally required to give us any information, but without contact details we cannot reply. We will not send you marketing messages unless you separately agree to receive them.</p>
-<h4>Who receives it</h4><p>RAVITZ staff who handle your request, and service providers acting on our behalf: FormSubmit (formsubmit.co), which forwards the form to our email inbox, and GitHub Pages (GitHub, Inc.). If you choose to contact us on WhatsApp, your message is also processed by WhatsApp (Meta) under its own privacy policy. We do not sell your information.</p>
+<h4>Who receives it</h4><p>RAVITZ staff who handle your request, and service providers acting on our behalf: FormSubmit (formsubmit.co), which forwards the form to our email inbox, and our hosting providers Cloudflare, Inc. and GitHub Pages (GitHub, Inc.). These providers may process the data outside Israel, including in the United States, under their own security and privacy commitments. If you choose to contact us on WhatsApp, your message is also processed by WhatsApp (Meta) under its own privacy policy. We do not sell your information.</p>
 <h4>How long we keep it</h4><p>Enquiries that do not lead to an engagement are deleted within 24 months. Client information is kept as long as required by our agreement and by Israeli law.</p>
-<h4>Security</h4><p>We use reasonable measures to protect your data, including encrypted transmission, restricted access and two-factor authentication on our accounts.</p>
+<h4>Security</h4><p>We use reasonable measures to protect your data, including encrypted transmission and restricted access.</p>
 <h4>Your rights</h4><p>Under the Israeli Privacy Protection Law you may request access to your information and ask for it to be corrected or deleted. If you are in the EU or UK you also have rights to object, restrict processing and data portability, and to complain to your local data protection authority. To exercise any right, email office@zravitz.com.</p>
 <h4>Testimonials</h4><p>Testimonials and the video on this site are published with the consent of the people who appear in them.</p></div></div>
     <div class="ktdlg" id="kt-access" role="dialog" aria-modal="true" aria-labelledby="kt-access-h"><div class="ktdb"><button type="button" class="ktdx" aria-label="Close">×</button><h3 id="kt-access-h">ACCESSIBILITY STATEMENT</h3>
 <p>RAVITZ believes everyone should be able to use our website easily, independently and with dignity. This website was adjusted under the Equal Rights for Persons with Disabilities Act, 5758-1998, and the Equal Rights for Persons with Disabilities (Service Accessibility Adjustments) Regulations, 5773-2013, and aims to meet Israeli Standard SI 5568 (based on WCAG 2.0, level AA).</p>
 <h4>Adjustments on this site</h4><ul><li>Keyboard navigation with visible focus indicators; the menu and video window close with the Esc key.</li><li>Headings, landmarks and labelled controls for screen readers.</li><li>Text descriptions for content images; decorative elements are hidden from assistive technology.</li><li>Animations respect the system "reduce motion" setting.</li><li>Labelled form fields with required-field markers.</li><li>The video testimonial includes on-screen English captions.</li></ul>
-<h4>Known limitations</h4><p>Some parts of the site may not yet be fully accessible, including some scroll-driven animations. If anything is hard to use, contact us and we will provide the information or service another way.</p>
-<h4>Accessibility coordinator</h4><p>Name: Zeev Ravitz<br>Phone: 054-505-4046<br>Email: office@zravitz.com</p>
+<h4>Known limitations</h4><p>Some parts of the site may not yet be fully accessible, including some scroll-driven sections, which keep moving with the scroll even when "Stop animations" or the system "reduce motion" setting is on. If anything is hard to use, contact us and we will provide the information or service another way.</p>
+<h4>Accessibility coordinator</h4><p>Name: Zeev Ravitz<br>Phone: 054-505-4046 or 053-493-8746<br>Email: office@zravitz.com</p>
 <p><em>This statement was last updated on 18 November 2026.</em></p></div></div>
     <footer class="ktlegal"><nav aria-label="Legal"><button type="button" class="ktlk" data-dlg="kt-privacy">Privacy policy</button><button type="button" class="ktlk" data-dlg="kt-access">Accessibility statement</button></nav>
       <a class="ktcr" href="https://wa.me/972559653225" target="_blank" rel="noopener" aria-label="Website by HILA IVGY, chat on WhatsApp (opens in a new tab)"><span>WEBSITE BY</span><img src="assets/440505fbce.png" alt="HILA IVGY"></a></footer>
@@ -735,7 +752,7 @@ class Component extends DCLogic {
       if (!this.state.open) return;
       if (e.key === 'Escape') { this.setState({ open: false }); return; }
       if (e.key === 'Tab') {   // keep keyboard focus inside the open menu
-        const f = [document.getElementById('rv-burger'), ...document.querySelectorAll('#rv-menu a')];
+        const f = [document.getElementById('rv-burger'), ...document.querySelectorAll('#rv-menu a, #rv-menu button')].filter((el) => el && el.offsetParent !== null);
         const i = f.indexOf(document.activeElement);
         if (e.shiftKey && i <= 0) { e.preventDefault(); f[f.length - 1].focus(); }
         else if (!e.shiftKey && (i === f.length - 1 || i === -1)) { e.preventDefault(); f[0].focus(); }
@@ -756,14 +773,17 @@ class Component extends DCLogic {
       pnl.querySelectorAll('.rvao').forEach((o) => o.setAttribute('aria-pressed', String(on.includes(o.dataset.a))));
       try { localStorage.setItem('ravitz-a11y', JSON.stringify(on)); } catch (e) {}
     };
-    const show = (v) => { pnl.classList.toggle('on', v); b.setAttribute('aria-expanded', String(v)); if (v) { const f = pnl.querySelector('.rvao'); f && f.focus(); } };
+    let back = null;   // where focus returns when the panel closes (on phones the round button is hidden)
+    const show = (v, from) => { pnl.classList.toggle('on', v); b.setAttribute('aria-expanded', String(v)); if (v) { back = from || b; const f = pnl.querySelector('.rvao'); f && f.focus(); } };
+    const close = () => { show(false); const t = back && back.offsetParent !== null ? back : (b.offsetParent !== null ? b : document.getElementById('rv-burger')); t && t.focus({ preventScroll: true }); };
+    pnl.addEventListener('keydown', (e) => { if (e.key !== 'Tab') return; const f = [...pnl.querySelectorAll('button')], i = f.indexOf(document.activeElement); if (e.shiftKey && i <= 0) { e.preventDefault(); f[f.length - 1].focus(); } else if (!e.shiftKey && i === f.length - 1) { e.preventDefault(); f[0].focus(); } });
     b.addEventListener('click', () => show(!pnl.classList.contains('on')));
     // phones: the round button is hidden; the menu has an Accessibility link that closes the menu and opens the panel
-    document.querySelectorAll('.m-a11y').forEach((m) => m.addEventListener('click', (e) => { e.stopPropagation(); const bg = document.getElementById('rv-burger'); if (bg && bg.getAttribute('aria-expanded') === 'true') bg.click(); setTimeout(() => show(true), 60); }));
+    document.querySelectorAll('.m-a11y').forEach((m) => m.addEventListener('click', (e) => { e.stopPropagation(); const bg = document.getElementById('rv-burger'); if (bg && bg.getAttribute('aria-expanded') === 'true') bg.click(); setTimeout(() => show(true, document.getElementById('rv-burger')), 60); }));
     pnl.querySelectorAll('.rvao').forEach((o) => o.addEventListener('click', () => { const k = o.dataset.a; on = on.includes(k) ? on.filter((x) => x !== k) : on.concat(k); apply(); }));
     document.getElementById('rva-reset').addEventListener('click', () => { on = []; apply(); });
     document.getElementById('rva-st').addEventListener('click', () => { show(false); const l = document.querySelector('[data-dlg="kt-access"]'); if (l) l.click(); });
-    document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && pnl.classList.contains('on')) { show(false); b.focus(); } });
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && pnl.classList.contains('on')) close(); });
     document.addEventListener('click', (e) => { if (pnl.classList.contains('on') && !e.target.closest('.rva')) show(false); });
     apply();
   }
@@ -845,7 +865,8 @@ class Component extends DCLogic {
     if (this.state.st === 'sending') return;   // one request per click
     const d = Object.fromEntries(new FormData(f).entries()), btn = f.querySelector('[type="submit"]'); btn.disabled = true;
     this.setState({ st: 'sending' });
-    const body = { _subject: 'RAVITZ website: private meeting request from ' + (d.name || ''), _template: 'table', _captcha: 'false', Name: d.name, Phone: d.phone, Email: d.email || '-', 'I am': d.type, Message: d.message || '-' };
+    if (d._honey) { this.setState({ st: 'sent' }); f.reset(); btn.disabled = false; return; }   // a hidden field only robots fill in
+    const body = { _subject: 'RAVITZ website: private meeting request from ' + String(d.name || '').slice(0, 60), _template: 'table', _captcha: 'false', _honey: '', Name: d.name, Phone: d.phone, email: d.email || '-', 'I am': d.type, Message: d.message || '-' };
     fetch('https://formsubmit.co/ajax/office@zravitz.com', { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(body) })
       .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
       .then((j) => { if (String(j.success) !== 'true') throw new Error(j.message); this.setState({ st: 'sent' }); f.reset(); })
@@ -938,7 +959,7 @@ body:has(#rv-menu.is-open) .wafab{opacity:0;pointer-events:none;transform:transl
 <a class="wafab" href="https://wa.me/972545054046" target="_blank" rel="noopener" aria-label="Chat on WhatsApp (opens in a new tab)"><span class="wafab-i"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.25-.12-1.47-.72-1.7-.8s-.39-.12-.56.12-.64.8-.78.97-.29.18-.53.06a6.7 6.7 0 0 1-3.35-2.93c-.25-.44.25-.4.72-1.34a.45.45 0 0 0-.02-.43c-.06-.12-.56-1.34-.76-1.84s-.4-.42-.56-.43h-.48a.92.92 0 0 0-.67.31 2.8 2.8 0 0 0-.87 2.08 4.9 4.9 0 0 0 1.02 2.58 11.2 11.2 0 0 0 4.28 3.78c1.6.69 2.22.75 3.02.63a2.57 2.57 0 0 0 1.7-1.2 2.1 2.1 0 0 0 .14-1.2c-.06-.1-.22-.16-.47-.28z"></path></svg></span><span class="wafab-l" aria-hidden="true">WHATSAPP</span></a>
 <script>
 // phones: WhatsApp waits until the opening screen has scrolled away, and steps aside while the contact form is on screen
-(function(){ if (!("IntersectionObserver" in window)) return; const ph = matchMedia("(max-width:760px), (max-width:1100px) and (orientation:portrait)"), seen = new Map();
+(function(){ if (!("IntersectionObserver" in window)) return; const ph = matchMedia("(max-width:760px)"), seen = new Map();
   const set = () => document.body.classList.toggle("wa-off", ph.matches && [...seen.values()].some(Boolean));
   const io = new IntersectionObserver((es) => { es.forEach((e) => seen.set(e.target, e.target.id === "contact" ? e.isIntersecting : e.intersectionRatio > .35)); set(); }, { threshold: [0, .35] });
   [document.querySelector(".hg"), document.getElementById("contact")].forEach((el) => el && io.observe(el)); ph.addEventListener("change", set);

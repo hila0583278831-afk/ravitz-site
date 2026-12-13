@@ -7,18 +7,20 @@ const dir = new URL('..', import.meta.url), get = (f) => rd(new URL(f, dir), 'ut
 const ix = get('index.html');
 const cut = (a, b) => { const i = ix.indexOf(a); if (i < 0) throw Error('not found: ' + a); const j = ix.indexOf(b, i + a.length); if (j < 0) throw Error('not found: ' + b); return ix.slice(i, j); };
 
-const url = 'https://hila0583278831-afk.github.io/ravitz-site/';
+const url = 'https://ravitz-site.hila0583278831.workers.dev/';   // the address search engines should use; becomes https://zravitz.com/ when the domain is connected
 const head = (file, title, desc) => cut('<meta charset', '<script type="application/ld+json">').replace(/<link rel="preload" as="image"[^\n]*\n/, '')
   .replace(/<title>.*?<\/title>/, `<title>${title}</title>`)
   .replace(/(<meta name="description" content=")[^"]*/, '$1' + desc)
   .replace(/(<meta (?:property="og|name="twitter):title" content=")[^"]*/g, '$1' + title)
   .replace(/(<meta (?:property="og|name="twitter):description" content=")[^"]*/g, '$1' + desc)
-  .replace(/(<meta property="og:url" content=")[^"]*/, '$1' + url + file)
+  .replace(/(<meta property="og:url" content=")[^"]*/, '$1' + url + file.replace('.html', ''))
+  .replace(/<link rel="canonical" href="[^"]*">/, `<link rel="canonical" href="${url}${file.replace('.html', '')}">`)
   .replaceAll('og-hero.jpg?v=2', 'og-' + file.replace('.html', '.jpg'))
-  .replace(/(<meta property="og:image:alt" content=")[^"]*/, '$1' + title);
+  .replace(/(<meta property="og:image:alt" content=")[^"]*/, '$1' + desc)
+  + `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@graph': [{ '@type': 'WebPage', '@id': url + file.replace('.html', ''), url: url + file.replace('.html', ''), name: title, description: desc, about: { '@id': url + '#org' } }, { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Home', item: url }, { '@type': 'ListItem', position: 2, name: title.split(' |')[0], item: url + file.replace('.html', '') }] }] })}</script>\n`;
 const css = cut('\nbody{margin:0;background:#1E332E}', '/* ---- About ---- */') + cut('/* ---- Contact ---- */', '</style>');
 const chrome = (file) => cut('<!-- MENU:', '</section>')
-  .replace(/href="#(?!contact)([\w-]+)"/g, 'href="index.html#$1"')
+  .replace(/href="#(?!contact)([\w-]+)"/g, 'href="./#$1"')
   .replaceAll(`href="${file}"`, `href="${file}" aria-current="page"`);
 const grid = cut('<svg aria-hidden="true" viewBox="0 0 1440 810"', '</svg>') + '</svg>';
 const ci = ix.indexOf('<section class="sx kt"'), contact = ix.slice(ix.lastIndexOf('<div class="dcw"', ci), ix.indexOf('</main>', ci)).replace('08 — CONTACT', '05 — CONTACT');
@@ -39,7 +41,7 @@ const hero = (file, word, label, bg, text, skip) => `<a class="skip" href="#${sk
   <div class="svh-sh" aria-hidden="true"></div>
   ${grid.replace('<svg ', '<svg class="svh-grid" ')}
   <div class="svh-w" aria-hidden="true">${letters(word)}</div>
-  <a class="svh-logo" href="index.html" aria-label="RAVITZ, home page"><img src="assets/7a06afe971.png" alt=""></a>
+  <a class="svh-logo" href="./" aria-label="RAVITZ, home page"><img src="assets/7a06afe971.png" alt=""></a>
   <p class="svh-st ui">${text}</p>
   <a class="svh-cta" href="#contact">Book a private meeting</a>
   ${chrome(file)}
