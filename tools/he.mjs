@@ -28,7 +28,7 @@ export const RAW = [
   ['The care every property receives.<br>And the comforts kept for our residences.', 'הטיפול שכל נכס מקבל.<br>והפינוקים השמורים לדירות שלנו.'],
   ['One tower. Three private residences.<br>Each with extras of its own.', 'מגדל אחד. שלוש דירות פרטיות.<br>לכל אחת התוספות שלה.'],
   ['ALWAYS<br>INCLUDED', 'תמיד<br>כלול'],
-  ['THEN, WE<br>GO FURTHER', 'ומשם,<br>הרבה מעבר'],
+  ['BEYOND THE<br>STANDARD', 'הרבה מעבר<br>לסטנדרט'],
   ['ONE MESSAGE.<br>WE ARRANGE IT.', 'שירות VIP<br>אקסטרה.'],
   ['SPIRIT <br>TOWER', 'מגדל <br>ספיריט'],
   ['AT SPIRIT, <br>THERE IS.', 'בספיריט, <br>יש.'],
