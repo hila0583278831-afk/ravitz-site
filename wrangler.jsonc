@@ -1,0 +1,7 @@
+// Cloudflare: serves this folder as the site. worker.js answers partial video requests (iPhone needs them).
+{
+  "name": "ravitz-site",
+  "compatibility_date": "2026-11-01",
+  "main": "worker.js",
+  "assets": { "directory": "./", "binding": "ASSETS", "run_worker_first": true }
+}
