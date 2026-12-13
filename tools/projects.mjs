@@ -1,6 +1,6 @@
 // The projects page, built from this list. An area: [name, picture]; its place in the list is its place in the tour.
 const f = (p, n) => `assets/tour/${p}/${n}.webp?v=3`;
-const SPIRIT = [['The tower', f('spirit/1', 75)], ['Park & city view', f('spirit/2', 38)], ['The entrance', f('spirit/3', 20)], ['The lounge', f('spirit/4', 20)], ['The lobby', f('spirit/5', 70)], ['Games rooms', f('spirit/6', 75)], ['Pilates & gym', f('spirit/7', 75)], ['Playroom', f('spirit/8', 70)], ['Parking', f('spirit/9', 38)]];
+const SPIRIT = [['The tower', f('spirit/1', 75)], ['Park & city view', f('spirit/2', 38)], ['Typical floor lobby', f('spirit/3', 20)], ['The lounge', f('spirit/4', 20)], ['The lobby', f('spirit/5', 70)], ['Games rooms', f('spirit/6', 75)], ['Pilates & gym', f('spirit/7', 75)], ['Playroom', f('spirit/8', 70)], ['Parking', f('spirit/9', 38)]];
 const HOMES = [
   { k: 'res1', n: 1, text: 'Stone, dark wood and a slatted screen that separates the kitchen from the lounge.',
     areas: [['Living room', f('res1/1', '01')], ['Kitchen', f('res1/2', '01')], ['Lounge', f('res1/3', '01')], ['Bedroom', f('res1/4', 38)], ['En suite', f('res1/5', 75)], ['Shower', f('res1/6', 38)]] },
