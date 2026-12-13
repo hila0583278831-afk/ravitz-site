@@ -29,7 +29,7 @@ export const RAW = [
   ['One tower. Three private residences.<br>Each with extras of its own.', 'מגדל אחד. שלוש דירות פרטיות.<br>לכל אחת התוספות שלה.'],
   ['ALWAYS<br>INCLUDED', 'תמיד<br>כלול'],
   ['THEN, WE<br>GO FURTHER', 'ומשם,<br>הרבה מעבר'],
-  ['ONE MESSAGE.<br>WE ARRANGE IT.', 'הודעה אחת.<br>אנחנו מסדרים.'],
+  ['ONE MESSAGE.<br>WE ARRANGE IT.', 'שירות VIP<br>אקסטרה.'],
   ['SPIRIT <br>TOWER', 'מגדל <br>ספיריט'],
   ['AT SPIRIT, <br>THERE IS.', 'בספיריט, <br>יש.'],
   ['<h3 class="pjcat-t">SPIRIT <em>TOWER</em></h3>', '<h3 class="pjcat-t">מגדל <em>ספיריט</em></h3>'],
