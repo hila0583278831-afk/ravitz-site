@@ -858,7 +858,8 @@ class Component extends DCLogic {
     return { status: msg[this.state.st] || '', submit: (e) => this.send(e) };
   }
   send(e) {
-    // sends the request to office@zravitz.com; if the network call fails, opens the visitor's email app pre-filled instead
+    // sends the request to office@zravitz.com: first through our own Cloudflare address (Resend), then FormSubmit if that is not set up,
+    // and if both fail, opens the visitor's email app pre-filled instead
     e.preventDefault();
     const f = e.currentTarget || e.target;
     if (f.checkValidity && !f.checkValidity()) { f.reportValidity(); return; }
@@ -867,9 +868,14 @@ class Component extends DCLogic {
     this.setState({ st: 'sending' });
     if (d._honey) { this.setState({ st: 'sent' }); f.reset(); btn.disabled = false; return; }   // a hidden field only robots fill in
     const body = { _subject: 'RAVITZ website: private meeting request from ' + String(d.name || '').slice(0, 60), _template: 'table', _captcha: 'false', _honey: '', Name: d.name, Phone: d.phone, email: d.email || '-', 'I am': d.type, Message: d.message || '-' };
-    fetch('https://formsubmit.co/ajax/office@zravitz.com', { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(body) })
+    const h = location.hostname, api = /^(localhost|127\.0\.0\.1)$/.test(h) ? '' : (/workers\.dev$|zravitz\.com$/.test(h) ? '/api/contact' : 'https://ravitz-site.hila0583278831.workers.dev/api/contact');
+    const viaApi = () => !api ? Promise.resolve(false) : fetch(api, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ name: d.name, phone: d.phone, email: d.email || '', type: d.type, message: d.message || '', _honey: '' }) })
+      .then((r) => r.json().then((j) => r.ok && String(j.success) === 'true'), () => false).catch(() => false);
+    const viaFormSubmit = () => fetch('https://formsubmit.co/ajax/office@zravitz.com', { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(body) })
       .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
-      .then((j) => { if (String(j.success) !== 'true') throw new Error(j.message); this.setState({ st: 'sent' }); f.reset(); })
+      .then((j) => { if (String(j.success) !== 'true') throw new Error(j.message); });
+    viaApi().then((ok) => ok || viaFormSubmit())
+      .then(() => { this.setState({ st: 'sent' }); f.reset(); })
       .catch(() => {
         const text = 'Name: ' + (d.name || '') + '\nPhone: ' + (d.phone || '') + '\nEmail: ' + (d.email || '') + '\nI am: ' + (d.type || '') + '\n\n' + (d.message || '');
         window.location.href = 'mailto:office@zravitz.com?subject=' + encodeURIComponent('Private meeting request') + '&body=' + encodeURIComponent(text);
