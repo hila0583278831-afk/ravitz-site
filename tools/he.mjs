@@ -4,6 +4,9 @@
 
 export const RAW = [
   // home: hero and about
+  // home hero statement: a class to set it on the right, and a break before "managed"
+  ['<p class="ui" style="position: absolute; left: 12.5%; top: 60%;', '<p class="ui hero-st" style="position: absolute; left: 12.5%; top: 60%;'],
+  ['>Luxury towers, residences and projects, managed down to the last detail.</p>', '><span>מגדלי יוקרה, דירות ופרויקטים,<br>מנוהלים עד הפרט האחרון.</span></p>'],
   ['At RAVITZ, <br>we go beyond managing properties. <br>We combine expertise, precision and <br>personal attention to create exceptional <br>living experiences.',
    'ב־RAVITZ אנחנו עושים <br>הרבה יותר מניהול נכסים. <br>אנחנו משלבים מומחיות, דיוק <br>ויחס אישי, כדי ליצור <br>חוויית מגורים יוצאת דופן.'],
   ['From luxury residential towers to private <br>properties and complex projects, we <br>take care of every detail with the highest <br>standards of excellence.',

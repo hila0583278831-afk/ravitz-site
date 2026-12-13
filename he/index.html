@@ -1039,6 +1039,8 @@ html[dir="rtl"] body{text-align:right}
 [dir="rtl"] .svf-ch i::after{transform-origin:100% 50%}
 /* the Hebrew hero word keeps the same side margins as the English letters */
 @media (min-width:761px){ [dir="rtl"] .svh-he svg{left:1.125% !important;width:97.75% !important} }
+/* home hero statement: on the right, under the word (cols 4-7 instead of 2-5) */
+@media (min-width:1101px), (min-width:761px) and (orientation:landscape){ [dir="rtl"] .hero-st{left:37.5% !important} }
 </style>
 </head>
 <body>
@@ -1108,7 +1110,7 @@ html[dir="rtl"] body{text-align:right}
 
   <!-- small captions inside cells -->
   <!-- statement: what RAVITZ does, under the word (cols 2-5, row 4) -->
-  <p class="ui" style="position: absolute; left: 12.5%; top: 60%; width: 50%; height: 20%; box-sizing: border-box; padding: 1.6cqw 1.125cqw; margin: 0; display: flex; align-items: flex-start; font-family: 'Ping HL', sans-serif; font-weight: 500; font-size: 2.3cqw; line-height: 1.18; letter-spacing: -0.01em; color: #F1EBDD; text-shadow: 0 2px 18px rgba(0,0,0,0.35)">מגדלי יוקרה, דירות ופרויקטים, מנוהלים עד הפרט האחרון.</p>
+  <p class="ui hero-st" style="position: absolute; left: 12.5%; top: 60%; width: 50%; height: 20%; box-sizing: border-box; padding: 1.6cqw 1.125cqw; margin: 0; display: flex; align-items: flex-start; font-family: 'Ping HL', sans-serif; font-weight: 500; font-size: 2.3cqw; line-height: 1.18; letter-spacing: -0.01em; color: #F1EBDD; text-shadow: 0 2px 18px rgba(0,0,0,0.35)"><span>מגדלי יוקרה, דירות ופרויקטים,<br>מנוהלים עד הפרט האחרון.</span></p>
   <p class="small ui" style="position: absolute; left: 88.8%; top: 42.5%; width: 9.5%; margin: 0; text-shadow: 0 1px 8px rgba(0,0,0,0.6)">יותר מניהול. סגנון חיים.</p>
   <!-- MENU: full right half, opens from the burger in the top-right cell -->
   <div id="rv-menu" data-bind-class="menuClass" role="dialog" aria-modal="true" aria-label="תפריט" style="position: fixed; top: 0; right: 0; width: 50vw; height: 100vh; z-index: 940; padding-top: 11cqw !important; background: #1E332E; box-sizing: border-box; padding: 11cqw 4cqw 3cqw 5cqw; display: flex; flex-direction: column; justify-content: space-between">

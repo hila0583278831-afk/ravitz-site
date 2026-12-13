@@ -605,6 +605,8 @@ html[dir="rtl"] body{text-align:right}
 [dir="rtl"] .svf-ch i::after{transform-origin:100% 50%}
 /* the Hebrew hero word keeps the same side margins as the English letters */
 @media (min-width:761px){ [dir="rtl"] .svh-he svg{left:1.125% !important;width:97.75% !important} }
+/* home hero statement: on the right, under the word (cols 4-7 instead of 2-5) */
+@media (min-width:1101px), (min-width:761px) and (orientation:landscape){ [dir="rtl"] .hero-st{left:37.5% !important} }
 </style>
 </head>
 <body>
