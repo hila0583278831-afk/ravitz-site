@@ -3,6 +3,7 @@
 // Run after changing any of them:  node tools/build.mjs
 import { readFileSync as rd, writeFileSync as wr } from 'node:fs';
 import * as pj from './projects.mjs';
+import { hebrew, unused } from './he-build.mjs';
 const dir = new URL('..', import.meta.url), get = (f) => rd(new URL(f, dir), 'utf8').replace(/\r\n/g, '\n');
 const ix = get('index.html');
 const cut = (a, b) => { const i = ix.indexOf(a); if (i < 0) throw Error('not found: ' + a); const j = ix.indexOf(b, i + a.length); if (j < 0) throw Error('not found: ' + b); return ix.slice(i, j); };
@@ -15,13 +16,15 @@ const head = (file, title, desc) => cut('<meta charset', '<script type="applicat
   .replace(/(<meta (?:property="og|name="twitter):description" content=")[^"]*/g, '$1' + desc)
   .replace(/(<meta property="og:url" content=")[^"]*/, '$1' + url + file.replace('.html', ''))
   .replace(/<link rel="canonical" href="[^"]*">/, `<link rel="canonical" href="${url}${file.replace('.html', '')}">`)
+  .replace(/(hreflang="(?:en|x-default)" href=")[^"]*/g, '$1' + url + file.replace('.html', '')).replace(/(hreflang="he" href=")[^"]*/, '$1' + url + 'he/' + file.replace('.html', ''))
   .replaceAll('og-hero.jpg?v=2', 'og-' + file.replace('.html', '.jpg'))
   .replace(/(<meta property="og:image:alt" content=")[^"]*/, '$1' + desc)
   + `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@graph': [{ '@type': 'WebPage', '@id': url + file.replace('.html', ''), url: url + file.replace('.html', ''), name: title, description: desc, about: { '@id': url + '#org' } }, { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Home', item: url }, { '@type': 'ListItem', position: 2, name: title.split(' |')[0], item: url + file.replace('.html', '') }] }] })}</script>\n`;
 const css = cut('\nbody{margin:0;background:#1E332E}', '/* ---- About ---- */') + cut('/* ---- Contact ---- */', '</style>');
 const chrome = (file) => cut('<!-- MENU:', '</section>')
   .replace(/href="#(?!contact)([\w-]+)"/g, 'href="./#$1"')
-  .replaceAll(`href="${file}"`, `href="${file}" aria-current="page"`);
+  .replaceAll(`href="${file}"`, `href="${file}" aria-current="page"`)
+  .replaceAll('href="he/"', `href="he/${file}"`);   // the language switch leads to the same page in Hebrew
 const grid = cut('<svg aria-hidden="true" viewBox="0 0 1440 810"', '</svg>') + '</svg>';
 const ci = ix.indexOf('<section class="sx kt"'), contact = ix.slice(ix.lastIndexOf('<div class="dcw"', ci), ix.indexOf('</main>', ci)).replace('08 — CONTACT', '05 — CONTACT');
 const li = ix.indexOf('id="kt-logo"'), logo = ix.slice(ix.indexOf('>', li) + 1, ix.indexOf('</svg>', li)).replaceAll('ktG', 'svG');
@@ -76,3 +79,7 @@ page('services.html', { name: 'services', skip: 'included', word: 'SERVICES', ti
 page('projects.html', { name: 'projects', skip: 'spirit', word: 'PROJECTS', title: 'Projects | RAVITZ Property Management, Jerusalem',
   desc: 'Spirit Tower and three private residences in Jerusalem, managed by RAVITZ. Walk through every area and see what each project receives, including a sukkah terrace inside the tower.',
   label: 'Projects: Spirit Tower and three private residences in Jerusalem', bg: pj.hero, text: 'One tower. Three private residences.<br>Each with extras of its own.', body: pj.body, tour });
+
+// the Hebrew site: the same three pages, translated and right-to-left (tools/he.mjs, tools/he-build.mjs, tools/rtl.css)
+for (const f of ['index.html', 'services.html', 'projects.html']) hebrew(f, get(f), url);
+if (unused().length) console.log('Hebrew pieces not found on any page:', unused());

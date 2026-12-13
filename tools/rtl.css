@@ -1,0 +1,127 @@
+/* ---- Hebrew, right to left: added to the Hebrew pages only (tools/he-build.mjs). The English pages never see these rules. ---- */
+html[dir="rtl"] body{text-align:right}
+/* drawings: text inside SVG keeps its own drawing direction (Hebrew letters still read right to left) */
+[dir="rtl"] svg text{direction:ltr;unicode-bidi:normal}
+/* numbers, phones and emails read left to right inside Hebrew text */
+[dir="rtl"] .ktph,[dir="rtl"] .ktem,[dir="rtl"] .fcnum,[dir="rtl"] .nm,[dir="rtl"] .pjcat-n,[dir="rtl"] .tour-n,[dir="rtl"] .svb-n,[dir="rtl"] .cn{unicode-bidi:plaintext}
+[dir="rtl"] .ktf input[type="tel"],[dir="rtl"] .ktf input[type="email"]{direction:ltr;text-align:right}
+[dir="rtl"] .ktf select{padding-right:0 !important;padding-left:28px !important;background-position:left 4px center}
+/* Hebrew needs no wide letter spacing in the small labels and headings */
+[dir="rtl"] .lab,[dir="rtl"] .sv-lab,[dir="rtl"] .pa-l,[dir="rtl"] .hs-l,[dir="rtl"] .ktl,[dir="rtl"] .ktk,[dir="rtl"] .ilab,[dir="rtl"] .tslab,[dir="rtl"] .sub,[dir="rtl"] .ktf,[dir="rtl"] .tnav a,[dir="rtl"] .pjcat-m,[dir="rtl"] .fcb em,[dir="rtl"] .fcof,[dir="rtl"] .tour-n,[dir="rtl"] .svf-k,[dir="rtl"] .ktlegal .ktlk,[dir="rtl"] .ktcr span,[dir="rtl"] .mcta,[dir="rtl"] .sv-go,[dir="rtl"] .ktb,[dir="rtl"] .pill,[dir="rtl"] .pjcat-go,[dir="rtl"] .hint{letter-spacing:.04em}
+[dir="rtl"] .hd,[dir="rtl"] .h2,[dir="rtl"] .sv-h,[dir="rtl"] .kth,[dir="rtl"] .tsh,[dir="rtl"] .pa h2,[dir="rtl"] .hs h2,[dir="rtl"] .fch h2,[dir="rtl"] .glab{letter-spacing:0}
+/* the menu (the accessibility and WhatsApp buttons stay where they are in English, clear of the menu panel) */
+[dir="rtl"] .mlink:hover{padding-left:0 !important;padding-right:1.2cqw !important}
+@media (max-width:760px), (max-width:1100px) and (orientation:portrait){ [dir="rtl"] #rv-menu .mlink:hover{padding-right:0 !important} [dir="rtl"] #rv-menu > div:last-child > span{margin-left:0;margin-right:auto} }
+/* the extras: the line's text sits at the far end, the picture opens on the reading side */
+[dir="rtl"] .hs-r span{margin-left:0;margin-right:auto}
+[dir="rtl"] .hs-r:hover .hs-p,[dir="rtl"] .hs-r:focus-visible .hs-p,[dir="rtl"] .hs ul:not(:hover):not(:focus-within) li:first-child .hs-p{margin-right:0;margin-left:2.2cqw}
+[dir="rtl"] .hs-p{border-radius:3.4cqw 0 0 0}
+[dir="rtl"] .hs-i a{margin-left:0;margin-right:auto}
+@media (max-width:760px), (max-width:1100px) and (orientation:portrait){ [dir="rtl"] .hs-r .hs-p,[dir="rtl"] .hs li:first-child .hs-r .hs-p{border-radius:min(9vw,52px) 0 0 0;margin:0 !important} [dir="rtl"] .hs-r span{margin:5px 0 0} }
+/* contact: the words on the right, the form on the left */
+@media (min-width:1101px), (min-width:761px) and (orientation:landscape){
+  [dir="rtl"] .ktl,[dir="rtl"] .kth,[dir="rtl"] .ktp,[dir="rtl"] .ktc{left:auto;right:7.8472cqw}
+  [dir="rtl"] .ktfm{left:7.8472cqw}
+  [dir="rtl"] .ktc{align-items:flex-start}
+}
+[dir="rtl"] .ktem{margin-left:0;margin-right:4.7222cqw}
+@media (min-width:761px) and (max-width:1100px){ [dir="rtl"] .ktem{margin-right:62px} }
+@media (max-width:760px){ [dir="rtl"] .ktem,[dir="rtl"] .ktwa{margin-left:0;margin-right:13vw} [dir="rtl"] .ktem::after{content:""} [dir="rtl"] .ktem::before{content:"← ";color:#C6A46A} }
+/* about, desktop: the whole picture is mirrored, and everything that can be read is turned back */
+@media (min-width:1101px), (min-width:761px) and (orientation:landscape){
+  [dir="rtl"] .ab{transform:scaleX(-1)}
+  [dir="rtl"] .ab-title,[dir="rtl"] .ab-copy,[dir="rtl"] .ab-photo,[dir="rtl"] .ab-rs svg{transform:scaleX(-1)}
+  [dir="rtl"] .ab-title{animation:none}
+}
+/* expertise, desktop: the cards travel the other way, 01 on the right */
+@media (min-width:1101px), (min-width:761px) and (orientation:landscape){
+  [dir="rtl"] #expertise .stage{transform:scaleX(-1)}
+  [dir="rtl"] #expertise .hd,[dir="rtl"] #expertise .sub,[dir="rtl"] #expertise .sec2,[dir="rtl"] #expertise .fr{transform:scaleX(-1)}
+  [dir="rtl"] #expertise .nm{transform:scaleX(-1)}
+}
+[dir="rtl"] .pn:nth-child(even) .tx{padding-right:calc(2 * var(--u));padding-left:calc(5 * var(--u))}
+[dir="rtl"] .pn:nth-child(odd) .tx{padding-left:calc(2 * var(--u));padding-right:calc(3.4 * var(--u))}
+[dir="rtl"] .ar{transform:scaleX(-1)} [dir="rtl"] .pn:nth-child(odd) .ar{align-self:flex-start} [dir="rtl"] .pn:nth-child(even) .ar{align-self:flex-end}
+@media (hover:hover){ [dir="rtl"] .fr:hover .ar{transform:scaleX(-1) translateX(calc(.8 * var(--u)))} }
+/* the projects in the dot: the badge and counter change sides */
+[dir="rtl"] .pjcat-x{right:auto;left:calc(1.5 * var(--u))}
+@media (max-width:760px), (max-width:1100px) and (orientation:portrait){ [dir="rtl"] .pjcat-x{left:auto !important;right:min(5vw,26px) !important} }
+[dir="rtl"] .pjall{right:auto;left:calc(50% - 50 * var(--u) + 7.8472 * var(--u))}
+@media (max-width:760px), (max-width:1100px) and (orientation:portrait){ [dir="rtl"] .pjall{left:auto;right:min(6vw,36px)} [dir="rtl"] .ilab{left:auto !important;right:min(6vw,36px) !important} }
+[dir="rtl"] .ilab{left:auto;right:calc(7.8472 * var(--u))}
+/* financial: the four stages list, numbers on the right */
+@media (max-width:760px), (max-width:1100px) and (orientation:portrait){ [dir="rtl"] .fci{padding:16px 48px 16px 0} [dir="rtl"] .fci::before{left:auto;right:0} }
+/* testimonials: the scroll starts on the right */
+[dir="rtl"] .tsq figcaption{text-align:right}
+
+/* ---- inner pages ---- */
+[dir="rtl"] .svh-he svg{animation:hg-in 1s ease .15s both}
+[dir="rtl"] .svh-st{left:auto;right:12.5%}
+@media (max-width:760px){ [dir="rtl"] .svh-st{right:0} }
+@media (min-width:761px){ [dir="rtl"] .svh-w{left:auto;right:0} }
+@media (hover:hover){ [dir="rtl"] .svb li:hover h3{transform:translateX(-.9cqw)} }
+/* on request: picture on the right side for the first, the curve on the outer side */
+[dir="rtl"] .svr article{border-radius:0 15.5cqw 15.5cqw 0}
+[dir="rtl"] .svr article:nth-of-type(even){margin-left:0;margin-right:auto;border-radius:15.5cqw 0 0 15.5cqw}
+@media (max-width:760px){ [dir="rtl"] .svr article,[dir="rtl"] .svr article:nth-of-type(even){border-radius:0;margin:0} [dir="rtl"] .svr article:first-of-type{margin-top:9vw} [dir="rtl"] .svr figure{border-radius:12vw 0 0 0} }
+/* the table: the gold sukkah row rounds on the left */
+[dir="rtl"] .svt .su th{padding-left:0;padding-right:1.8cqw}
+[dir="rtl"] .svt .su td{box-shadow:1px 0 0 #C6A46A}
+[dir="rtl"] .svt .su td:last-child{border-radius:999px 0 0 999px}
+@media (max-width:760px){ [dir="rtl"] .svt th,[dir="rtl"] .svt td{padding:4vw 0 4vw 2vw} [dir="rtl"] .svt .su th{padding-right:3.4vw} [dir="rtl"] .svt .su td:last-child{border-radius:8vw 0 0 8vw} [dir="rtl"] .svt-k{margin:10px 0 0 18px} }
+[dir="rtl"] .svt{text-align:right} [dir="rtl"] .svt table{text-align:right}
+/* projects page: the room sits in the curve, mirrored */
+@media (min-width:761px){
+  [dir="rtl"] .pw-home{padding:6.5cqw 0 4cqw 7.85cqw}
+  [dir="rtl"] .pw-dark{padding:6.5cqw 7.85cqw 4cqw 0}
+  [dir="rtl"] .pw-home .pw-im{border-radius:20cqw 0 0 0}
+  [dir="rtl"] .pw-dark .pw-im{border-radius:0 20cqw 0 0}
+  [dir="rtl"] .js .pw-home .pw-im:not(.on){clip-path:inset(0 0 0 100%)}
+  [dir="rtl"] .js .pw-dark .pw-im:not(.on){clip-path:inset(0 100% 0 0)}
+  [dir="rtl"] .pw-home .pw-x{margin:3cqw 7.85cqw 0 0}
+  [dir="rtl"] .pw-dark .pw-x{margin:3cqw 0 0 7.85cqw}
+  [dir="rtl"] .pw-home .pw-x p{margin-left:0;margin-right:auto}
+  [dir="rtl"] .pw-full .pw-x > div{padding:3.4cqw 7.85cqw 3.6cqw 4cqw}
+  [dir="rtl"] .pw-full .pw-x .pw-only{padding-left:0;padding-right:3cqw}
+  [dir="rtl"] .pw-full .pw-b > div:first-child{text-align:right}
+}
+@media (max-width:760px){
+  [dir="rtl"] .pw-home .pw-im{border-radius:26vw 0 0 0} [dir="rtl"] .pw-dark .pw-im{border-radius:0 26vw 0 0}
+  [dir="rtl"] .pw .pw-l{-webkit-mask-image:linear-gradient(270deg,transparent 0,#000 6vw,#000 calc(100% - 14vw),transparent);mask-image:linear-gradient(270deg,transparent 0,#000 6vw,#000 calc(100% - 14vw),transparent)}
+  [dir="rtl"] #residence-3 .pw-x::before{content:"לכל הדירות";letter-spacing:.04em}
+}
+[dir="rtl"] .pw-l button{text-align:right}
+[dir="rtl"] .pw-l button::before{left:auto;right:0}
+[dir="rtl"] .pw-l button.on{padding-left:0;padding-right:3.2cqw}
+@media (max-width:760px){ [dir="rtl"] .pw-l button.on{padding-right:18px} }
+/* the sukkah: the frame on the left, the words on the right */
+@media (min-width:761px){
+  [dir="rtl"] .pk-a{padding-left:0 !important;padding-right:7.85cqw !important}
+  [dir="rtl"] .pk-f,[dir="rtl"] .pk-o{left:calc(34cqw - var(--pw)/2)}
+  [dir="rtl"] .pk-b{left:auto;right:7.85cqw}
+  [dir="rtl"] .pk-f{border-radius:calc(var(--pw)*.42) 0 0 0}
+  [dir="rtl"] .pk-o{transform:scaleX(-1)}
+}
+@media (max-width:760px){ [dir="rtl"] .pk-o{left:auto;right:6vw;transform:scaleX(-1)} [dir="rtl"] .pk-f{border-radius:calc(var(--pw)*.42) 0 0 0} }
+/* the tour: list and next button on the left, the caption on the right */
+[dir="rtl"] .tour-side{right:auto;left:40px;align-items:flex-start}
+[dir="rtl"] .tour-list{align-items:flex-start}
+[dir="rtl"] .tour-cap{left:auto;right:40px}
+[dir="rtl"] .tour .tour-next{padding:8px 24px 8px 8px}
+[dir="rtl"] .tour-next span{text-align:left}
+[dir="rtl"] .tour-list button i::after{transform-origin:100% 50%}
+@media (max-width:760px){
+  [dir="rtl"] .tour-side{left:20px;right:20px}
+  [dir="rtl"] .tour-cap{right:20px}
+  [dir="rtl"] .tour-list{right:auto;left:-8px}
+  [dir="rtl"] .tour-list button{justify-content:flex-start;padding-right:0;padding-left:8px}
+  [dir="rtl"] .tour-next span{text-align:right}
+}
+/* about, phone: the title ends on the right margin */
+@media (max-width:760px), (max-width:1100px) and (orientation:portrait){ [dir="rtl"] .ab-title{margin:-14vw -13.5vw -66vw 0 !important} }
+/* the film: captions start on the right */
+[dir="rtl"] .svf-c span{left:auto;right:0}
+[dir="rtl"] .svf-k .svf-ch{text-align:right}
+[dir="rtl"] .svf-ch i::after{transform-origin:100% 50%}
+/* the Hebrew hero word keeps the same side margins as the English letters */
+@media (min-width:761px){ [dir="rtl"] .svh-he svg{left:1.125% !important;width:97.75% !important} }

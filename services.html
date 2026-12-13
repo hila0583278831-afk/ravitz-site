@@ -22,6 +22,9 @@
 <link rel="preload" as="font" type="font/woff2" href="assets/f249efd1f1.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="assets/bb874b603b.woff2" crossorigin>
 <link rel="canonical" href="https://ravitz-site.hila0583278831.workers.dev/services">
+<link rel="alternate" hreflang="en" href="https://ravitz-site.hila0583278831.workers.dev/services">
+<link rel="alternate" hreflang="he" href="https://ravitz-site.hila0583278831.workers.dev/he/services">
+<link rel="alternate" hreflang="x-default" href="https://ravitz-site.hila0583278831.workers.dev/services">
 <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon-64.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -106,6 +109,11 @@ html{overflow-x:clip}
   #rv-menu .mi{transform:translateY(18px)}
   #rv-menu.is-open .mi{transform:none}
 }
+/* the language switch: in the menu, and in the hero beside the two pages */
+.lsw{font-size:0.95cqw;color:#A3A9AE;white-space:nowrap} .lsw a{color:#E9CF97;text-decoration:none;padding:6px 2px} .lsw a:hover{color:#fff;text-decoration:underline;text-underline-offset:4px} .lsw [aria-current]{color:#F4F1EA}
+.lsw-he{position:absolute;left:50%;top:0;width:12.5%;height:20%;z-index:2;display:flex;align-items:center;justify-content:center;font-family:'Ping HL',sans-serif;font-weight:500;font-size:max(14px,1.05cqw);letter-spacing:.04em;color:#F4F1EA;text-decoration:none;text-shadow:0 1px 10px rgba(0,0,0,.55);transition:background .4s ease,color .4s ease}
+.lsw-he:hover{background:#C2A468;color:#0B0E12;text-shadow:none} .lsw-he:focus-visible{outline-offset:-6px}
+@media (max-width:760px){ .lsw-he{left:auto;right:18vw;width:18vw;height:18vw;font-size:15px} }
 /* beside the menu button */
 .tnav{position:absolute;left:62.5%;top:0;width:25%;height:20%;display:grid;grid-template-columns:1fr 1fr;z-index:2}
 .tnav a{display:flex;align-items:center;justify-content:center;font-family:'Ping HL',sans-serif;font-weight:500;font-size:max(12px,.95cqw);letter-spacing:.12em;color:#F4F1EA;text-decoration:none;text-shadow:0 1px 10px rgba(0,0,0,.55);transition:background .4s ease,color .4s ease}
@@ -514,11 +522,12 @@ html.a11y-still .svr figure img{transform:none}
     <div style="display: flex; align-items: center; justify-content: space-between; gap: 2cqw">
       <a class="mcta" href="#contact" data-on-click="go" style="display: inline-flex; align-items: center; gap: 0.8cqw; min-height: 44px; box-sizing: border-box; padding: 0.75cqw 2cqw 0.75cqw 1.4cqw; border: 1px solid rgba(194,164,104,0.85); border-radius: 0 999px 999px 0; background: transparent; color: #F1EBDD; text-decoration: none; font-family: 'Ping HL', sans-serif; font-weight: 500; font-size: 0.85cqw; letter-spacing: 0.12em">BOOK A PRIVATE MEETING <span aria-hidden="true" style="color: #C2A468">→</span></a>
       <button type="button" class="m-a11y" aria-controls="rva-p">ACCESSIBILITY</button>
-      <span style="font-size: 0.95cqw; color: #A3A9AE" aria-hidden="true">EN / <span lang="he">עב</span></span>
+      <span class="lsw"><span aria-current="true">EN</span> / <a href="he/services.html" lang="he" hreflang="he" aria-label="גרסה בעברית">עב</a></span>
     </div>
   </div>
 
   <!-- the two pages, in the grid cells beside the menu button; they scroll away with the hero -->
+  <a class="lsw-he ui" href="he/services.html" lang="he" hreflang="he" aria-label="גרסה בעברית">עברית</a>
   <nav class="tnav ui" aria-label="Pages"><a href="services.html" aria-current="page">SERVICES</a><a href="projects.html">PROJECTS</a></nav>
 
   <!-- ACCESSIBILITY: small fixed button, bottom-left -->
