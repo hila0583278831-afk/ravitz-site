@@ -3,6 +3,8 @@
 // To change a Hebrew text, change it here and run  node tools/build.mjs
 
 export const RAW = [
+  // services: "only for private apartments" as a clear gold tag
+  ['<span class="sv-lab">02 — ONLY FOR PRIVATE APARTMENTS</span>', '<span class="sv-lab">02</span><h3 class="sv-only">לדירות פרטיות בלבד</h3>'],
   // home: hero and about
   // home hero statement: a class to set it on the right, and a break before "managed"
   ['<p class="ui" style="position: absolute; left: 12.5%; top: 60%;', '<p class="ui hero-st" style="position: absolute; left: 12.5%; top: 60%;'],
@@ -247,7 +249,6 @@ export const T = [
   ['MAINTENANCE', 'אחזקה'], ['Preventive care and repairs, done by professional suppliers under our supervision.', 'אחזקה מונעת ותיקונים, על ידי ספקים מקצועיים ובפיקוח שלנו.'],
   ['FINANCIAL REPORTS', 'דוחות כספיים'], ['A report every month for private apartments, and every six months for buildings and towers. You see every number.', 'דוח בכל חודש לדירות פרטיות, ובכל חצי שנה לבניינים ולמגדלים. כל מספר גלוי לך.'],
   ['ONE CONTACT', 'כתובת אחת'], ['A single address for every contractor, technician and service provider.', 'כתובת אחת לכל קבלן, טכנאי ונותן שירות.'],
-  ['02 — ONLY FOR PRIVATE APARTMENTS', '02 — לדירות פרטיות בלבד'],
   ['Extra services you can order for your visit: airport pickup, a full fridge, service staff and a private chef. Billed separately.', 'שירותים נוספים שאפשר להזמין לקראת הביקור: הסעה משדה התעופה, מקרר מלא, צוות שירות ושף פרטי. בתשלום נפרד.'],
   ['Short film without sound: a driver meets a guest at the airport, they drive to Jerusalem, the apartment is lit and ready, the fridge is full, a chef plates dinner, and the table is set.', 'סרט קצר ללא קול: נהג פוגש אורח בשדה התעופה, הם נוסעים לירושלים, הדירה מוארת ומוכנה, המקרר מלא, שף מגיש ארוחת ערב והשולחן ערוך.'],
   ['Not for everyone. For our residences.', 'לא לכולם. לדירות שלנו.'],
