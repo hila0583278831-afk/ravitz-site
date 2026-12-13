@@ -259,6 +259,9 @@ body{background:#1E332E}
 }
 /* phones: the send button spans the form, the logo is smaller, each legal link stays on one line */
 @media (max-width:760px){ .ktb{justify-self:stretch;justify-content:center;min-height:52px} .ktwrap{width:64% !important} .ktlegal .ktlk{white-space:nowrap} }
+/* phones: the contact area is short: heading, line, the two numbers, email and WhatsApp. The form stays on larger screens. */
+.ktwa{display:none}
+@media (max-width:760px){ .kt{padding:12vw 6vw calc(28px + env(safe-area-inset-bottom))} .ktin{gap:4.4vw} .kth{font-size:7vw} .ktp{font-size:max(15px,3.9vw)} .ktfm{display:none !important} .ktc{gap:2.4vw} .ktph{font-size:5.6vw} .ktic{width:10vw;height:10vw} .ktem,.ktwa{margin-left:13vw;padding:4px 0} .ktwa{display:inline-block;width:max-content;font-size:max(15px,4vw);letter-spacing:.06em;color:#C6A46A;text-underline-offset:4px} .ktwrap{margin-top:4vw} .ktlegal{gap:2vw} }
 
 
 /* ---- shared by the inner pages: type, buttons, reveal, hero ---- */
@@ -620,6 +623,7 @@ html:not(.js) .pk-a,html:not(.js) .pk-f,html:not(.js) .pk-o{display:none}
       <a class="ktph" href="tel:+972545054046" aria-label="Call 054-505-4046"><span class="ktic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"></path></svg></span>054-505-4046</a>
       <a class="ktph" href="tel:+972534938746" aria-label="Call 053-493-8746"><span class="ktic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"></path></svg></span>053-493-8746</a>
       <a class="ktem" href="mailto:office@zravitz.com">office@zravitz.com</a>
+      <a class="ktwa" href="https://wa.me/972545054046" target="_blank" rel="noopener" aria-label="WhatsApp (opens in a new tab)">WhatsApp</a>
     </div>
     <form class="ktfm" data-on-submit="submit">
       <span class="ktk">PRIVATE MEETING REQUEST</span>
