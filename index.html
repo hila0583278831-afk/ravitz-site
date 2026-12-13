@@ -885,7 +885,7 @@ body{background:#1E332E}
 @media (max-width:760px){ .ktb{justify-self:stretch;justify-content:center;min-height:52px} .ktwrap{width:64% !important} .ktlegal .ktlk{white-space:nowrap} }
 /* phones: the contact area is short: heading, line, the two numbers, email and WhatsApp. The form stays on larger screens. */
 .ktwa{display:none}
-@media (max-width:760px){ .kt{padding:12vw 6vw calc(28px + env(safe-area-inset-bottom))} .ktin{gap:4.4vw} .kth{font-size:7vw} .ktp{font-size:max(15px,3.9vw)} .ktfm{display:none !important} .ktc{gap:2.4vw} .ktph{font-size:5.6vw} .ktic{width:10vw;height:10vw} .ktem,.ktwa{margin-left:13vw;padding:4px 0} .ktwa{display:inline-block;width:max-content;font-size:max(15px,4vw);letter-spacing:.06em;color:#C6A46A;text-underline-offset:4px} .ktwrap{margin-top:4vw} .ktlegal{gap:2vw} }
+@media (max-width:760px){ .kt{padding:12vw 6vw calc(28px + env(safe-area-inset-bottom))} .ktin{gap:4.4vw} .kth{font-size:7vw} .ktp{font-size:max(15px,3.9vw)} .ktfm{display:none !important} .kt.kt-open .ktfm{display:grid !important;margin-top:4vw} .ktem::after{content:" →";color:#C6A46A} .ktc{gap:2.4vw} .ktph{font-size:5.6vw} .ktic{width:10vw;height:10vw} .ktem,.ktwa{margin-left:13vw;padding:4px 0} .ktwa{display:inline-block;width:max-content;font-size:max(15px,4vw);letter-spacing:.06em;color:#C6A46A;text-underline-offset:4px} .ktwrap{margin-top:4vw} .ktlegal{gap:2vw} }
 
 </style>
 </head>
@@ -1283,10 +1283,10 @@ body{background:#1E332E}
     <div class="ktc">
       <a class="ktph" href="tel:+972545054046" aria-label="Call 054-505-4046"><span class="ktic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"></path></svg></span>054-505-4046</a>
       <a class="ktph" href="tel:+972534938746" aria-label="Call 053-493-8746"><span class="ktic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"></path></svg></span>053-493-8746</a>
-      <a class="ktem" href="mailto:office@zravitz.com">office@zravitz.com</a>
+      <a class="ktem" href="mailto:office@zravitz.com" aria-controls="kt-form">office@zravitz.com</a>
       <a class="ktwa" href="https://wa.me/972545054046" target="_blank" rel="noopener" aria-label="WhatsApp (opens in a new tab)">WhatsApp</a>
     </div>
-    <form class="ktfm" data-on-submit="submit">
+    <form class="ktfm" id="kt-form" data-on-submit="submit">
       <span class="ktk">PRIVATE MEETING REQUEST</span>
       <label class="ktf">FULL NAME *<input name="name" type="text" autocomplete="name" required></label><label class="ktf">PHONE *<input name="phone" type="tel" autocomplete="tel" required></label>
       <label class="ktf w">EMAIL<input name="email" type="email" autocomplete="email"></label>
@@ -1296,6 +1296,15 @@ body{background:#1E332E}
       <span class="ktok" aria-live="polite"><span data-text="status"></span></span>
       <p class="ktnote">We use your details only to respond to your request. Providing them is voluntary. See our privacy policy at the bottom of the page.</p>
     </form>
+    <script>
+    // phones: the form is folded away; tapping the email address opens it under the details instead of the mail app
+    (function(){ const em = document.querySelector(".ktem"), kt = document.getElementById("contact"), fm = document.getElementById("kt-form"); if (!em || !kt || !fm) return;
+      const ph = matchMedia("(max-width:760px)"), sync = () => { if (ph.matches) em.setAttribute("aria-expanded", String(kt.classList.contains("kt-open"))); else em.removeAttribute("aria-expanded"); };
+      em.addEventListener("click", (e) => { if (!ph.matches) return; e.preventDefault(); kt.classList.add("kt-open"); sync(); fm.scrollIntoView({ block: "start", behavior: "smooth" }); setTimeout(() => { const f = fm.querySelector("input"); f && f.focus({ preventScroll: true }); }, 450); });
+      // every "Book a private meeting" link on the page also arrives with the form open
+      document.addEventListener("click", (e) => { const l = e.target.closest("a[href$=\"#contact\"]"); if (l && ph.matches) { kt.classList.add("kt-open"); sync(); } });
+      ph.addEventListener("change", sync); sync(); })();
+    </script>
     <div class="ktwrap"><svg class="ktlogo" id="kt-logo" viewBox="0 0 1063 168" aria-hidden="true">
   <defs><linearGradient id="ktG" x1="0" x2="521" y1="0" y2="0" gradientUnits="userSpaceOnUse">
     <stop offset="0" stop-color="#C2925F"></stop><stop offset=".22" stop-color="#E4C48D"></stop><stop offset=".45" stop-color="#FDE6AA"></stop><stop offset=".62" stop-color="#EBC994"></stop><stop offset="1" stop-color="#C98F5E"></stop></linearGradient></defs>
