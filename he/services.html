@@ -136,6 +136,15 @@ html{overflow-x:clip}
 .l2{animation:hg-in .9s ease .45s both}
 .l3{animation:hg-in .9s ease .7s both}
 .ui{animation:hg-in 1s ease .9s both}
+/* hero: two quiet buttons under the statement, straight to a call or an email */
+.hcta{display:flex;gap:.8cqw;margin-top:1.5cqw;text-shadow:none}
+.hcb{display:inline-flex;align-items:center;gap:.55cqw;padding:.6cqw 1.3cqw;border:1px solid rgba(241,235,221,.55);border-radius:999px;background:rgba(20,34,30,.28);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);color:#F1EBDD;text-decoration:none;font-family:'Ping HL',sans-serif;font-weight:500;font-size:max(13px,.95cqw);line-height:1;letter-spacing:.04em;transition:background .35s ease,border-color .35s ease,color .35s ease}
+.hcb svg{width:max(13px,1cqw);height:auto;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linejoin:round}
+.hcb:hover{background:#F1EBDD;border-color:#F1EBDD;color:#1E332E}
+.hcb:focus-visible{outline:1px solid #C6A46A;outline-offset:3px}
+@media (max-width:760px), (max-width:1100px) and (orientation:portrait){
+  .hcta{gap:3vw;margin-top:5vw} .hcb{gap:2vw;padding:2.6vw 4.6vw;font-size:3.6vw} .hcb svg{width:4vw}
+}
 @media (prefers-reduced-motion: reduce){ .l1,.l2,.l3,.ui{animation:none !important} }
 @media (min-width:761px){
   .hg .small{font-size:max(12px,.86cqw)} .hg .cta span{font-size:max(13px,.9cqw) !important}
