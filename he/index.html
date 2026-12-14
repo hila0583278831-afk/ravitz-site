@@ -140,10 +140,8 @@ html{overflow-x:clip}
 /* hero: two quiet buttons under the statement, straight to a call or an email */
 .hcta{display:flex;gap:.8cqw;margin-top:1.5cqw;text-shadow:none}
 .hcb{display:inline-flex;align-items:center;gap:.55cqw;padding:.6cqw 1.3cqw;border:1px solid rgba(241,235,221,.55);border-radius:999px;background:rgba(20,34,30,.28);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);color:#F1EBDD;text-decoration:none;font-family:'Ping HL',sans-serif;font-weight:500;font-size:max(13px,.95cqw);line-height:1;letter-spacing:.04em;transition:background .35s ease,border-color .35s ease,color .35s ease}
-.hcb svg{width:max(14px,1.1cqw);height:auto;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linejoin:round}
+.hcb svg{width:max(13px,1cqw);height:auto;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linejoin:round}
 .hcb:hover{background:#F1EBDD;border-color:#F1EBDD;color:#1E332E}
-.hcb svg{transition:transform .35s ease} .hcb:hover svg{transform:translateX(3px)}
-[dir="rtl"] .hcb svg{transform:scaleX(-1)} [dir="rtl"] .hcb:hover svg{transform:scaleX(-1) translateX(3px)}
 .hcb:focus-visible{outline:1px solid #C6A46A;outline-offset:3px}
 @media (max-width:760px), (max-width:1100px) and (orientation:portrait){
   .hcta{gap:3vw;margin-top:5vw} .hcb{gap:2vw;padding:2.6vw 4.6vw;font-size:3.6vw} .hcb svg{width:4vw}
@@ -1130,7 +1128,7 @@ html[dir="rtl"] body{text-align:right}
 
   <!-- small captions inside cells -->
   <!-- statement: what RAVITZ does, under the word (cols 2-5, row 4) -->
-  <p class="ui hero-st" style="position: absolute; left: 12.5%; top: 60%; width: 50%; height: 20%; box-sizing: border-box; padding: 1.6cqw 1.125cqw; margin: 0; display: flex; flex-direction: column; align-items: flex-start; font-family: 'Ping HL', sans-serif; font-weight: 500; font-size: 2.3cqw; line-height: 1.18; letter-spacing: -0.01em; color: #F1EBDD; text-shadow: 0 2px 18px rgba(0,0,0,0.35)"><span>מגדלי יוקרה, דירות ופרויקטים,<br>מנוהלים עד הפרט האחרון.</span><span class="hcta"><a class="hcb" href="#contact"><span>בואו נדבר על הנכס שלכם</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17M14 6l6 6-6 6"/></svg></a></span></p>
+  <p class="ui hero-st" style="position: absolute; left: 12.5%; top: 60%; width: 50%; height: 20%; box-sizing: border-box; padding: 1.6cqw 1.125cqw; margin: 0; display: flex; flex-direction: column; align-items: flex-start; font-family: 'Ping HL', sans-serif; font-weight: 500; font-size: 2.3cqw; line-height: 1.18; letter-spacing: -0.01em; color: #F1EBDD; text-shadow: 0 2px 18px rgba(0,0,0,0.35)"><span>מגדלי יוקרה, דירות ופרויקטים,<br>מנוהלים עד הפרט האחרון.</span><span class="hcta"><a class="hcb" href="tel:+972545054046" aria-label="התקשרות 054-505-4046"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg><span>התקשרו</span></a><a class="hcb" href="mailto:office@zravitz.com" aria-label="מייל אל office@zravitz.com"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.5h18v13H3z M3.5 6l8.5 7 8.5-7"/></svg><span>שלחו מייל</span></a></span></p>
   <p class="small ui" style="position: absolute; left: 88.8%; top: 42.5%; width: 9.5%; margin: 0; text-shadow: 0 1px 8px rgba(0,0,0,0.6)">יותר מניהול. סגנון חיים.</p>
   <!-- MENU: full right half, opens from the burger in the top-right cell -->
   <div id="rv-menu" data-bind-class="menuClass" role="dialog" aria-modal="true" aria-label="תפריט" style="position: fixed; top: 0; right: 0; width: 50vw; height: 100vh; z-index: 940; padding-top: 11cqw !important; background: #1E332E; box-sizing: border-box; padding: 11cqw 4cqw 3cqw 5cqw; display: flex; flex-direction: column; justify-content: space-between">
