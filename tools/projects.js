@@ -27,7 +27,7 @@
   // the sukkah terrace: scroll tells it
   const sec = $('sukkah'), st = $('pk-st'), cv = $('pk-cv'), g = cv.getContext('2d'), copy = st.querySelector('.pk-b'), svg = st.querySelector('.pk-o');
   const N = 75, im = []; let step = 1, raf = 0, last = null, asked = false;
-  const load = () => { if (asked) return; asked = true; step = phone.matches || (innerWidth <= 1100 && matchMedia('(pointer:coarse)').matches) ? 2 : 1; for (const s of [16, 8, 4, 2, 1]) for (let f = 0; f < N; f += s) if (f % step === 0 && !im[f]) { const i = im[f] = new Image(); i.onload = () => { i.ok = true; draw(); }; i.src = 'assets/tour/spirit/10/' + (step === 2 ? 'm/' : '') + String(f + 1).padStart(2, '0') + '.webp?v=3'; } };
+  const load = () => { if (asked) return; asked = true; step = phone.matches || (innerWidth <= 1100 && matchMedia('(pointer:coarse)').matches) ? 2 : 1; for (const s of [16, 8, 4, 2, 1]) for (let f = 0; f < N; f += s) if (f % step === 0 && !im[f]) { const i = im[f] = new Image(); i.onload = () => { i.ok = true; draw(); }; i.src = 'assets/tour/spirit/11/' + (step === 2 ? 'm/' : '') + String(f + 1).padStart(2, '0') + '.webp?v=3'; } };
   let at = 0;
   const draw = () => {
     for (let d = 0; d < N; d++) { const i = im[at - d] && im[at - d].ok ? im[at - d] : im[at + d] && im[at + d].ok ? im[at + d] : null; if (!i) continue; if (i === last) return; last = i; if (cv.width !== i.naturalWidth) { cv.width = i.naturalWidth; cv.height = i.naturalHeight; } g.drawImage(i, 0, 0); return; }

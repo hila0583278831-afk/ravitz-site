@@ -49,8 +49,8 @@ export const RAW = [
   ['Everything under 01 is included for both. <span class="svt-k"><i></i>Included</span> <span class="svt-k rq"><i></i>On request, billed separately</span>',
    'כל מה שבסעיף 01 כלול בשניהם. <span class="svt-k"><i></i>כלול</span> <span class="svt-k rq"><i></i>לפי בקשה, בתשלום נפרד</span>'],
   // the tour (script data)
-  ["name: 'SPIRIT TOWER', areas: ['THE TOWER', 'PARK & CITY VIEW', 'TYPICAL FLOOR LOBBY', 'THE LOUNGE', 'THE LOBBY', 'GAMES ROOMS', 'PILATES & GYM', 'PLAYROOM', 'PARKING', 'THE SUKKAH TERRACE']",
-   "name: 'מגדל ספיריט', areas: ['המגדל', 'נוף לפארק ולעיר', 'לובי קומתי טיפוסי', 'הטרקלין', 'הלובי', 'חדרי משחק', 'פילאטיס וחדר כושר', 'חדר משחקים לילדים', 'חניה', 'מרפסת הסוכה']"],
+  ["name: 'SPIRIT TOWER', areas: ['THE TOWER', 'PARK & CITY VIEW', 'THE ENTRANCE', 'THE LOUNGE', 'THE LOBBY', 'TYPICAL FLOOR LOBBY', 'GAMES ROOMS', 'PILATES & GYM', 'PLAYROOM', 'PARKING', 'THE SUKKAH TERRACE']",
+   "name: 'מגדל ספיריט', areas: ['המגדל', 'נוף לפארק ולעיר', 'הכניסה', 'הטרקלין', 'הלובי', 'לובי קומתי טיפוסי', 'חדרי משחק', 'פילאטיס וחדר כושר', 'חדר משחקים לילדים', 'חניה', 'מרפסת הסוכה']"],
   ["kicker: 'ONLY AT SPIRIT TOWER', next: 'The bonus', text: 'A full deck set aside for Sukkot, with long tables, lighting and heaters, so families can celebrate together without leaving the building.'",
    "kicker: 'רק במגדל ספיריט', next: 'הבונוס', text: 'מרפסת שלמה שמוקדשת לסוכות, עם שולחנות ארוכים, תאורה ותנורי חימום, כדי שמשפחות יחגגו יחד בלי לצאת מהבניין.'"],
   ["name: 'RESIDENCE 1', areas: ['LIVING ROOM', 'KITCHEN', 'LOUNGE', 'BEDROOM', 'EN SUITE', 'SHOWER']", "name: 'דירה 1', areas: ['הסלון', 'המטבח', 'פינת הישיבה', 'חדר השינה', 'חדר רחצה צמוד', 'המקלחת']"],
@@ -188,7 +188,7 @@ export const T = [
   ['Knowing they were in Zeev’s hands gave me calm and confidence.', 'לדעת שהם בידיים של זאב נתן לי שקט וביטחון.'],
   ['What stands out in Zeev is his genuine care for people and for clients. As a marketing manager, it mattered to me that clients would keep getting a professional, personal and reliable answer long after they received their keys.',
    'מה שבולט אצל זאב הוא האכפתיות האמיתית שלו לאנשים וללקוחות. כמנהלת שיווק, היה לי חשוב שהלקוחות ימשיכו לקבל מענה מקצועי, אישי ואמין גם הרבה אחרי שקיבלו את המפתח.'],
-  ['Yoan Kadosh', 'יואן קדוש'], ['VP Marketing, Hadas Capital Group', 'סמנכ״לית שיווק, הדס קפיטל גרופ'],
+  ['Yoan Kadosh', 'יואן קדוש'], ['VP Marketing, Hadas Capital Group', 'סמנכ״ל שיווק, הדס קפיטל גרופ'],
   ['He sees things through to the end and never looks for shortcuts.', 'הוא מוביל דברים עד הסוף ולעולם לא מחפש קיצורי דרך.'],
   ['Zeev is serious, determined and thorough. He understands what managing properties and buildings really means, and how important it is to answer tenants and keep a high standard of service. He knows how to take responsibility.',
    'זאב רציני, נחוש ויסודי. הוא מבין מה באמת אומר לנהל נכסים ובניינים, וכמה חשוב לתת מענה לדיירים ולשמור על רמת שירות גבוהה. הוא יודע לקחת אחריות.'],
@@ -295,7 +295,7 @@ export const T = [
   // projects page
   ['01 — RESIDENTIAL TOWER, JERUSALEM', '01 — מגדל מגורים, ירושלים'],
   ['Arched lobbies, a lounge, games rooms, a gym and a playroom, all inside the building.', 'לובים מקושתים, טרקלין, חדרי משחק, חדר כושר וחדר משחקים לילדים, הכול בתוך הבניין.'],
-  ['The tower', 'המגדל'], ['Park &amp; city view', 'נוף לפארק ולעיר'], ['Typical floor lobby', 'לובי קומתי טיפוסי'], ['The lounge', 'הטרקלין'], ['The lobby', 'הלובי'],
+  ['The tower', 'המגדל'], ['Park &amp; city view', 'נוף לפארק ולעיר'], ['Typical floor lobby', 'לובי קומתי טיפוסי'], ['The entrance', 'הכניסה'], ['The lounge', 'הטרקלין'], ['The lobby', 'הלובי'],
   ['Games rooms', 'חדרי משחק'], ['Pilates &amp; gym', 'פילאטיס וחדר כושר'], ['Playroom', 'חדר משחקים לילדים'], ['Parking', 'חניה'],
   ['The sukkah terrace', 'מרפסת הסוכה'], ['INCLUDED', 'כלול'], ['Reports every six months', 'דוחות חצי־שנתיים'],
   ['ONLY AT SPIRIT', 'רק בספיריט'], ['A terrace set aside for Sukkot, inside the building.', 'מרפסת שמוקדשת לסוכות, בתוך הבניין.'],

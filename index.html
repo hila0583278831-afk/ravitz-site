@@ -2035,8 +2035,8 @@ body:has(#rv-menu.is-open) .wafab{opacity:0;pointer-events:none;transform:transl
 <script>
 (function(){
   const TOURS = {
-    spirit: { name: 'SPIRIT TOWER', areas: ['THE TOWER', 'PARK & CITY VIEW', 'TYPICAL FLOOR LOBBY', 'THE LOUNGE', 'THE LOBBY', 'GAMES ROOMS', 'PILATES & GYM', 'PLAYROOM', 'PARKING', 'THE SUKKAH TERRACE'],
-      bonus: { at: 9, kicker: 'ONLY AT SPIRIT TOWER', next: 'The bonus', text: 'A full deck set aside for Sukkot, with long tables, lighting and heaters, so families can celebrate together without leaving the building.' } },
+    spirit: { name: 'SPIRIT TOWER', areas: ['THE TOWER', 'PARK & CITY VIEW', 'THE ENTRANCE', 'THE LOUNGE', 'THE LOBBY', 'TYPICAL FLOOR LOBBY', 'GAMES ROOMS', 'PILATES & GYM', 'PLAYROOM', 'PARKING', 'THE SUKKAH TERRACE'],
+      bonus: { at: 10, kicker: 'ONLY AT SPIRIT TOWER', next: 'The bonus', text: 'A full deck set aside for Sukkot, with long tables, lighting and heaters, so families can celebrate together without leaving the building.' } },
     res1: { name: 'RESIDENCE 1', areas: ['LIVING ROOM', 'KITCHEN', 'LOUNGE', 'BEDROOM', 'EN SUITE', 'SHOWER'] },
     res2: { name: 'RESIDENCE 2', areas: ['KITCHEN', 'LIVING ROOM', 'HALLWAY'] },
     res3: { name: 'RESIDENCE 3', still: true, areas: ['LIVING ROOM', 'KITCHEN', 'FAMILY KITCHEN', 'KITCHEN ISLAND', 'DINING AREA', 'BREAKFAST BAR', 'MARBLE KITCHEN', 'BEDROOM'] }   // photos until its videos arrive
@@ -2049,7 +2049,7 @@ body:has(#rv-menu.is-open) .wafab{opacity:0;pointer-events:none;transform:transl
   let T = null, key = '', step = 1, sets = [], seg = 1, cur = 0, shown = -1, raf = 0, auto = null, drawn = '', opener = null, dirty = true;
 
   // ---- frames: coarse first, then the gaps, so an area can be scrubbed long before it has fully loaded
-  const url = (a, f) => T.still ? 'assets/tour/' + key + (step === 2 ? '/m/' : '/') + (a + 1) + '.webp' : 'assets/tour/' + key + '/' + (a + 1) + (step === 2 ? '/m/' : '/') + String(f + 1).padStart(2, '0') + '.webp?v=3';
+  const url = (a, f) => T.still ? 'assets/tour/' + key + (step === 2 ? '/m/' : '/') + (a + 1) + '.webp' : 'assets/tour/' + key + '/' + (a + 1) + (step === 2 ? '/m/' : '/') + String(f + 1).padStart(2, '0') + '.webp?v=4';
   function load(a, firstOnly) {
     if (!T || a < 0 || a >= T.areas.length) return;
     const s = sets[a] || (sets[a] = { im: [], ok: 0, want: 0, full: false });

@@ -1424,7 +1424,7 @@ html[dir="rtl"] body{text-align:right}
       <p class="tsvn">המלצה בווידאו</p><p class="tsvs">הדס קפיטל גרופ · 0:53</p></div><div class="tsk"><figure class="tsq">
       <svg class="tsqm" viewBox="0 0 40 30" aria-hidden="true"><path d="M0 30V17Q0 3 15 0l2 4Q8 7 8 15h8v15zM23 30V17q0-14 15-17l2 4q-9 3-9 11h8v15z"></path></svg>
       <blockquote><p class="tshl">לדעת שהם בידיים של זאב נתן לי שקט וביטחון.</p><p class="tsex">מה שבולט אצל זאב הוא האכפתיות האמיתית שלו לאנשים וללקוחות. כמנהלת שיווק, היה לי חשוב שהלקוחות ימשיכו לקבל מענה מקצועי, אישי ואמין גם הרבה אחרי שקיבלו את המפתח.</p></blockquote>
-      <figcaption><b>יואן קדוש</b><span>סמנכ״לית שיווק, הדס קפיטל גרופ</span></figcaption></figure></div><div class="tsk"><figure class="tsq">
+      <figcaption><b>יואן קדוש</b><span>סמנכ״ל שיווק, הדס קפיטל גרופ</span></figcaption></figure></div><div class="tsk"><figure class="tsq">
       <svg class="tsqm" viewBox="0 0 40 30" aria-hidden="true"><path d="M0 30V17Q0 3 15 0l2 4Q8 7 8 15h8v15zM23 30V17q0-14 15-17l2 4q-9 3-9 11h8v15z"></path></svg>
       <blockquote><p class="tshl">הוא מוביל דברים עד הסוף ולעולם לא מחפש קיצורי דרך.</p><p class="tsex">זאב רציני, נחוש ויסודי. הוא מבין מה באמת אומר לנהל נכסים ובניינים, וכמה חשוב לתת מענה לדיירים ולשמור על רמת שירות גבוהה. הוא יודע לקחת אחריות.</p></blockquote>
       <figcaption><b>הלל צייגר</b><span>מנהל תכנון, הדס קפיטל גרופ</span></figcaption></figure></div><div class="tsk"><figure class="tsq">
@@ -2170,8 +2170,8 @@ body:has(#rv-menu.is-open) .wafab{opacity:0;pointer-events:none;transform:transl
 <script>
 (function(){
   const TOURS = {
-    spirit: { name: 'מגדל ספיריט', areas: ['המגדל', 'נוף לפארק ולעיר', 'לובי קומתי טיפוסי', 'הטרקלין', 'הלובי', 'חדרי משחק', 'פילאטיס וחדר כושר', 'חדר משחקים לילדים', 'חניה', 'מרפסת הסוכה'],
-      bonus: { at: 9, kicker: 'רק במגדל ספיריט', next: 'הבונוס', text: 'מרפסת שלמה שמוקדשת לסוכות, עם שולחנות ארוכים, תאורה ותנורי חימום, כדי שמשפחות יחגגו יחד בלי לצאת מהבניין.' } },
+    spirit: { name: 'מגדל ספיריט', areas: ['המגדל', 'נוף לפארק ולעיר', 'הכניסה', 'הטרקלין', 'הלובי', 'לובי קומתי טיפוסי', 'חדרי משחק', 'פילאטיס וחדר כושר', 'חדר משחקים לילדים', 'חניה', 'מרפסת הסוכה'],
+      bonus: { at: 10, kicker: 'רק במגדל ספיריט', next: 'הבונוס', text: 'מרפסת שלמה שמוקדשת לסוכות, עם שולחנות ארוכים, תאורה ותנורי חימום, כדי שמשפחות יחגגו יחד בלי לצאת מהבניין.' } },
     res1: { name: 'דירה 1', areas: ['הסלון', 'המטבח', 'פינת הישיבה', 'חדר השינה', 'חדר רחצה צמוד', 'המקלחת'] },
     res2: { name: 'דירה 2', areas: ['המטבח', 'הסלון', 'המסדרון'] },
     res3: { name: 'דירה 3', still: true, areas: ['הסלון', 'המטבח', 'המטבח המשפחתי', 'אי המטבח', 'פינת האוכל', 'בר ארוחת הבוקר', 'מטבח השיש', 'חדר השינה'] }   // photos until its videos arrive
@@ -2184,7 +2184,7 @@ body:has(#rv-menu.is-open) .wafab{opacity:0;pointer-events:none;transform:transl
   let T = null, key = '', step = 1, sets = [], seg = 1, cur = 0, shown = -1, raf = 0, auto = null, drawn = '', opener = null, dirty = true;
 
   // ---- frames: coarse first, then the gaps, so an area can be scrubbed long before it has fully loaded
-  const url = (a, f) => T.still ? '../assets/tour/' + key + (step === 2 ? '/m/' : '/') + (a + 1) + '.webp' : '../assets/tour/' + key + '/' + (a + 1) + (step === 2 ? '/m/' : '/') + String(f + 1).padStart(2, '0') + '.webp?v=3';
+  const url = (a, f) => T.still ? '../assets/tour/' + key + (step === 2 ? '/m/' : '/') + (a + 1) + '.webp' : '../assets/tour/' + key + '/' + (a + 1) + (step === 2 ? '/m/' : '/') + String(f + 1).padStart(2, '0') + '.webp?v=4';
   function load(a, firstOnly) {
     if (!T || a < 0 || a >= T.areas.length) return;
     const s = sets[a] || (sets[a] = { im: [], ok: 0, want: 0, full: false });
