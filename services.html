@@ -13,24 +13,24 @@
 <meta property="og:title" content="Services | RAVITZ Property Management, Jerusalem">
 <meta property="og:description" content="What RAVITZ includes for every property it manages in Jerusalem, and what it arranges on request for private apartments: airport pickup, a full fridge, service staff and a private chef.">
 <meta property="og:locale" content="en_US">
-<meta property="og:url" content="https://ravitz-site.hila0583278831.workers.dev/services">
-<meta property="og:image" content="https://ravitz-site.hila0583278831.workers.dev/assets/og-services.jpg">
+<meta property="og:url" content="https://ravitz-site.floral-lake-7e82.workers.dev/services">
+<meta property="og:image" content="https://ravitz-site.floral-lake-7e82.workers.dev/assets/og-services.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="What RAVITZ includes for every property it manages in Jerusalem, and what it arranges on request for private apartments: airport pickup, a full fridge, service staff and a private chef.">
-<meta name="twitter:image" content="https://ravitz-site.hila0583278831.workers.dev/assets/og-services.jpg">
+<meta name="twitter:image" content="https://ravitz-site.floral-lake-7e82.workers.dev/assets/og-services.jpg">
 <link rel="preload" as="font" type="font/woff2" href="assets/f249efd1f1.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="assets/bb874b603b.woff2" crossorigin>
-<link rel="canonical" href="https://ravitz-site.hila0583278831.workers.dev/services">
-<link rel="alternate" hreflang="en" href="https://ravitz-site.hila0583278831.workers.dev/services">
-<link rel="alternate" hreflang="he" href="https://ravitz-site.hila0583278831.workers.dev/he/services">
-<link rel="alternate" hreflang="x-default" href="https://ravitz-site.hila0583278831.workers.dev/services">
+<link rel="canonical" href="https://ravitz-site.floral-lake-7e82.workers.dev/services">
+<link rel="alternate" hreflang="en" href="https://ravitz-site.floral-lake-7e82.workers.dev/services">
+<link rel="alternate" hreflang="he" href="https://ravitz-site.floral-lake-7e82.workers.dev/he/services">
+<link rel="alternate" hreflang="x-default" href="https://ravitz-site.floral-lake-7e82.workers.dev/services">
 <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon-64.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Services | RAVITZ Property Management, Jerusalem">
 <meta name="twitter:description" content="What RAVITZ includes for every property it manages in Jerusalem, and what it arranges on request for private apartments: airport pickup, a full fridge, service staff and a private chef.">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://ravitz-site.hila0583278831.workers.dev/services","url":"https://ravitz-site.hila0583278831.workers.dev/services","name":"Services | RAVITZ Property Management, Jerusalem","description":"What RAVITZ includes for every property it manages in Jerusalem, and what it arranges on request for private apartments: airport pickup, a full fridge, service staff and a private chef.","about":{"@id":"https://ravitz-site.hila0583278831.workers.dev/#org"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://ravitz-site.hila0583278831.workers.dev/"},{"@type":"ListItem","position":2,"name":"Services","item":"https://ravitz-site.hila0583278831.workers.dev/services"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://ravitz-site.floral-lake-7e82.workers.dev/services","url":"https://ravitz-site.floral-lake-7e82.workers.dev/services","name":"Services | RAVITZ Property Management, Jerusalem","description":"What RAVITZ includes for every property it manages in Jerusalem, and what it arranges on request for private apartments: airport pickup, a full fridge, service staff and a private chef.","about":{"@id":"https://ravitz-site.floral-lake-7e82.workers.dev/#org"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://ravitz-site.floral-lake-7e82.workers.dev/"},{"@type":"ListItem","position":2,"name":"Services","item":"https://ravitz-site.floral-lake-7e82.workers.dev/services"}]}]}</script>
 <style>
 
 body{margin:0;background:#1E332E}
@@ -877,7 +877,7 @@ class Component extends DCLogic {
     this.setState({ st: 'sending' });
     if (d._honey) { this.setState({ st: 'sent' }); f.reset(); btn.disabled = false; return; }   // a hidden field only robots fill in
     const body = { _subject: 'RAVITZ website: private meeting request from ' + String(d.name || '').slice(0, 60), _template: 'table', _captcha: 'false', _honey: '', Name: d.name, Phone: d.phone, email: d.email || '-', 'I am': d.type, Message: d.message || '-' };
-    const h = location.hostname, api = /^(localhost|127\.0\.0\.1)$/.test(h) ? '' : (/workers\.dev$|zravitz\.com$/.test(h) ? '/api/contact' : 'https://ravitz-site.hila0583278831.workers.dev/api/contact');
+    const h = location.hostname, api = /^(localhost|127\.0\.0\.1)$/.test(h) ? '' : (/workers\.dev$|zravitz\.com$/.test(h) ? '/api/contact' : 'https://ravitz-site.floral-lake-7e82.workers.dev/api/contact');
     const viaApi = () => !api ? Promise.resolve(false) : fetch(api, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ name: d.name, phone: d.phone, email: d.email || '', type: d.type, message: d.message || '', _honey: '' }) })
       .then((r) => r.json().then((j) => r.ok && String(j.success) === 'true'), () => false).catch(() => false);
     const viaFormSubmit = () => fetch('https://formsubmit.co/ajax/office@zravitz.com', { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(body) })

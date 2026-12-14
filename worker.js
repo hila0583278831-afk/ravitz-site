@@ -12,7 +12,7 @@ const SEC = {
 const secure = (res, status) => { const h = new Headers(res.headers); for (const k in SEC) h.set(k, SEC[k]); return new Response(res.body, { status: status || res.status, statusText: res.statusText, headers: h }); };
 
 // the pages that may send the form here
-const ORIGINS = ['https://ravitz-site.hila0583278831.workers.dev', 'https://hila0583278831-afk.github.io', 'https://zravitz.com', 'https://www.zravitz.com'];
+const ORIGINS = ['https://ravitz-site.floral-lake-7e82.workers.dev', 'https://ravitz-site.hila0583278831.workers.dev', 'https://hila0583278831-afk.github.io', 'https://zravitz.com', 'https://www.zravitz.com'];
 const esc = (v) => String(v).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const clean = (v, max) => String(v == null ? '' : v).replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F\u007F]/g, '').trim().slice(0, max);
 const TYPES = ['A property owner', 'A developer', 'A tower committee', 'Looking for lifestyle services'];
