@@ -212,8 +212,8 @@ export const T = [
   // privacy policy
   ['PRIVACY POLICY', 'מדיניות פרטיות'],
   ['Last updated: November 18, 2026', 'עודכן לאחרונה: 18 בנובמבר 2026'],
-  ['This website is operated by [LEGAL ENTITY NAME] ("RAVITZ", "we"), [COMPANY / BUSINESS ID], [REGISTERED ADDRESS], Israel. Contact for privacy matters: office@zravitz.com.',
-   'האתר מופעל על ידי [שם הישות המשפטית] ("RAVITZ", "אנחנו"), [ח.פ. / מספר עוסק], [כתובת רשומה], ישראל. לפניות בנושאי פרטיות: office@zravitz.com.'],
+  ['This website is operated by RAVITZ, Zeev Ravitz ("RAVITZ", "we"), Jerusalem, Israel. Contact for privacy matters: office@zravitz.com.',
+   'האתר מופעל על ידי RAVITZ, זאב רביץ ("RAVITZ", "אנחנו"), ירושלים, ישראל. לפניות בנושאי פרטיות: office@zravitz.com.'],
   ['What we collect', 'איזה מידע אנחנו אוספים'],
   ['When you send a meeting request we receive your full name, phone number, email address, the option you choose under "I am" and your message. If you contact us by phone, email or WhatsApp, we receive the details you share there. We do not use cookies, analytics or advertising trackers on this website. If you change the accessibility options, your choice is saved in your own browser (local storage) so it stays the same on the next page; it is never sent to us. Our hosting providers, Cloudflare, Inc. and GitHub Pages (GitHub, Inc.), process technical data such as your IP address to deliver the site securely.',
    'כשנשלחת בקשה לפגישה אנחנו מקבלים את השם המלא, מספר הטלפון, כתובת המייל, האפשרות שנבחרה תחת "אני" ואת ההודעה. בפנייה בטלפון, במייל או בוואטסאפ אנחנו מקבלים את הפרטים שנמסרו שם. האתר אינו משתמש בעוגיות, בכלי ניתוח או במעקב פרסומי. שינוי של אפשרויות הנגישות נשמר בדפדפן שלך בלבד (local storage), כדי שיישאר זהה בעמוד הבא, ואינו נשלח אלינו. ספקי האחסון שלנו, Cloudflare, Inc. ו־GitHub Pages (GitHub, Inc.), מעבדים מידע טכני כמו כתובת IP כדי להציג את האתר בצורה מאובטחת.'],
