@@ -44,7 +44,7 @@ const hero = (file, word, label, bg, text, skip) => `<a class="skip" href="#${sk
   <div class="svh-sh" aria-hidden="true"></div>
   ${grid.replace('<svg ', '<svg class="svh-grid" ')}
   <div class="svh-w" aria-hidden="true">${letters(word)}</div>
-  <a class="svh-logo" href="./" aria-label="RAVITZ, home page"><img src="assets/7a06afe971.png" alt=""></a>
+  <a class="svh-logo" href="./" aria-label="RAVITZ, home page"><img src="assets/ravitz-word.png" alt=""></a>
   <p class="svh-st ui">${text}</p>
   <a class="svh-cta" href="#contact">Book a private meeting</a>
   ${chrome(file)}

@@ -5,6 +5,9 @@
 export const RAW = [
   // services: "only for private apartments" as a clear gold tag
   ['<span class="sv-lab">02 — ONLY FOR PRIVATE APARTMENTS</span>', '<span class="sv-lab">02</span><h3 class="sv-only">לדירות פרטיות בלבד</h3>'],
+  // logo: the English pages carry an English slogan; the Hebrew pages keep the original logo
+  ["<img src=\"../assets/ravitz-word.png\" alt=\"RAVITZ\" style=\"display: block; width: 100%; height: auto\">", '<img src="../assets/7a06afe971.png" alt="RAVITZ" style="display: block; width: 100%; height: auto">'],
+  ["<img src=\"../assets/ravitz-word.png\" alt=\"\">", '<img src="../assets/7a06afe971.png" alt="">'],
   // home: hero and about
   // home hero statement: a class to set it on the right, and a break before "managed"
   ['<p class="ui" style="position: absolute; left: 12.5%; top: 60%;', '<p class="ui hero-st" style="position: absolute; left: 12.5%; top: 60%;'],
@@ -164,10 +167,18 @@ export const T = [
   // home: testimonials
   ['07 — TESTIMONIALS', '07 — המלצות'],
   ['IN THEIR OWN WORDS', 'במילים שלהם'],
-  ['Letters and a few words on camera from the team at Hadas Capital Group.', 'מכתבים וכמה מילים מול המצלמה מהצוות של הדס קפיטל גרופ.'],
+  ['Letters and a few words on camera from the people Zeev works with.', 'מכתבים וכמה מילים מול המצלמה מהאנשים שעובדים עם זאב.'],
   ['A serious professional, trustworthy and highly capable.', 'איש מקצוע רציני, אמין ובעל יכולות גבוהות.'],
   ['Over our years working together, Zeev brought rich management experience, responsibility, dedication and a rare ability to handle a wide range of tasks. He combines professionalism, excellent people skills and a true sense of service.',
    'לאורך שנות העבודה המשותפות, זאב הביא ניסיון ניהולי עשיר, אחריות, מסירות ויכולת נדירה לטפל במגוון רחב של משימות. הוא משלב מקצועיות, יחסי אנוש מצוינים ותודעת שירות אמיתית.'],
+  ['A serious, professional and caring man.', 'אדם רציני, מקצועי ואכפתי.'],
+  ['He understands what service and responsibility mean. Zeev combines experience, attention to detail and a personal touch, and makes sure every property gets his full attention. I value his approach and recommend him warmly.',
+   'הוא מבין את המשמעות של שירות ואחריות. זאב משלב ניסיון, ירידה לפרטים ויחס אישי, ודואג שכל נכס יקבל את מלוא תשומת הלב. אני מעריך את הגישה שלו וממליץ עליו בחום.'],
+  ['Bentzi Kugler', 'בנצי קוגלר'], ['CEO, Inside Bnei Brak', 'מנכ״ל אינסייד בני ברק'],
+  ['A level of service and management that is truly exceptional.', 'רמת שירות וניהול גבוהה במיוחד.'],
+  ['His professionalism, attention to every detail, reliability and the high standards he sets for himself show at every stage of the work. Zeev brings a quality you don’t meet every day. I recommend him very warmly.',
+   'המקצועיות, תשומת הלב לכל פרט, האמינות והסטנדרטים הגבוהים שהוא מציב לעצמו מורגשים בכל שלב בעבודה. זאב מביא איתו איכות שלא פוגשים בכל יום. ממליץ עליו בחום רב.'],
+  ['Yossi Raskas', 'יוסי רסקס'], ['CEO &amp; Founder, YR Manpower', 'מנכ״ל ומייסד YR כוח אדם'],
   ['Hillel Zorbin', 'הלל זורבין'], ['CEO &amp; Owner, Hadas Capital Group', 'מנכ״ל ובעלים, הדס קפיטל גרופ'],
   ['Someone sees the full picture and takes care of every detail.', 'מישהו שרואה את התמונה המלאה ומטפל בכל פרט.'],
   ['I saw how he combines experience, availability, attention to detail and a broad view of the client’s needs, giving his clients security and peace of mind. Whoever chooses Ravitz will enjoy professional, personal service of the highest level.',
