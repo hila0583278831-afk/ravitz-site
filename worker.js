@@ -57,7 +57,9 @@ ${f.email ? '<p style="margin:20px 0 0;font-size:13px;color:#6B6B63">Reply to th
 
 export default {
   async fetch(request, env) {
-    const path = new URL(request.url).pathname;
+    const u = new URL(request.url), path = u.pathname;
+    // one address for search engines: www.zravitz.com moves to zravitz.com
+    if (u.hostname === 'www.zravitz.com') return Response.redirect('https://zravitz.com' + path + u.search, 301);
     if (path === '/api/contact') return contact(request, env);
     const isVideo = path.endsWith('.mp4');
     if (!isVideo || !['GET', 'HEAD'].includes(request.method)) return secure(await env.ASSETS.fetch(request));

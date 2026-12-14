@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ravitz-site.floral-lake-7e82.workers.dev/sitemap.xml
+Sitemap: https://zravitz.com/sitemap.xml

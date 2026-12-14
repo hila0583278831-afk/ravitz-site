@@ -8,7 +8,7 @@ const dir = new URL('..', import.meta.url), get = (f) => rd(new URL(f, dir), 'ut
 const ix = get('index.html');
 const cut = (a, b) => { const i = ix.indexOf(a); if (i < 0) throw Error('not found: ' + a); const j = ix.indexOf(b, i + a.length); if (j < 0) throw Error('not found: ' + b); return ix.slice(i, j); };
 
-const url = 'https://ravitz-site.floral-lake-7e82.workers.dev/';   // the address search engines should use; becomes https://zravitz.com/ when the domain is connected
+const url = 'https://zravitz.com/';   // the address search engines should use; becomes https://zravitz.com/ when the domain is connected
 const head = (file, title, desc) => cut('<meta charset', '<script type="application/ld+json">').replace(/<link rel="preload" as="image"[^\n]*\n/, '')
   .replace(/<title>.*?<\/title>/, `<title>${title}</title>`)
   .replace(/(<meta name="description" content=")[^"]*/, '$1' + desc)
