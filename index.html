@@ -756,12 +756,12 @@ body{background:#1E332E}
   .ab-copy{border:0 !important;border-radius:0 !important;padding:0 !important;margin-top:min(8vw,40px) !important;font-size:min(4.4vw,22px) !important;line-height:1.55 !important}
   .ab-copy p + p{margin-top:1em}
   .ab-rs{display:none !important}
-  /* expertise: a plain list of four cards, nothing stacks or sinks */
+  /* expertise: the four cards stick under the top one after another as you scroll, each landing a little lower */
   .ex{padding:min(12vw,56px) 0 min(12vw,64px)}
   .hd{font-size:min(9vw,54px)}
   .track{gap:min(5vw,28px);padding:min(9vw,48px) min(6vw,36px) 0}
-  .pn{position:relative !important;top:auto !important;height:auto;max-height:none}
-  .fr{position:relative;inset:auto;transform:none !important;filter:none !important;border-radius:0 min(10vw,60px) 0 0}
+  .pn{position:sticky !important;top:calc(76px + var(--i, 0) * 14px) !important;height:auto;max-height:none}
+  .fr{position:relative;inset:auto;transform:none !important;filter:none !important;border-radius:0 min(10vw,60px) 0 0;box-shadow:0 -12px 28px rgba(10,20,17,.35)}
   .ph{height:auto;aspect-ratio:16/10}
   .nm{top:min(3vw,16px);right:min(4vw,22px);height:auto;font-size:min(10vw,56px)}
   .tt{font-size:min(5.4vw,30px)} .ds{font-size:min(4.1vw,19px)}
