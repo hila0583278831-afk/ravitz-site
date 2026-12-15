@@ -245,6 +245,8 @@ export const T = [
   ['"Stop animations" and the system "reduce motion" setting stop all animations, including the sections that move with the scroll.', 'כפתור "עצירת אנימציות" והגדרת המערכת "הפחתת תנועה" עוצרים את כל האנימציות, כולל האזורים שזזים עם הגלילה.'],
   ['Labelled form fields with required-field markers.', 'שדות טופס מתויגים, עם סימון לשדות חובה.'],
   ['The video testimonial includes on-screen English captions.', 'בסרטון ההמלצה יש כתוביות באנגלית בתוך התמונה, ובגרסה העברית גם כתוביות בעברית.'],
+  ['Accessible meetings', 'נגישות הפגישות'],
+  ['Our meeting place is accessible to people with disabilities, and meetings can also be held on Zoom. If you need a specific adjustment, tell us when you book and we will prepare for it.', 'מקום הפגישה נגיש לאנשים עם מוגבלות, ואפשר לקיים את הפגישה גם בזום. אם צריך התאמה מסוימת, כתבו לנו בעת קביעת הפגישה וניערך לכך מראש.'],
   ['Known limitations', 'מגבלות ידועות'],
   ['Some parts of the site may not yet be fully accessible. If anything is hard to use, contact us and we will provide the information or service another way.',
    'ייתכן שחלקים מהאתר עדיין אינם נגישים במלואם. אם משהו קשה לשימוש, פנו אלינו ונמסור את המידע או השירות בדרך אחרת.'],
