@@ -870,10 +870,10 @@ body{background:#1E332E}
 .ktlegal nav{display:flex;gap:1.9444cqw}
 .ktlegal .ktlk{color:rgba(239,235,227,.74);text-decoration:none;font-size:max(12px,.76cqw);letter-spacing:.14em;text-transform:uppercase;padding:7px 0}
 .ktlegal .ktlk:hover{color:#C6A46A}
-.ktcr{display:inline-flex;align-items:center;gap:0.8333cqw;text-decoration:none;opacity:.75;transition:opacity .3s}
-.ktcr:hover{opacity:1}
+.ktcr{display:inline-flex;align-items:center;gap:0.8333cqw;text-decoration:none}
+.ktcr img{opacity:.82;transition:opacity .3s} .ktcr:hover img{opacity:1}
 .ktcr{min-height:28px;align-items:center}
-.ktcr span{font-size:max(11px,.66cqw);letter-spacing:.24em;color:rgba(239,235,227,.62)}
+.ktcr span{font-size:max(11px,.66cqw);letter-spacing:.24em;color:rgba(239,235,227,.84)}
 .ktcr img{height:1.5278cqw;width:auto;display:block}
 .ktlk{all:unset;cursor:pointer;color:#C6A46A;text-decoration:underline;text-underline-offset:3px}
 .ktlk:focus-visible{outline:2px solid #C6A46A;outline-offset:3px}
@@ -917,6 +917,33 @@ body{background:#1E332E}
 .ktwa{display:none}
 @media (max-width:760px){ .kt{padding:12vw 6vw calc(28px + env(safe-area-inset-bottom))} .ktin{gap:4.4vw} .kth{font-size:7vw} .ktp{font-size:max(15px,3.9vw)} .ktfm{display:none !important} .kt.kt-open .ktfm{display:grid !important;margin-top:4vw} .ktem::after{content:" ←";color:#C6A46A} .ktc{gap:2.4vw} .ktph{font-size:5.6vw} .ktic{width:10vw;height:10vw} .ktem,.ktwa{margin-left:13vw;padding:4px 0} .ktwa{display:inline-block;width:max-content;font-size:max(15px,4vw);letter-spacing:.06em;color:#C6A46A;text-underline-offset:4px} .ktwrap{margin-top:4vw} .ktlegal{gap:2vw} }
 
+/* ---- No movement: the "עצירת אנימציות" button or the system "reduce motion" setting. Nothing is pinned or moves with the scroll ---- */
+html.calm *,html.calm *::before,html.calm *::after{animation:none !important;transition:none !important}
+html.calm .pn{position:relative !important;top:auto !important}
+html.calm .kt .ktlogo{transform:none}
+html.calm .tsc > *{opacity:1;transform:none}
+html.calm .tsc-run{overflow-x:auto;align-items:flex-start;scrollbar-color:#C6A46A #1E332E}
+@media (min-width:1101px), (min-width:761px) and (orientation:landscape){
+  html.calm .dcw:has(> .dcs > :is(#expertise,#projects,#peace-of-mind)){aspect-ratio:auto !important}
+  html.calm :is(#expertise,#projects,#peace-of-mind){aspect-ratio:auto;height:auto}
+  html.calm :is(#ex-stage,#pj-stg,#fc-stage){position:relative !important}
+  html.calm #ex-stage{height:auto;padding-bottom:calc(6 * var(--u))}
+  html.calm #ex-track{position:relative;left:auto !important;width:auto;height:auto;margin:0 calc(7.8472 * var(--u));padding-top:calc(16.667 * var(--u));display:grid;grid-template-columns:repeat(4,minmax(0,1fr));transform:none !important}
+  html.calm #expertise .pn{left:auto !important;width:auto;height:auto;min-height:calc(30 * var(--u));display:flex}
+  html.calm #expertise .fr{position:relative;inset:auto;width:100%}
+  html.calm #expertise .ph{height:calc(14 * var(--u));flex:none}
+  html.calm #expertise .tt{white-space:normal}
+  html.calm #expertise .tx{padding-bottom:calc(5.4 * var(--u))} html.calm #expertise .ar{display:none}
+  html.calm #expertise .nm{display:none}
+  html.calm #expertise :is(.ph img,.zm){transform:none !important}
+  html.calm #expertise .sec2{position:relative;bottom:auto;margin-top:calc(3 * var(--u))} html.calm #expertise .prog{display:none}
+  html.calm .tstr{padding:0 calc(3.4722cqw)}
+  html.calm #peace-of-mind .fcrt,html.calm #peace-of-mind .fcbar{display:none}
+  html.calm #peace-of-mind .fcst{height:auto;margin:0} html.calm #peace-of-mind .fcr{top:calc(32.4 * var(--u))}
+  html.calm #peace-of-mind .fci{position:relative;inset:auto;opacity:1;transform:none;filter:none;padding:calc(.55 * var(--u)) 0;border-top:1px solid rgba(30,51,46,.18)}
+  html.calm #peace-of-mind .fci h3{font-size:calc(1.35 * var(--u))} html.calm #peace-of-mind .fci p{margin-top:calc(.3 * var(--u));max-width:none}
+}
+@media (max-width:760px), (max-width:1100px) and (orientation:portrait){ html.calm .fci{opacity:1 !important} }
 </style>
 <style>
 /* ---- Hebrew, right to left: added to the Hebrew pages only (tools/he-build.mjs). The English pages never see these rules. ---- */
@@ -1065,7 +1092,7 @@ html[dir="rtl"] body{text-align:right}
     <source media="(max-width: 760px)" src="../assets/video/hero-tower-sm.mp4?v=2" type="video/mp4">
     <source src="../assets/video/hero-tower.mp4?v=2" type="video/mp4">
   </video>
-  <div aria-hidden="true" style="position: absolute; inset: 0; pointer-events: none; background: linear-gradient(90deg, rgba(5,13,20,.56) 0%, rgba(5,13,20,.5) 34%, rgba(5,13,20,.2) 62%, rgba(5,13,20,.42) 100%)"></div>
+  <div aria-hidden="true" style="position: absolute; inset: 0; pointer-events: none; background: radial-gradient(ellipse 24% 34% at 95% 45%, rgba(5,13,20,.52) 0%, rgba(5,13,20,.46) 28%, rgba(5,13,20,.2) 65%, rgba(5,13,20,0) 100%), linear-gradient(180deg, rgba(5,13,20,.52) 0%, rgba(5,13,20,.46) 14%, rgba(5,13,20,0) 30%), linear-gradient(90deg, rgba(5,13,20,.56) 0%, rgba(5,13,20,.5) 34%, rgba(5,13,20,.2) 62%, rgba(5,13,20,.42) 100%)"></div>
   <script>
   // plays only while the hero is on screen; stays still for "reduce motion" and for the site's own "עצירת אנימציות"
   (function(){
@@ -1136,12 +1163,12 @@ html[dir="rtl"] body{text-align:right}
     <div style="display: flex; align-items: center; justify-content: space-between; gap: 2cqw">
       <a class="mcta" href="#contact" data-on-click="go" style="display: inline-flex; align-items: center; gap: 0.8cqw; min-height: 44px; box-sizing: border-box; padding: 0.75cqw 2cqw 0.75cqw 1.4cqw; border: 1px solid rgba(194,164,104,0.85); border-radius: 0 999px 999px 0; background: transparent; color: #F1EBDD; text-decoration: none; font-family: 'Ping HL', sans-serif; font-weight: 500; font-size: 0.85cqw; letter-spacing: 0.12em">לתיאום פגישה אישית <span aria-hidden="true" style="color: #C2A468">←</span></a>
       <button type="button" class="m-a11y" aria-controls="rva-p">נגישות</button>
-      <span class="lsw"><a href="../" lang="en" hreflang="en" aria-label="English version">EN</a> / <span aria-current="true">עב</span></span>
+      <span class="lsw"><a href="../" lang="en" hreflang="en" aria-label="EN, English version">EN</a> / <span aria-current="true">עב</span></span>
     </div>
   </div>
 
   <!-- the two pages, in the grid cells beside the menu button; they scroll away with the hero -->
-  <a class="lsw-he ui" href="../" lang="en" hreflang="en" aria-label="English version">EN</a>
+  <a class="lsw-he ui" href="../" lang="en" hreflang="en" aria-label="EN, English version">EN</a>
   <nav class="tnav ui" aria-label="עמודים"><a href="services.html">שירותים</a><a href="projects.html">פרויקטים</a></nav>
 
   <!-- ACCESSIBILITY: small fixed button, bottom-left -->
@@ -1439,7 +1466,7 @@ html[dir="rtl"] body{text-align:right}
       <blockquote><p class="tshl">רמת שירות וניהול גבוהה במיוחד.</p><p class="tsex">המקצועיות, תשומת הלב לכל פרט, האמינות והסטנדרטים הגבוהים שהוא מציב לעצמו מורגשים בכל שלב בעבודה. זאב מביא איתו איכות שלא פוגשים בכל יום. ממליץ עליו בחום רב.</p></blockquote>
       <figcaption><b>יוסי רסקס</b><span>מנכ״ל ומייסד YR כוח אדם</span></figcaption></figure></div></div></div></div>
   <div class="tslb" id="ts-lb" role="dialog" aria-modal="true" aria-label="המלצה בווידאו"><button class="tsx" id="ts-x" type="button" aria-label="סגירה">×</button>
-    <video id="ts-vid" src="../assets/671881250e.mp4" poster="../assets/47b5e75ed7.jpg" controls playsinline preload="none"></video></div>
+    <video id="ts-vid" src="../assets/671881250e.mp4" poster="../assets/47b5e75ed7.jpg" controls playsinline preload="none"><track kind="subtitles" src="../assets/testimonial-he.vtt" srclang="he" label="עברית" default></video></div>
 </section>
 </div></div>
   <div class="dcw" style="aspect-ratio: 1440 / 1062"><div class="dcs" data-sec="Contact">
@@ -1491,10 +1518,10 @@ html[dir="rtl"] body{text-align:right}
 <h4>המלצות</h4><p>ההמלצות והסרטון באתר מתפרסמים בהסכמת האנשים שמופיעים בהם.</p></div></div>
     <div class="ktdlg" id="kt-access" role="dialog" aria-modal="true" aria-labelledby="kt-access-h"><div class="ktdb"><button type="button" class="ktdx" aria-label="סגירה">×</button><h3 id="kt-access-h">הצהרת נגישות</h3>
 <p>ב־RAVITZ אנחנו מאמינים שכל אחד צריך להיות מסוגל להשתמש באתר בקלות, באופן עצמאי ובכבוד. האתר הונגש לפי חוק שוויון זכויות לאנשים עם מוגבלות, התשנ״ח־1998, ותקנות שוויון זכויות לאנשים עם מוגבלות (התאמות נגישות לשירות), התשע״ג־2013, ושואף לעמוד בתקן הישראלי ת״י 5568 (המבוסס על WCAG 2.0, רמה AA).</p>
-<h4>ההתאמות באתר</h4><ul><li>ניווט במקלדת עם סימון פוקוס גלוי; התפריט וחלון הווידאו נסגרים במקש Esc.</li><li>כותרות, אזורי ניווט ופקדים מתויגים לקוראי מסך.</li><li>תיאור טקסטואלי לתמונות תוכן; רכיבים דקורטיביים מוסתרים מטכנולוגיות מסייעות.</li><li>האנימציות מכבדות את הגדרת המערכת "הפחתת תנועה".</li><li>שדות טופס מתויגים, עם סימון לשדות חובה.</li><li>בסרטון ההמלצה יש כתוביות באנגלית על המסך.</li></ul>
-<h4>מגבלות ידועות</h4><p>ייתכן שחלקים מהאתר עדיין אינם נגישים במלואם, כולל אזורים שזזים עם הגלילה וממשיכים לזוז גם כש"עצירת אנימציות" או הגדרת "הפחתת תנועה" מופעלות. אם משהו קשה לשימוש, פנו אלינו ונמסור את המידע או השירות בדרך אחרת.</p>
+<h4>ההתאמות באתר</h4><ul><li>ניווט במקלדת עם סימון פוקוס גלוי; התפריט וחלון הווידאו נסגרים במקש Esc.</li><li>כותרות, אזורי ניווט ופקדים מתויגים לקוראי מסך.</li><li>תיאור טקסטואלי לתמונות תוכן; רכיבים דקורטיביים מוסתרים מטכנולוגיות מסייעות.</li><li>כפתור "עצירת אנימציות" והגדרת המערכת "הפחתת תנועה" עוצרים את כל האנימציות, כולל האזורים שזזים עם הגלילה.</li><li>שדות טופס מתויגים, עם סימון לשדות חובה.</li><li>בסרטון ההמלצה יש כתוביות באנגלית בתוך התמונה, ובגרסה העברית גם כתוביות בעברית.</li></ul>
+<h4>מגבלות ידועות</h4><p>ייתכן שחלקים מהאתר עדיין אינם נגישים במלואם. אם משהו קשה לשימוש, פנו אלינו ונמסור את המידע או השירות בדרך אחרת.</p>
 <h4>רכז הנגישות</h4><p>שם: זאב רביץ<br>טלפון: 054-505-4046 או 053-493-8746<br>מייל: office@zravitz.com</p>
-<p><em>ההצהרה עודכנה לאחרונה ב־18 בנובמבר 2026.</em></p></div></div>
+<p><em>ההצהרה עודכנה לאחרונה ב־15 בדצמבר 2026.</em></p></div></div>
     <footer class="ktlegal"><nav aria-label="מידע משפטי"><button type="button" class="ktlk" data-dlg="kt-privacy">מדיניות פרטיות</button><button type="button" class="ktlk" data-dlg="kt-access">הצהרת נגישות</button></nav>
       <a class="ktcr" href="https://wa.me/972559653225" target="_blank" rel="noopener" aria-label="האתר נבנה על ידי HILA IVGY, לשיחה בוואטסאפ (נפתח בלשונית חדשה)"><span>האתר נבנה על ידי</span><img src="../assets/440505fbce.png" alt="HILA IVGY"></a></footer>
   </div>
@@ -1504,7 +1531,7 @@ html[dir="rtl"] body{text-align:right}
 <script>
 
 // the home sections use the phone layout on phones and on tablets held upright
-const PHQ = matchMedia('(max-width:760px), (max-width:1100px) and (orientation:portrait)'), PH = () => PHQ.matches;
+const PHQ = matchMedia('(max-width:760px), (max-width:1100px) and (orientation:portrait)'), PH = () => PHQ.matches, CALM = () => document.documentElement.classList.contains('calm');
 
 // tiny runtime: the sections were written as small components (state + renderVals); this binds them to the static page
 class DCLogic {
@@ -1573,8 +1600,12 @@ class Component extends DCLogic {
     if (!b || !pnl) return;
     let on = [];
     try { on = JSON.parse(localStorage.getItem('ravitz-a11y') || '[]'); } catch (e) {}
+    const rmq = matchMedia('(prefers-reduced-motion: reduce)');
+    const still = () => { const c = on.includes('still') || rmq.matches; if (c === root.classList.contains('calm')) return; root.classList.toggle('calm', c); dispatchEvent(new Event('resize')); };   // the scroll scenes redraw on resize
+    rmq.addEventListener('change', still);
     const apply = () => {
       KEYS.forEach((k) => root.classList.toggle('a11y-' + k, on.includes(k)));
+      still();
       pnl.querySelectorAll('.rvao').forEach((o) => o.setAttribute('aria-pressed', String(on.includes(o.dataset.a))));
       try { localStorage.setItem('ravitz-a11y', JSON.stringify(on)); } catch (e) {}
     };
@@ -1607,7 +1638,7 @@ class Component extends DCLogic {
     return {
       menuClass: open ? 'menu is-open' : 'menu',
       burgerClass: 'burger' + (open ? ' is-open' : '') + (mini ? ' mini' : ''),
-      burgerLabel: open ? 'סגירת התפריט' : 'פתיחת התפריט',
+      burgerLabel: open ? 'סגירה, התפריט הראשי' : 'תפריט, פתיחה',
       burgerExpanded: String(open),
       burgerText: open ? 'סגירה' : 'תפריט',
       toggle: () => this.setState({ open: !this.state.open }),
@@ -1668,6 +1699,11 @@ class Component extends DCLogic {
     if (PH()) {
       stage.classList.add('in'); stage.style.transform = ''; track.style.transform = '';
       for (let i = 0; i < 4; i++) { const c = document.getElementById('ex-c' + i); if (c) { c.style.opacity = ''; c.style.transform = ''; } }
+      return;
+    }
+    if (CALM()) {   // nothing moves: the four cards stand side by side
+      stage.classList.add('in'); track.style.transform = '';
+      for (let i = 0; i < 4; i++) ['c', 'n', 'i'].forEach((k) => { const e = document.getElementById('ex-' + k + i); if (e) { e.style.opacity = ''; e.style.transform = ''; } });
       return;
     }
     const w = sec.clientWidth, vh = window.innerHeight || 810;
@@ -1757,15 +1793,15 @@ class Component extends DCLogic {
     let pos;
     if (mob) {
       inner.style.removeProperty('--rr'); inner.inert = false;
-      const rmm = document.documentElement.classList.contains('a11y-still') || window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const rmm = CALM();
       if (!rmm && !this.held && performance.now() - this.t0 > 5200) { this.mt = (Math.round(this.mpos) + 1) % NP; this.t0 = performance.now(); }
-      this.mpos += (this.mt - this.mpos) * .06;
+      this.mpos += (this.mt - this.mpos) * (rmm ? 1 : .06);
       pos = this.mpos;
     } else {
       const W = sec.clientWidth, vh = window.innerHeight || 810, r = sec.getBoundingClientRect();
       const u = Math.min(W / 1440, vh / 810), ox = (W - 1440 * u) / 2;
       const room = Math.max(1, r.height - stg.getBoundingClientRect().height);
-      const p = Math.min(room, Math.max(0, -r.top)) / room * .66;     // section shortened to 66%: same pace for the word and the dot
+      const p0 = Math.min(room, Math.max(0, -r.top)) / room * .66, p = CALM() ? P0 : p0;     // section shortened to 66%: same pace for the word and the dot
       // 1. travel along the word until its full stop sits at the centre
       const pan = ease(seg(p, .05, .36));
       const tx = (720 - DOTX) * pan;
@@ -1897,10 +1933,10 @@ class Component extends DCLogic {
     const vh = window.innerHeight, r = sec.getBoundingClientRect(), room = Math.max(1, r.height - stg.getBoundingClientRect().height);
     // phones are not pinned: the dial turns while it crosses the screen
     const dr = mob && svg ? svg.getBoundingClientRect() : null;
-    const p = Math.min(1, Math.max(0, dr ? (vh * .78 - dr.top) / (vh * .62 + dr.height * .5) : -r.top / room));
+    const p = CALM() ? 1 : Math.min(1, Math.max(0, dr ? (vh * .78 - dr.top) / (vh * .62 + dr.height * .5) : -r.top / room));
 
     // headline rises line by line as the section arrives
-    const inn = seg((vh - r.top) / vh, .2, 1);
+    const inn = CALM() ? 1 : seg((vh - r.top) / vh, .2, 1);
     sec.querySelectorAll('.fch h2 .ln > span').forEach((s, i) => { s.style.transform = 'translateY(' + ((1 - ease(seg(inn, i * .15, .6 + i * .15))) * 105).toFixed(1) + '%)'; });
 
     // stage position: hold on each stage, then turn a quarter; x = 4 is the closing turn back to BUDGET
@@ -1953,7 +1989,7 @@ const run = () => {
     const t = inner ? c.querySelector(inner) : c;
     if (!t) return;
     let k = 0;
-    if (mob && cards[i + 1]) {
+    if (mob && !CALM() && cards[i + 1]) {
       const r = c.getBoundingClientRect(), n = cards[i + 1].getBoundingClientRect();
       k = Math.min(1, Math.max(0, (r.bottom - n.top) / r.height));
     }
@@ -1994,7 +2030,7 @@ class Component extends DCLogic {
   componentWillUnmount() { document.removeEventListener('keydown', this.onKey); document.removeEventListener('scroll', this.onScroll, true); window.removeEventListener('resize', this.onScroll); cancelAnimationFrame(this.raf); }
   update() {
     const sec = document.getElementById('testimonials'); if (!sec) return;
-    const vh = window.innerHeight, mob = PH();
+    const vh = window.innerHeight, mob = PH() || CALM();   // no movement: the row is swiped or scrolled by hand, as on phones
     const tr = document.getElementById('ts-track'), r = sec.getBoundingClientRect();
     const p = clamp((vh - r.top) / (vh + r.height));
     if (tr) {
@@ -2042,7 +2078,7 @@ class Component extends DCLogic {
   update() {
     const w = document.querySelector('#contact .ktwrap'), lg = document.getElementById('kt-logo');
     if (!w || !lg) return;
-    if (window.innerWidth <= 760) { lg.style.setProperty('--ly', '0%'); return; }
+    if (window.innerWidth <= 760 || document.documentElement.classList.contains('calm')) { lg.style.setProperty('--ly', '0%'); return; }
     const vh = window.innerHeight, t = w.getBoundingClientRect().top;
     const p = clamp((vh - t) / (vh * .45));
     const e = 1 - Math.pow(1 - p, 3);

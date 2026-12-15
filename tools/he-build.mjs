@@ -42,9 +42,9 @@ export function hebrew(file, html, url) {
        .replace('<meta property="og:type"', '<meta property="og:locale" content="he_IL">\n<meta property="og:locale:alternate" content="en_US">\n<meta property="og:type"');
   // 5. the language switch: here it leads back to English
   const en = '../' + (page ? file : '');
-  s = s.replace(/<a class="lsw-he( ui)?"[^>]*>[^<]*<\/a>/g, `<a class="lsw-he$1" href="${en}" lang="en" hreflang="en" aria-label="English version">EN</a>`)
+  s = s.replace(/<a class="lsw-he( ui)?"[^>]*>[^<]*<\/a>/g, `<a class="lsw-he$1" href="${en}" lang="en" hreflang="en" aria-label="EN, English version">EN</a>`)
        .replace(/<span class="lsw"><span aria-current="true">EN<\/span> \/ <a href="[^"]*" lang="he" hreflang="he" aria-label="[^"]*">עב<\/a><\/span>/g,
-                `<span class="lsw"><a href="${en}" lang="en" hreflang="en" aria-label="English version">EN</a> / <span aria-current="true">עב</span></span>`);
+                `<span class="lsw"><a href="${en}" lang="en" hreflang="en" aria-label="EN, English version">EN</a> / <span aria-current="true">עב</span></span>`);
   // 6. right-to-left styles, last in the head so they win
   s = s.replace('</head>', `<style>\n${rd(new URL('tools/rtl.css', dir), 'utf8')}</style>\n</head>`);
   // the area chips: centre the pressed one the right-to-left way

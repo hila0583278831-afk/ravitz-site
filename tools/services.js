@@ -39,7 +39,7 @@
     if (phone.matches) {
       open = 1; const f = v.getBoundingClientRect(); seen = f.top < vh * .75 && f.bottom > vh * .2;
     } else {
-      const p = clamp(-r.top / (vh * .95)), q = 1 - (p < .5 ? 4 * p * p * p : 1 - Math.pow(-2 * p + 2, 3) / 2), w = sec.clientWidth, px = (n) => (q * n).toFixed(1) + 'px';
+      const p = calm() ? 1 : clamp(-r.top / (vh * .95)), q = 1 - (p < .5 ? 4 * p * p * p : 1 - Math.pow(-2 * p + 2, 3) / 2), w = sec.clientWidth, px = (n) => (q * n).toFixed(1) + 'px';
       open = p;
       const vars = { p: p.toFixed(4), o: clamp((p - .55) / .35).toFixed(3), t: px(vh * .16), b: px(vh * .13), l: px(w * .46), r: px(w * .0785), q: px(w * .17), x: px(w * .15) };
       for (const k in vars) st.style.setProperty('--' + k, vars[k]);
@@ -50,5 +50,5 @@
   }
   const on = () => { if (!raf) raf = requestAnimationFrame(update); };
   addEventListener('scroll', on, { passive: true }); addEventListener('resize', on); update();
-  let still = calm(); new MutationObserver(() => { if (calm() !== still) { still = calm(); sync(); } }).observe(root, { attributes: true, attributeFilter: ['class'] });
+  let still = calm(); new MutationObserver(() => { if (calm() !== still) { still = calm(); sync(); on(); } }).observe(root, { attributes: true, attributeFilter: ['class'] });
 })();

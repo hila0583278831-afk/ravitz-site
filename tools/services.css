@@ -143,3 +143,5 @@ html.a11y-still .svr figure img{transform:none}
 /* financial reports: how often, not just a dot */
 .svt .rp td span::before{display:none}
 @media (max-width:760px){ .svt tbody tr.rp{display:table-row} .svt .rp td span{font-size:15px;line-height:1.35} }
+
+html.calm.js .svf{height:100vh;height:100svh}

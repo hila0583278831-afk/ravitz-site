@@ -15,7 +15,7 @@
 .svh{aspect-ratio:16/9;background:#05070B;overflow:hidden;container-type:inline-size;position:relative;width:100%}
 .svh-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:svz 14s cubic-bezier(.2,.6,.2,1) both}
 @keyframes svz{from{transform:scale(1.09)}to{transform:none}}
-.svh-sh{position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,18,15,.7),rgba(8,18,15,.46) 60%,rgba(8,18,15,.56))}
+.svh-sh{position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,18,15,.42) 0%,rgba(8,18,15,.38) 14%,rgba(8,18,15,0) 30%),linear-gradient(90deg,rgba(8,18,15,.7),rgba(8,18,15,.46) 60%,rgba(8,18,15,.56))}
 .svh-grid{position:absolute;inset:0;width:100%;height:100%}
 .svh-w{position:absolute;left:0;top:41.8%;width:100%;height:16.4%;filter:drop-shadow(0 6px 24px rgba(0,0,0,.3))}
 .svh-w svg{position:absolute;top:0;height:100%;width:10.25%;overflow:visible;animation:hg-in .9s ease both;animation-delay:calc(.15s + var(--i)*.09s)}

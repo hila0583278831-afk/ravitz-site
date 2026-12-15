@@ -5,6 +5,8 @@
 export const RAW = [
   // services: "only for private apartments" as a clear gold tag
   ['<span class="sv-lab">02 — ONLY FOR PRIVATE APARTMENTS</span>', '<span class="sv-lab">02</span><h3 class="sv-only">לדירות פרטיות בלבד</h3>'],
+  // the Hebrew page adds Hebrew captions to the video testimonial
+  ['preload="none"></video></div>', 'preload="none"><track kind="subtitles" src="../assets/testimonial-he.vtt" srclang="he" label="עברית" default></video></div>'],
   // logo: the English pages carry an English slogan; the Hebrew pages keep the original logo
   ["<span style=\"display: block; width: 100%\"><img src=\"../assets/ravitz-word.png\" alt=\"RAVITZ\" style=\"display: block; width: 100%; height: auto\"><svg class=\"lg-s\" viewBox=\"0 0 948 78\" aria-hidden=\"true\" style=\"display: block; width: 100%; height: auto; margin-top: 7%; overflow: visible\"><text x=\"0\" y=\"66\" textLength=\"948\" lengthAdjust=\"spacing\" fill=\"#EBCF9A\" style=\"font-family: 'Ping HL', sans-serif; font-weight: 500; font-size: 71px\">MANAGED TO PERFECTION</text></svg></span>", '<img src="../assets/7a06afe971.png" alt="RAVITZ" style="display: block; width: 100%; height: auto">'],
   ["<span style=\"display: block; width: 100%\"><img src=\"../assets/ravitz-word.png\" alt=\"\"><svg class=\"lg-s\" viewBox=\"0 0 948 78\" aria-hidden=\"true\" style=\"display: block; width: 100%; height: auto; margin-top: 7%; overflow: visible\"><text x=\"0\" y=\"66\" textLength=\"948\" lengthAdjust=\"spacing\" fill=\"#EBCF9A\" style=\"font-family: 'Ping HL', sans-serif; font-weight: 500; font-size: 71px\">MANAGED TO PERFECTION</text></svg></span>", '<img src="../assets/7a06afe971.png" alt="">'],
@@ -89,7 +91,7 @@ export const T = [
   ['BOOK A PRIVATE MEETING', 'לתיאום פגישה אישית'],
   ['ABOUT', 'אודות'], ['EXPERTISE', 'מומחיות'], ['SERVICES', 'שירותים'], ['PROJECTS', 'פרויקטים'], ['PROPERTY TYPES', 'סוגי נכסים'],
   ['PEACE OF MIND', 'שקט נפשי'], ['TESTIMONIALS', 'המלצות'], ['CONTACT', 'צור קשר'], ['ACCESSIBILITY', 'נגישות'],
-  ['Open menu', 'פתיחת התפריט'], ['Close menu', 'סגירת התפריט'], ['MENU', 'תפריט'], ['CLOSE', 'סגירה'],
+  ['Menu, open', 'תפריט, פתיחה'], ['Close, main menu', 'סגירה, התפריט הראשי'], ['MENU', 'תפריט'], ['CLOSE', 'סגירה'],
   ['Menu', 'תפריט'], ['Main', 'ראשי'], ['Pages', 'עמודים'], ['Legal', 'מידע משפטי'],
   ['Accessibility options', 'אפשרויות נגישות'], ['Larger text', 'הגדלת טקסט'], ['High contrast', 'ניגודיות גבוהה'], ['Grayscale', 'גווני אפור'],
   ['Underline links', 'הדגשת קישורים'], ['Readable font', 'גופן קריא'], ['Stop animations', 'עצירת אנימציות'], ['Reset', 'איפוס'],
@@ -240,15 +242,15 @@ export const T = [
   ['Keyboard navigation with visible focus indicators; the menu and video window close with the Esc key.', 'ניווט במקלדת עם סימון פוקוס גלוי; התפריט וחלון הווידאו נסגרים במקש Esc.'],
   ['Headings, landmarks and labelled controls for screen readers.', 'כותרות, אזורי ניווט ופקדים מתויגים לקוראי מסך.'],
   ['Text descriptions for content images; decorative elements are hidden from assistive technology.', 'תיאור טקסטואלי לתמונות תוכן; רכיבים דקורטיביים מוסתרים מטכנולוגיות מסייעות.'],
-  ['Animations respect the system "reduce motion" setting.', 'האנימציות מכבדות את הגדרת המערכת "הפחתת תנועה".'],
+  ['"Stop animations" and the system "reduce motion" setting stop all animations, including the sections that move with the scroll.', 'כפתור "עצירת אנימציות" והגדרת המערכת "הפחתת תנועה" עוצרים את כל האנימציות, כולל האזורים שזזים עם הגלילה.'],
   ['Labelled form fields with required-field markers.', 'שדות טופס מתויגים, עם סימון לשדות חובה.'],
-  ['The video testimonial includes on-screen English captions.', 'בסרטון ההמלצה יש כתוביות באנגלית על המסך.'],
+  ['The video testimonial includes on-screen English captions.', 'בסרטון ההמלצה יש כתוביות באנגלית בתוך התמונה, ובגרסה העברית גם כתוביות בעברית.'],
   ['Known limitations', 'מגבלות ידועות'],
-  ['Some parts of the site may not yet be fully accessible, including some scroll-driven sections, which keep moving with the scroll even when "Stop animations" or the system "reduce motion" setting is on. If anything is hard to use, contact us and we will provide the information or service another way.',
-   'ייתכן שחלקים מהאתר עדיין אינם נגישים במלואם, כולל אזורים שזזים עם הגלילה וממשיכים לזוז גם כש"עצירת אנימציות" או הגדרת "הפחתת תנועה" מופעלות. אם משהו קשה לשימוש, פנו אלינו ונמסור את המידע או השירות בדרך אחרת.'],
+  ['Some parts of the site may not yet be fully accessible. If anything is hard to use, contact us and we will provide the information or service another way.',
+   'ייתכן שחלקים מהאתר עדיין אינם נגישים במלואם. אם משהו קשה לשימוש, פנו אלינו ונמסור את המידע או השירות בדרך אחרת.'],
   ['Accessibility coordinator', 'רכז הנגישות'],
   ['Name: Zeev Ravitz', 'שם: זאב רביץ'], ['Phone: 054-505-4046 or 053-493-8746', 'טלפון: 054-505-4046 או 053-493-8746'], ['Email: office@zravitz.com', 'מייל: office@zravitz.com'],
-  ['This statement was last updated on 18 November 2026.', 'ההצהרה עודכנה לאחרונה ב־18 בנובמבר 2026.'],
+  ['This statement was last updated on 15 December 2026.', 'ההצהרה עודכנה לאחרונה ב־15 בדצמבר 2026.'],
   // the tour
   ['Scroll to walk through', 'גללו כדי להתקדם'], ['Scroll to walk through the project', 'גללו כדי לסייר בפרויקט'], ['Close the tour', 'סגירת הסיור'],
   ['Next area', 'האזור הבא'], ['End of the tour', 'סוף הסיור'], ['Back to projects', 'חזרה לפרויקטים'],

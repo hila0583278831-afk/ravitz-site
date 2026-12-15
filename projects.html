@@ -238,10 +238,10 @@ body{background:#1E332E}
 .ktlegal nav{display:flex;gap:1.9444cqw}
 .ktlegal .ktlk{color:rgba(239,235,227,.74);text-decoration:none;font-size:max(12px,.76cqw);letter-spacing:.14em;text-transform:uppercase;padding:7px 0}
 .ktlegal .ktlk:hover{color:#C6A46A}
-.ktcr{display:inline-flex;align-items:center;gap:0.8333cqw;text-decoration:none;opacity:.75;transition:opacity .3s}
-.ktcr:hover{opacity:1}
+.ktcr{display:inline-flex;align-items:center;gap:0.8333cqw;text-decoration:none}
+.ktcr img{opacity:.82;transition:opacity .3s} .ktcr:hover img{opacity:1}
 .ktcr{min-height:28px;align-items:center}
-.ktcr span{font-size:max(11px,.66cqw);letter-spacing:.24em;color:rgba(239,235,227,.62)}
+.ktcr span{font-size:max(11px,.66cqw);letter-spacing:.24em;color:rgba(239,235,227,.84)}
 .ktcr img{height:1.5278cqw;width:auto;display:block}
 .ktlk{all:unset;cursor:pointer;color:#C6A46A;text-decoration:underline;text-underline-offset:3px}
 .ktlk:focus-visible{outline:2px solid #C6A46A;outline-offset:3px}
@@ -285,6 +285,33 @@ body{background:#1E332E}
 .ktwa{display:none}
 @media (max-width:760px){ .kt{padding:12vw 6vw calc(28px + env(safe-area-inset-bottom))} .ktin{gap:4.4vw} .kth{font-size:7vw} .ktp{font-size:max(15px,3.9vw)} .ktfm{display:none !important} .kt.kt-open .ktfm{display:grid !important;margin-top:4vw} .ktem::after{content:" →";color:#C6A46A} .ktc{gap:2.4vw} .ktph{font-size:5.6vw} .ktic{width:10vw;height:10vw} .ktem,.ktwa{margin-left:13vw;padding:4px 0} .ktwa{display:inline-block;width:max-content;font-size:max(15px,4vw);letter-spacing:.06em;color:#C6A46A;text-underline-offset:4px} .ktwrap{margin-top:4vw} .ktlegal{gap:2vw} }
 
+/* ---- No movement: the "Stop animations" button or the system "reduce motion" setting. Nothing is pinned or moves with the scroll ---- */
+html.calm *,html.calm *::before,html.calm *::after{animation:none !important;transition:none !important}
+html.calm .pn{position:relative !important;top:auto !important}
+html.calm .kt .ktlogo{transform:none}
+html.calm .tsc > *{opacity:1;transform:none}
+html.calm .tsc-run{overflow-x:auto;align-items:flex-start;scrollbar-color:#C6A46A #1E332E}
+@media (min-width:1101px), (min-width:761px) and (orientation:landscape){
+  html.calm .dcw:has(> .dcs > :is(#expertise,#projects,#peace-of-mind)){aspect-ratio:auto !important}
+  html.calm :is(#expertise,#projects,#peace-of-mind){aspect-ratio:auto;height:auto}
+  html.calm :is(#ex-stage,#pj-stg,#fc-stage){position:relative !important}
+  html.calm #ex-stage{height:auto;padding-bottom:calc(6 * var(--u))}
+  html.calm #ex-track{position:relative;left:auto !important;width:auto;height:auto;margin:0 calc(7.8472 * var(--u));padding-top:calc(16.667 * var(--u));display:grid;grid-template-columns:repeat(4,minmax(0,1fr));transform:none !important}
+  html.calm #expertise .pn{left:auto !important;width:auto;height:auto;min-height:calc(30 * var(--u));display:flex}
+  html.calm #expertise .fr{position:relative;inset:auto;width:100%}
+  html.calm #expertise .ph{height:calc(14 * var(--u));flex:none}
+  html.calm #expertise .tt{white-space:normal}
+  html.calm #expertise .tx{padding-bottom:calc(5.4 * var(--u))} html.calm #expertise .ar{display:none}
+  html.calm #expertise .nm{display:none}
+  html.calm #expertise :is(.ph img,.zm){transform:none !important}
+  html.calm #expertise .sec2{position:relative;bottom:auto;margin-top:calc(3 * var(--u))} html.calm #expertise .prog{display:none}
+  html.calm .tstr{padding:0 calc(3.4722cqw)}
+  html.calm #peace-of-mind .fcrt,html.calm #peace-of-mind .fcbar{display:none}
+  html.calm #peace-of-mind .fcst{height:auto;margin:0} html.calm #peace-of-mind .fcr{top:calc(32.4 * var(--u))}
+  html.calm #peace-of-mind .fci{position:relative;inset:auto;opacity:1;transform:none;filter:none;padding:calc(.55 * var(--u)) 0;border-top:1px solid rgba(30,51,46,.18)}
+  html.calm #peace-of-mind .fci h3{font-size:calc(1.35 * var(--u))} html.calm #peace-of-mind .fci p{margin-top:calc(.3 * var(--u));max-width:none}
+}
+@media (max-width:760px), (max-width:1100px) and (orientation:portrait){ html.calm .fci{opacity:1 !important} }
 
 /* ---- shared by the inner pages: type, buttons, reveal, hero ---- */
 .sv{--gold:#C6A46A;position:relative;width:100%;font-family:"NewFont",sans-serif;overflow:clip}
@@ -303,7 +330,7 @@ body{background:#1E332E}
 .svh{aspect-ratio:16/9;background:#05070B;overflow:hidden;container-type:inline-size;position:relative;width:100%}
 .svh-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:svz 14s cubic-bezier(.2,.6,.2,1) both}
 @keyframes svz{from{transform:scale(1.09)}to{transform:none}}
-.svh-sh{position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,18,15,.7),rgba(8,18,15,.46) 60%,rgba(8,18,15,.56))}
+.svh-sh{position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,18,15,.42) 0%,rgba(8,18,15,.38) 14%,rgba(8,18,15,0) 30%),linear-gradient(90deg,rgba(8,18,15,.7),rgba(8,18,15,.46) 60%,rgba(8,18,15,.56))}
 .svh-grid{position:absolute;inset:0;width:100%;height:100%}
 .svh-w{position:absolute;left:0;top:41.8%;width:100%;height:16.4%;filter:drop-shadow(0 6px 24px rgba(0,0,0,.3))}
 .svh-w svg{position:absolute;top:0;height:100%;width:10.25%;overflow:visible;animation:hg-in .9s ease both;animation-delay:calc(.15s + var(--i)*.09s)}
@@ -518,12 +545,12 @@ html:not(.js) .pk-a,html:not(.js) .pk-f,html:not(.js) .pk-o{display:none}
     <div style="display: flex; align-items: center; justify-content: space-between; gap: 2cqw">
       <a class="mcta" href="#contact" data-on-click="go" style="display: inline-flex; align-items: center; gap: 0.8cqw; min-height: 44px; box-sizing: border-box; padding: 0.75cqw 2cqw 0.75cqw 1.4cqw; border: 1px solid rgba(194,164,104,0.85); border-radius: 0 999px 999px 0; background: transparent; color: #F1EBDD; text-decoration: none; font-family: 'Ping HL', sans-serif; font-weight: 500; font-size: 0.85cqw; letter-spacing: 0.12em">BOOK A PRIVATE MEETING <span aria-hidden="true" style="color: #C2A468">→</span></a>
       <button type="button" class="m-a11y" aria-controls="rva-p">ACCESSIBILITY</button>
-      <span class="lsw"><span aria-current="true">EN</span> / <a href="he/projects.html" lang="he" hreflang="he" aria-label="גרסה בעברית">עב</a></span>
+      <span class="lsw"><span aria-current="true">EN</span> / <a href="he/projects.html" lang="he" hreflang="he" aria-label="עב, גרסה בעברית">עב</a></span>
     </div>
   </div>
 
   <!-- the two pages, in the grid cells beside the menu button; they scroll away with the hero -->
-  <a class="lsw-he ui" href="he/projects.html" lang="he" hreflang="he" aria-label="גרסה בעברית">עברית</a>
+  <a class="lsw-he ui" href="he/projects.html" lang="he" hreflang="he" aria-label="עברית, גרסה בעברית">עברית</a>
   <nav class="tnav ui" aria-label="Pages"><a href="services.html">SERVICES</a><a href="projects.html" aria-current="page">PROJECTS</a></nav>
 
   <!-- ACCESSIBILITY: small fixed button, bottom-left -->
@@ -685,10 +712,10 @@ html:not(.js) .pk-a,html:not(.js) .pk-f,html:not(.js) .pk-o{display:none}
 <h4>Testimonials</h4><p>Testimonials and the video on this site are published with the consent of the people who appear in them.</p></div></div>
     <div class="ktdlg" id="kt-access" role="dialog" aria-modal="true" aria-labelledby="kt-access-h"><div class="ktdb"><button type="button" class="ktdx" aria-label="Close">×</button><h3 id="kt-access-h">ACCESSIBILITY STATEMENT</h3>
 <p>RAVITZ believes everyone should be able to use our website easily, independently and with dignity. This website was adjusted under the Equal Rights for Persons with Disabilities Act, 5758-1998, and the Equal Rights for Persons with Disabilities (Service Accessibility Adjustments) Regulations, 5773-2013, and aims to meet Israeli Standard SI 5568 (based on WCAG 2.0, level AA).</p>
-<h4>Adjustments on this site</h4><ul><li>Keyboard navigation with visible focus indicators; the menu and video window close with the Esc key.</li><li>Headings, landmarks and labelled controls for screen readers.</li><li>Text descriptions for content images; decorative elements are hidden from assistive technology.</li><li>Animations respect the system "reduce motion" setting.</li><li>Labelled form fields with required-field markers.</li><li>The video testimonial includes on-screen English captions.</li></ul>
-<h4>Known limitations</h4><p>Some parts of the site may not yet be fully accessible, including some scroll-driven sections, which keep moving with the scroll even when "Stop animations" or the system "reduce motion" setting is on. If anything is hard to use, contact us and we will provide the information or service another way.</p>
+<h4>Adjustments on this site</h4><ul><li>Keyboard navigation with visible focus indicators; the menu and video window close with the Esc key.</li><li>Headings, landmarks and labelled controls for screen readers.</li><li>Text descriptions for content images; decorative elements are hidden from assistive technology.</li><li>"Stop animations" and the system "reduce motion" setting stop all animations, including the sections that move with the scroll.</li><li>Labelled form fields with required-field markers.</li><li>The video testimonial includes on-screen English captions.</li></ul>
+<h4>Known limitations</h4><p>Some parts of the site may not yet be fully accessible. If anything is hard to use, contact us and we will provide the information or service another way.</p>
 <h4>Accessibility coordinator</h4><p>Name: Zeev Ravitz<br>Phone: 054-505-4046 or 053-493-8746<br>Email: office@zravitz.com</p>
-<p><em>This statement was last updated on 18 November 2026.</em></p></div></div>
+<p><em>This statement was last updated on 15 December 2026.</em></p></div></div>
     <footer class="ktlegal"><nav aria-label="Legal"><button type="button" class="ktlk" data-dlg="kt-privacy">Privacy policy</button><button type="button" class="ktlk" data-dlg="kt-access">Accessibility statement</button></nav>
       <a class="ktcr" href="https://wa.me/972559653225" target="_blank" rel="noopener" aria-label="Website by HILA IVGY, chat on WhatsApp (opens in a new tab)"><span>WEBSITE BY</span><img src="assets/440505fbce.png" alt="HILA IVGY"></a></footer>
   </div>
@@ -763,8 +790,12 @@ class Component extends DCLogic {
     if (!b || !pnl) return;
     let on = [];
     try { on = JSON.parse(localStorage.getItem('ravitz-a11y') || '[]'); } catch (e) {}
+    const rmq = matchMedia('(prefers-reduced-motion: reduce)');
+    const still = () => { const c = on.includes('still') || rmq.matches; if (c === root.classList.contains('calm')) return; root.classList.toggle('calm', c); dispatchEvent(new Event('resize')); };   // the scroll scenes redraw on resize
+    rmq.addEventListener('change', still);
     const apply = () => {
       KEYS.forEach((k) => root.classList.toggle('a11y-' + k, on.includes(k)));
+      still();
       pnl.querySelectorAll('.rvao').forEach((o) => o.setAttribute('aria-pressed', String(on.includes(o.dataset.a))));
       try { localStorage.setItem('ravitz-a11y', JSON.stringify(on)); } catch (e) {}
     };
@@ -797,7 +828,7 @@ class Component extends DCLogic {
     return {
       menuClass: open ? 'menu is-open' : 'menu',
       burgerClass: 'burger' + (open ? ' is-open' : '') + (mini ? ' mini' : ''),
-      burgerLabel: open ? 'Close menu' : 'Open menu',
+      burgerLabel: open ? 'Close, main menu' : 'Menu, open',
       burgerExpanded: String(open),
       burgerText: open ? 'CLOSE' : 'MENU',
       toggle: () => this.setState({ open: !this.state.open }),
@@ -842,7 +873,7 @@ class Component extends DCLogic {
   update() {
     const w = document.querySelector('#contact .ktwrap'), lg = document.getElementById('kt-logo');
     if (!w || !lg) return;
-    if (window.innerWidth <= 760) { lg.style.setProperty('--ly', '0%'); return; }
+    if (window.innerWidth <= 760 || document.documentElement.classList.contains('calm')) { lg.style.setProperty('--ly', '0%'); return; }
     const vh = window.innerHeight, t = w.getBoundingClientRect().top;
     const p = clamp((vh - t) / (vh * .45));
     const e = 1 - Math.pow(1 - p, 3);
