@@ -25,7 +25,7 @@ const chrome = (file) => cut('<!-- MENU:', '</section>')
   .replace(/href="#(?!contact)([\w-]+)"/g, 'href="./#$1"')
   .replaceAll(`href="${file}"`, `href="${file}" aria-current="page"`)
   .replaceAll('href="he/"', `href="he/${file}"`);   // the language switch leads to the same page in Hebrew
-const grid = cut('<svg aria-hidden="true" viewBox="0 0 1440 810"', '</svg>') + '</svg>';
+const grid = cut('<svg class="gd"', '<!-- RAVITZ: one letter');
 const ci = ix.indexOf('<section class="sx kt"'), contact = ix.slice(ix.lastIndexOf('<div class="dcw"', ci), ix.indexOf('</main>', ci)).replace('08 — CONTACT', '05 — CONTACT');
 const li = ix.indexOf('id="kt-logo"'), logo = ix.slice(ix.indexOf('>', li) + 1, ix.indexOf('</svg>', li)).replaceAll('ktG', 'svG');
 const mount = "DC.mount(document.querySelector('[data-sec=\"Main\"]'), Component);";
@@ -42,7 +42,7 @@ const hero = (file, word, label, bg, text, skip) => `<a class="skip" href="#${sk
   <h1 id="svh-h" class="sr-only">${label}</h1>
   ${bg}
   <div class="svh-sh" aria-hidden="true"></div>
-  ${grid.replace('<svg ', '<svg class="svh-grid" ')}
+  ${grid}
   <div class="svh-w" aria-hidden="true">${letters(word)}</div>
   <a class="svh-logo" href="./" aria-label="RAVITZ, home page"><span style="display: block; width: 100%"><img src="assets/ravitz-word.png" alt=""><svg class="lg-s" viewBox="0 0 948 78" aria-hidden="true" style="display: block; width: 100%; height: auto; margin-top: 7%; overflow: visible"><text x="0" y="66" textLength="948" lengthAdjust="spacing" fill="#EBCF9A" style="font-family: 'Ping HL', sans-serif; font-weight: 500; font-size: 71px">MANAGED TO PERFECTION</text></svg></span></a>
   <p class="svh-st ui">${text}</p>

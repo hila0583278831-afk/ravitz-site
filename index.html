@@ -558,6 +558,16 @@ html.a11y-still .pa-a,html.a11y-still .pa-a img{transition:none !important;clip-
   .hs .hs-i{display:block;padding-top:22px;font-size:min(4.2vw,19px)} .hs-i a{display:block;width:max-content;margin:8px 0 0;padding:4px 0}
   .hs-s{display:block;padding:30px 6vw 32px} .hs-s b,.hs-s span{display:block} .hs-s b{font-size:min(6.4vw,36px)} .hs-s span{margin-top:8px} .hs-s u{display:inline-block;margin-top:14px}
 }
+/* phones: the photo opens beside the title you have scrolled to, one after another (.live and .on are set by the script of this section).
+   The text keeps its width and the row its height, so nothing wraps again or jumps */
+@media (max-width:760px), (max-width:1100px) and (orientation:portrait){
+  .hs.live{--pw:min(25vw,170px);--pg:min(4.4vw,28px)}
+  .hs.live .hs-r{grid-template-columns:0px 1fr;column-gap:0;min-height:calc(min(25vw,140px) + 29px);transition:grid-template-columns .75s cubic-bezier(.3,.7,.1,1),column-gap .75s cubic-bezier(.3,.7,.1,1)}
+  .hs.live li.on .hs-r{grid-template-columns:var(--pw) 1fr;column-gap:var(--pg)}
+  .hs.live .hs-p{opacity:0;transition:opacity .55s ease} .hs.live li.on .hs-p{opacity:1}
+  .hs.live .hs-p img{width:var(--pw);max-width:none;transform:scale(1.14);transition:transform 1.1s cubic-bezier(.2,.8,.2,1)} .hs.live li.on .hs-p img{transform:none}
+  .hs.live .hs-r > :is(h3,span){width:calc(88vw - var(--pw) - var(--pg))}
+}
 @media (prefers-reduced-motion: reduce){ .hs-p{transition:none} }
 
 /* ---- Financial ---- */
@@ -726,6 +736,7 @@ body{background:#1E332E}
 .tsvp{position:absolute;left:50%;top:50%;width:3.3333cqw;height:3.3333cqw;margin:-1.6667cqw 0 0 -1.6667cqw;border-radius:50%;background:#C6A46A;display:grid;place-items:center;box-shadow:0 0 0 0.6250cqw rgba(198,164,106,.3)}
 .tsvp svg{width:42%;fill:#15241F;margin-left:8%}
 .tsal{font-size:max(12px,.7cqw);letter-spacing:.24em;color:#1E332E}
+.tsm{display:none} .tsm i{font-style:normal}
 .tsc-mark{align-items:center;text-align:center}
 .tsr{width:6.3889cqw;height:auto;fill:none;stroke:#9A7638;stroke-width:9}
 .tsmk{margin:1.5278cqw 0 0;font-family:"TelAviv Brutalist",sans-serif;font-weight:700;font-size:1.6cqw;letter-spacing:.3em;color:#1E332E}
@@ -791,7 +802,7 @@ body{background:#1E332E}
   .fcr{margin:0}
   .fcrt,.fcbar{display:none}
   .fcst{height:auto;margin:0;counter-reset:fs}
-  .fci{position:relative;inset:auto;transform:none !important;filter:none !important;opacity:.62 !important;padding:16px 0 16px 48px;border-top:1px solid rgba(30,51,46,.16);counter-increment:fs;transition:opacity .5s ease}
+  .fci{position:relative;inset:auto;transform:none !important;filter:none !important;opacity:1 !important;padding:16px 0 16px 48px;border-top:1px solid rgba(30,51,46,.16);counter-increment:fs;transition:opacity .5s ease}
   .fci.on{opacity:1 !important}
   .fci::before{content:"0" counter(fs);position:absolute;left:0;top:17px;font-family:"TelAviv Brutalist Regular",sans-serif;font-size:20px;line-height:1;color:#9A7638}
   .fci h3{font-size:min(5vw,24px)} .fci p{font-size:min(4.1vw,19px)}
@@ -805,11 +816,18 @@ body{background:#1E332E}
   .tsc-mark{padding:min(6vw,32px) min(6vw,36px) min(16vw,80px)}
   /* the row starts at the first card (not centered), so every card can be swiped to; smaller cards, more of them in view */
   .tsc-run{align-items:flex-start}
-  .tsk{width:min(56vw,340px) !important;min-height:0;padding:min(5vw,30px) min(4.5vw,27px) !important;border-radius:min(4vw,24px)}
-  .tstr{gap:min(3vw,18px)}
-  .tsqm{width:min(6vw,36px)} .tsq blockquote{margin-top:min(3vw,18px)} .tshl{font-size:min(4.1vw,24px)} .tsex{font-size:min(3.4vw,20px);line-height:1.5;margin:min(2.4vw,14px) 0 min(4vw,24px)}
-  .tsq figcaption{padding-top:min(2.4vw,14px)} .tsq figcaption b{font-size:min(3.3vw,19px)} .tsq figcaption span{font-size:min(2.9vw,17px)}
-  .tsar{height:min(58vw,350px)} .tsvp{width:min(12vw,72px);height:min(12vw,72px);margin:max(-6vw,-36px) 0 0 max(-6vw,-36px)} .tsvn{font-size:min(3.2vw,19px)} .tsvs{font-size:min(2.8vw,16px)}
+  /* three letters on screen, one under the other; a swipe brings the video and then the other three. The text opens in full with "Read more" */
+  .tstr{display:grid;grid-template-rows:repeat(3,auto);grid-auto-flow:column;grid-template-columns:min(82vw,480px) min(56vw,330px) min(82vw,480px);gap:10px min(3vw,18px)}
+  .tsk{position:relative;width:auto !important;min-height:0;padding:14px 16px 12px !important;border-width:1px;border-radius:16px}
+  .tsk-v{grid-row:1 / 4;padding:14px !important;justify-content:center}
+  .tsqm{position:absolute;top:15px;right:15px;width:18px} .tsq blockquote{margin-top:0}
+  .tshl{padding-right:26px;font-size:min(3.7vw,18px);line-height:1.28}
+  .tsex{margin:6px 0 0;font-size:min(3.6vw,17px);line-height:1.42;color:rgba(30,51,46,.84)}
+  .tsq:not(.open) .tsex{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+  .tsq figcaption{position:relative;margin-top:9px;padding:8px 88px 0 0} .tsq figcaption b{font-size:min(3.2vw,15px)} .tsq figcaption span{margin-top:2px;font-size:min(3.2vw,15px);line-height:1.3}
+  .tsm{display:block;position:absolute;right:-8px;top:2px;min-height:36px;padding:0 8px;border:0;background:none;font:inherit;font-size:min(3.4vw,16px);color:#1E332E;text-decoration:underline;text-underline-offset:3px;cursor:pointer} .tsm:focus-visible{outline:2px solid #9A7638}
+  .tsq.open .tsm i:first-child,.tsq:not(.open) .tsm i:last-child{display:none}
+  .tsar{height:auto;flex:1;min-height:0;border-radius:min(24vw,140px) min(24vw,140px) 10px 10px} .tsar img{position:absolute;inset:0} .tsvp{width:min(13vw,72px);height:min(13vw,72px);margin:max(-6.5vw,-36px) 0 0 max(-6.5vw,-36px)} .tsvn{margin-top:12px;font-size:min(3.2vw,17px)} .tsvs{font-size:min(3.2vw,16px)}
 }
 @media (max-width:760px) and (max-height:720px){ .fch p{display:block} }
 
@@ -912,9 +930,23 @@ body{background:#1E332E}
 /* phones: the send button spans the form, the logo is smaller, each legal link stays on one line */
 @media (max-width:760px){ .ktb{justify-self:stretch;justify-content:center;min-height:52px} .ktwrap{width:64% !important} .ktlegal .ktlk{white-space:nowrap} }
 /* phones: the contact area is short: heading, line, the two numbers, email and WhatsApp. The form stays on larger screens. */
-.ktwa{display:none}
-@media (max-width:760px){ .kt{padding:12vw 6vw calc(28px + env(safe-area-inset-bottom))} .ktin{gap:4.4vw} .kth{font-size:7vw} .ktp{font-size:max(15px,3.9vw)} .ktfm{display:none !important} .kt.kt-open .ktfm{display:grid !important;margin-top:4vw} .ktem::after{content:" →";color:#C6A46A} .ktc{gap:2.4vw} .ktph{font-size:5.6vw} .ktic{width:10vw;height:10vw} .ktem,.ktwa{margin-left:13vw;padding:4px 0} .ktwa{display:inline-block;width:max-content;font-size:max(15px,4vw);letter-spacing:.06em;color:#C6A46A;text-underline-offset:4px} .ktwrap{margin-top:4vw} .ktlegal{gap:2vw} }
+.ktwa,.ktbi{display:none}
+/* phones: two quiet phone numbers side by side, then WhatsApp as the main button and the email as an outlined one */
+@media (max-width:760px){
+  .kt{padding:12vw 6vw calc(28px + env(safe-area-inset-bottom))} .ktin{gap:4vw} .kth{font-size:6.2vw;line-height:1.12} .ktp{font-size:max(15px,3.8vw);line-height:1.5}
+  .ktfm{display:none !important} .kt.kt-open .ktfm{display:grid !important;margin-top:4vw}
+  .ktc{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:2vw}
+  .ktph{min-height:44px;gap:8px;font-size:min(4vw,19px);letter-spacing:.02em;white-space:nowrap} .ktph:nth-child(2){justify-self:end}
+  .ktic{width:auto;height:auto;border:0;background:none !important} .ktic svg{width:17px;height:17px;fill:#C6A46A !important}
+  .ktem,.ktwa{grid-column:1 / -1;box-sizing:border-box;display:flex;align-items:center;justify-content:center;gap:10px;min-height:48px;margin:0;padding:0 18px;border:1px solid rgba(198,164,106,.6);border-radius:999px;font-size:15px;letter-spacing:.04em;text-decoration:none;color:#EFEBE3}
+  .ktwa{order:1;background:#C6A46A;border-color:#C6A46A;color:#15241F} .ktwa:hover{color:#15241F} .ktem{order:2}
+  .ktbi{display:block;flex:none;width:19px;height:19px;fill:currentColor} .ktem .ktbi{color:#C6A46A}
+  .ktwrap{width:44% !important;margin-top:7vw} .ktlegal{gap:1vw} .ktlegal nav{flex-wrap:wrap;gap:0 5vw} .ktlegal .ktlk{font-size:12px;letter-spacing:.06em} .ktcr img{height:4.4vw}
+}
 
+/* hero grid: wide screens and phones */
+.gm{display:none}
+@media (max-width:760px){ .gd{display:none} .gm{display:block} .hg{overflow:hidden} }
 /* ---- No movement: the "Stop animations" button or the system "reduce motion" setting. Nothing is pinned or moves with the scroll ---- */
 html.calm *,html.calm *::before,html.calm *::after{animation:none !important;transition:none !important}
 html.calm .pn{position:relative !important;top:auto !important}
@@ -972,7 +1004,7 @@ html.calm .tsc-run{overflow-x:auto;align-items:flex-start;scrollbar-color:#C6A46
   </script>
 
   <!-- GRID: one continuous architectural layer over the photo, under type and UI -->
-  <svg aria-hidden="true" viewBox="0 0 1440 810" preserveAspectRatio="none" style="position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none">
+  <svg class="gd" aria-hidden="true" viewBox="0 0 1440 810" preserveAspectRatio="none" style="position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none">
     <g stroke="#F1EBDD" stroke-opacity="0.3" stroke-width="1" fill="none" stroke-linecap="butt" vector-effect="non-scaling-stroke" style="vector-effect: non-scaling-stroke">
       <path d="M180 0 V810" vector-effect="non-scaling-stroke"></path>
       <path d="M360 0 V810" vector-effect="non-scaling-stroke"></path>
@@ -987,6 +1019,8 @@ html.calm .tsc-run{overflow-x:auto;align-items:flex-start;scrollbar-color:#C6A46
       <path d="M0 648 H140 A40 40 0 0 0 180 608 M140 648 A40 40 0 0 1 180 688 M180 648 H320 A40 40 0 0 0 360 608 M320 648 A40 40 0 0 1 360 688 M360 648 H500 A40 40 0 0 0 540 608 M500 648 A40 40 0 0 1 540 688 M540 648 H680 A40 40 0 0 0 720 608 M680 648 A40 40 0 0 1 720 688 M720 648 H860 A40 40 0 0 0 900 608 M860 648 A40 40 0 0 1 900 688 M900 648 H1040 A40 40 0 0 0 1080 608 M1040 648 A40 40 0 0 1 1080 688 M1080 648 H1220 A40 40 0 0 0 1260 608 M1220 648 A40 40 0 0 1 1260 688 M1260 648 H1440" vector-effect="non-scaling-stroke"></path>
     </g>
   </svg>
+  <!-- phones: the same cells in their desktop proportion, more rows instead of stretched ones; one line meets the bottom of the logo cell -->
+  <svg class="gm" aria-hidden="true" viewBox="0 0 1440 2160" style="position: absolute; left: 0; top: 0; width: 100%; height: auto; pointer-events: none"><g stroke="#F1EBDD" stroke-opacity="0.3" stroke-width="1" fill="none"><path vector-effect="non-scaling-stroke" d="M180 0 V2160 M360 0 V2160 M540 0 V2160 M720 0 V2160 M900 0 V2160 M1080 0 V2160 M1260 0 V2160"></path><path vector-effect="non-scaling-stroke" transform="translate(0 97.2)" d="M0 0 H140 A40 40 0 0 0 180 -40 M140 0 A40 40 0 0 1 180 40 M180 0 H320 A40 40 0 0 0 360 -40 M320 0 A40 40 0 0 1 360 40 M360 0 H500 A40 40 0 0 0 540 -40 M500 0 A40 40 0 0 1 540 40 M540 0 H680 A40 40 0 0 0 720 -40 M680 0 A40 40 0 0 1 720 40 M720 0 H860 A40 40 0 0 0 900 -40 M860 0 A40 40 0 0 1 900 40 M900 0 H1040 A40 40 0 0 0 1080 -40 M1040 0 A40 40 0 0 1 1080 40 M1080 0 H1220 A40 40 0 0 0 1260 -40 M1220 0 A40 40 0 0 1 1260 40 M1260 0 H1400 A40 40 0 0 0 1440 -40 M1400 0 A40 40 0 0 1 1440 40 M1440 0"></path><path vector-effect="non-scaling-stroke" transform="translate(0 259.2)" d="M0 0 H140 A40 40 0 0 0 180 -40 M140 0 A40 40 0 0 1 180 40 M180 0 H320 A40 40 0 0 0 360 -40 M320 0 A40 40 0 0 1 360 40 M360 0 H500 A40 40 0 0 0 540 -40 M500 0 A40 40 0 0 1 540 40 M540 0 H680 A40 40 0 0 0 720 -40 M680 0 A40 40 0 0 1 720 40 M720 0 H860 A40 40 0 0 0 900 -40 M860 0 A40 40 0 0 1 900 40 M900 0 H1040 A40 40 0 0 0 1080 -40 M1040 0 A40 40 0 0 1 1080 40 M1080 0 H1220 A40 40 0 0 0 1260 -40 M1220 0 A40 40 0 0 1 1260 40 M1260 0 H1400 A40 40 0 0 0 1440 -40 M1400 0 A40 40 0 0 1 1440 40 M1440 0"></path><path vector-effect="non-scaling-stroke" transform="translate(0 421.2)" d="M0 0 H140 A40 40 0 0 0 180 -40 M140 0 A40 40 0 0 1 180 40 M180 0 H320 A40 40 0 0 0 360 -40 M320 0 A40 40 0 0 1 360 40 M360 0 H500 A40 40 0 0 0 540 -40 M500 0 A40 40 0 0 1 540 40 M540 0 H680 A40 40 0 0 0 720 -40 M680 0 A40 40 0 0 1 720 40 M720 0 H860 A40 40 0 0 0 900 -40 M860 0 A40 40 0 0 1 900 40 M900 0 H1040 A40 40 0 0 0 1080 -40 M1040 0 A40 40 0 0 1 1080 40 M1080 0 H1220 A40 40 0 0 0 1260 -40 M1220 0 A40 40 0 0 1 1260 40 M1260 0 H1400 A40 40 0 0 0 1440 -40 M1400 0 A40 40 0 0 1 1440 40 M1440 0"></path><path vector-effect="non-scaling-stroke" transform="translate(0 583.2)" d="M0 0 H140 A40 40 0 0 0 180 -40 M140 0 A40 40 0 0 1 180 40 M180 0 H320 A40 40 0 0 0 360 -40 M320 0 A40 40 0 0 1 360 40 M360 0 H500 A40 40 0 0 0 540 -40 M500 0 A40 40 0 0 1 540 40 M540 0 H680 A40 40 0 0 0 720 -40 M680 0 A40 40 0 0 1 720 40 M720 0 H860 A40 40 0 0 0 900 -40 M860 0 A40 40 0 0 1 900 40 M900 0 H1040 A40 40 0 0 0 1080 -40 M1040 0 A40 40 0 0 1 1080 40 M1080 0 H1220 A40 40 0 0 0 1260 -40 M1220 0 A40 40 0 0 1 1260 40 M1260 0 H1400 A40 40 0 0 0 1440 -40 M1400 0 A40 40 0 0 1 1440 40 M1440 0"></path><path vector-effect="non-scaling-stroke" transform="translate(0 745.2)" d="M0 0 H140 A40 40 0 0 0 180 -40 M140 0 A40 40 0 0 1 180 40 M180 0 H320 A40 40 0 0 0 360 -40 M320 0 A40 40 0 0 1 360 40 M360 0 H500 A40 40 0 0 0 540 -40 M500 0 A40 40 0 0 1 540 40 M540 0 H680 A40 40 0 0 0 720 -40 M680 0 A40 40 0 0 1 720 40 M720 0 H860 A40 40 0 0 0 900 -40 M860 0 A40 40 0 0 1 900 40 M900 0 H1040 A40 40 0 0 0 1080 -40 M1040 0 A40 40 0 0 1 1080 40 M1080 0 H1220 A40 40 0 0 0 1260 -40 M1220 0 A40 40 0 0 1 1260 40 M1260 0 H1400 A40 40 0 0 0 1440 -40 M1400 0 A40 40 0 0 1 1440 40 M1440 0"></path><path vector-effect="non-scaling-stroke" transform="translate(0 907.2)" d="M0 0 H140 A40 40 0 0 0 180 -40 M140 0 A40 40 0 0 1 180 40 M180 0 H320 A40 40 0 0 0 360 -40 M320 0 A40 40 0 0 1 360 40 M360 0 H500 A40 40 0 0 0 540 -40 M500 0 A40 40 0 0 1 540 40 M540 0 H680 A40 40 0 0 0 720 -40 M680 0 A40 40 0 0 1 720 40 M720 0 H860 A40 40 0 0 0 900 -40 M860 0 A40 40 0 0 1 900 40 M900 0 H1040 A40 40 0 0 0 1080 -40 M1040 0 A40 40 0 0 1 1080 40 M1080 0 H1220 A40 40 0 0 0 1260 -40 M1220 0 A40 40 0 0 1 1260 40 M1260 0 H1400 A40 40 0 0 0 1440 -40 M1400 0 A40 40 0 0 1 1440 40 M1440 0"></path><path vector-effect="non-scaling-stroke" transform="translate(0 1069.2)" d="M0 0 H140 A40 40 0 0 0 180 -40 M140 0 A40 40 0 0 1 180 40 M180 0 H320 A40 40 0 0 0 360 -40 M320 0 A40 40 0 0 1 360 40 M360 0 H500 A40 40 0 0 0 540 -40 M500 0 A40 40 0 0 1 540 40 M540 0 H680 A40 40 0 0 0 720 -40 M680 0 A40 40 0 0 1 720 40 M720 0 H860 A40 40 0 0 0 900 -40 M860 0 A40 40 0 0 1 900 40 M900 0 H1040 A40 40 0 0 0 1080 -40 M1040 0 A40 40 0 0 1 1080 40 M1080 0 H1220 A40 40 0 0 0 1260 -40 M1220 0 A40 40 0 0 1 1260 40 M1260 0 H1400 A40 40 0 0 0 1440 -40 M1400 0 A40 40 0 0 1 1440 40 M1440 0"></path><path vector-effect="non-scaling-stroke" transform="translate(0 1231.2)" d="M0 0 H140 A40 40 0 0 0 180 -40 M140 0 A40 40 0 0 1 180 40 M180 0 H320 A40 40 0 0 0 360 -40 M320 0 A40 40 0 0 1 360 40 M360 0 H500 A40 40 0 0 0 540 -40 M500 0 A40 40 0 0 1 540 40 M540 0 H680 A40 40 0 0 0 720 -40 M680 0 A40 40 0 0 1 720 40 M720 0 H860 A40 40 0 0 0 900 -40 M860 0 A40 40 0 0 1 900 40 M900 0 H1040 A40 40 0 0 0 1080 -40 M1040 0 A40 40 0 0 1 1080 40 M1080 0 H1220 A40 40 0 0 0 1260 -40 M1220 0 A40 40 0 0 1 1260 40 M1260 0 H1400 A40 40 0 0 0 1440 -40 M1400 0 A40 40 0 0 1 1440 40 M1440 0"></path><path vector-effect="non-scaling-stroke" transform="translate(0 1393.2)" d="M0 0 H140 A40 40 0 0 0 180 -40 M140 0 A40 40 0 0 1 180 40 M180 0 H320 A40 40 0 0 0 360 -40 M320 0 A40 40 0 0 1 360 40 M360 0 H500 A40 40 0 0 0 540 -40 M500 0 A40 40 0 0 1 540 40 M540 0 H680 A40 40 0 0 0 720 -40 M680 0 A40 40 0 0 1 720 40 M720 0 H860 A40 40 0 0 0 900 -40 M860 0 A40 40 0 0 1 900 40 M900 0 H1040 A40 40 0 0 0 1080 -40 M1040 0 A40 40 0 0 1 1080 40 M1080 0 H1220 A40 40 0 0 0 1260 -40 M1220 0 A40 40 0 0 1 1260 40 M1260 0 H1400 A40 40 0 0 0 1440 -40 M1400 0 A40 40 0 0 1 1440 40 M1440 0"></path><path vector-effect="non-scaling-stroke" transform="translate(0 1555.2)" d="M0 0 H140 A40 40 0 0 0 180 -40 M140 0 A40 40 0 0 1 180 40 M180 0 H320 A40 40 0 0 0 360 -40 M320 0 A40 40 0 0 1 360 40 M360 0 H500 A40 40 0 0 0 540 -40 M500 0 A40 40 0 0 1 540 40 M540 0 H680 A40 40 0 0 0 720 -40 M680 0 A40 40 0 0 1 720 40 M720 0 H860 A40 40 0 0 0 900 -40 M860 0 A40 40 0 0 1 900 40 M900 0 H1040 A40 40 0 0 0 1080 -40 M1040 0 A40 40 0 0 1 1080 40 M1080 0 H1220 A40 40 0 0 0 1260 -40 M1220 0 A40 40 0 0 1 1260 40 M1260 0 H1400 A40 40 0 0 0 1440 -40 M1400 0 A40 40 0 0 1 1440 40 M1440 0"></path><path vector-effect="non-scaling-stroke" transform="translate(0 1717.2)" d="M0 0 H140 A40 40 0 0 0 180 -40 M140 0 A40 40 0 0 1 180 40 M180 0 H320 A40 40 0 0 0 360 -40 M320 0 A40 40 0 0 1 360 40 M360 0 H500 A40 40 0 0 0 540 -40 M500 0 A40 40 0 0 1 540 40 M540 0 H680 A40 40 0 0 0 720 -40 M680 0 A40 40 0 0 1 720 40 M720 0 H860 A40 40 0 0 0 900 -40 M860 0 A40 40 0 0 1 900 40 M900 0 H1040 A40 40 0 0 0 1080 -40 M1040 0 A40 40 0 0 1 1080 40 M1080 0 H1220 A40 40 0 0 0 1260 -40 M1220 0 A40 40 0 0 1 1260 40 M1260 0 H1400 A40 40 0 0 0 1440 -40 M1400 0 A40 40 0 0 1 1440 40 M1440 0"></path><path vector-effect="non-scaling-stroke" transform="translate(0 1879.2)" d="M0 0 H140 A40 40 0 0 0 180 -40 M140 0 A40 40 0 0 1 180 40 M180 0 H320 A40 40 0 0 0 360 -40 M320 0 A40 40 0 0 1 360 40 M360 0 H500 A40 40 0 0 0 540 -40 M500 0 A40 40 0 0 1 540 40 M540 0 H680 A40 40 0 0 0 720 -40 M680 0 A40 40 0 0 1 720 40 M720 0 H860 A40 40 0 0 0 900 -40 M860 0 A40 40 0 0 1 900 40 M900 0 H1040 A40 40 0 0 0 1080 -40 M1040 0 A40 40 0 0 1 1080 40 M1080 0 H1220 A40 40 0 0 0 1260 -40 M1220 0 A40 40 0 0 1 1260 40 M1260 0 H1400 A40 40 0 0 0 1440 -40 M1400 0 A40 40 0 0 1 1440 40 M1440 0"></path><path vector-effect="non-scaling-stroke" transform="translate(0 2041.2)" d="M0 0 H140 A40 40 0 0 0 180 -40 M140 0 A40 40 0 0 1 180 40 M180 0 H320 A40 40 0 0 0 360 -40 M320 0 A40 40 0 0 1 360 40 M360 0 H500 A40 40 0 0 0 540 -40 M500 0 A40 40 0 0 1 540 40 M540 0 H680 A40 40 0 0 0 720 -40 M680 0 A40 40 0 0 1 720 40 M720 0 H860 A40 40 0 0 0 900 -40 M860 0 A40 40 0 0 1 900 40 M900 0 H1040 A40 40 0 0 0 1080 -40 M1040 0 A40 40 0 0 1 1080 40 M1080 0 H1220 A40 40 0 0 0 1260 -40 M1220 0 A40 40 0 0 1 1260 40 M1260 0 H1400 A40 40 0 0 0 1440 -40 M1400 0 A40 40 0 0 1 1440 40 M1440 0"></path></g></svg>
 
   <!-- RAVITZ: one letter per cell, fitted to the cell -->
 <div style="position: absolute; inset: 0; filter: drop-shadow(0 6px 24px rgba(0,0,0,0.28))">
@@ -1261,7 +1295,19 @@ html.calm .tsc-run{overflow-x:auto;align-items:flex-start;scrollbar-color:#C6A46
       <p class="hs-i">Already included for every property: ongoing management, bills and payments, maintenance, financial reports and one contact. <a href="services.html">See what is included</a></p>
     </div>
     <a class="hs-s" href="projects.html#sukkah"><b>A SUKKAH TERRACE, AT SPIRIT TOWER</b><span>Set aside for Sukkot, inside the building.</span><u>See the terrace</u></a>
-  </section></div>
+  <script>
+  // phones: the photo of the title nearest the middle of the screen opens, the others close
+  (function(){ const sec = document.getElementById('what-you-receive'), li = [...sec.querySelectorAll('li')], root = document.documentElement;
+    const ph = matchMedia('(max-width:760px), (max-width:1100px) and (orientation:portrait)'), rm = matchMedia('(prefers-reduced-motion: reduce)'); let raf = 0, near = false;
+    const run = () => { raf = 0; const live = ph.matches && !rm.matches && !root.classList.contains('a11y-still'); sec.classList.toggle('live', live); if (!live) return;
+      const r = sec.getBoundingClientRect(), vh = innerHeight; if (r.top > vh * 2 || r.bottom < -vh) return;
+      if (!near) { near = true; sec.querySelectorAll('.hs-p img').forEach((m) => { m.loading = 'eager'; }); }
+      let k = 0, best = 1e9; li.forEach((l, i) => { const b = l.getBoundingClientRect(), d = Math.abs(b.top + b.height / 2 - vh * .5); if (d < best) { best = d; k = i; } });
+      li.forEach((l, i) => l.classList.toggle('on', i === k)); };
+    const on = () => { if (!raf) raf = requestAnimationFrame(run); };
+    addEventListener('scroll', on, { passive: true }); addEventListener('resize', on); new MutationObserver(on).observe(root, { attributes: true, attributeFilter: ['class'] }); run(); })();
+  </script>
+</section></div>
   <div class="dcw" style="aspect-ratio: 1440 / 2700"><div class="dcs" data-sec="Financial">
 <section class="sx fc" id="peace-of-mind" aria-labelledby="fc-h">
   <div class="fcs" id="fc-stage"><div class="fcv" id="fc-v">
@@ -1312,24 +1358,24 @@ html.calm .tsc-run{overflow-x:auto;align-items:flex-start;scrollbar-color:#C6A46
   <div class="tsg"><div class="tsc tsc-e"></div><div class="tsc tsc-lab"><span class="tslab">07 — TESTIMONIALS</span></div><div class="tsc tsc-ttl"><h2 id="ts-h" class="tsh">IN THEIR OWN WORDS</h2></div><div class="tsc tsc-int"><p class="tsin">Letters and a few words on camera from the people Zeev works with.</p></div><div class="tsc tsc-e"></div><div class="tsc tsc-run"><div class="tstr" id="ts-track"><div class="tsk"><figure class="tsq">
       <svg class="tsqm" viewBox="0 0 40 30" aria-hidden="true"><path d="M0 30V17Q0 3 15 0l2 4Q8 7 8 15h8v15zM23 30V17q0-14 15-17l2 4q-9 3-9 11h8v15z"></path></svg>
       <blockquote><p class="tshl">A serious, professional and caring man.</p><p class="tsex">He understands what service and responsibility mean. Zeev combines experience, attention to detail and a personal touch, and makes sure every property gets his full attention. I value his approach and recommend him warmly.</p></blockquote>
-      <figcaption><b>Bentzi Kugler</b><span>CEO, Inside Bnei Brak</span></figcaption></figure></div><div class="tsk"><figure class="tsq">
+      <figcaption><b>Bentzi Kugler</b><span>CEO, Inside Bnei Brak</span><button class="tsm" type="button" aria-expanded="false"><i>Read more</i><i>Read less</i></button></figcaption></figure></div><div class="tsk"><figure class="tsq">
       <svg class="tsqm" viewBox="0 0 40 30" aria-hidden="true"><path d="M0 30V17Q0 3 15 0l2 4Q8 7 8 15h8v15zM23 30V17q0-14 15-17l2 4q-9 3-9 11h8v15z"></path></svg>
       <blockquote><p class="tshl">A serious professional, trustworthy and highly capable.</p><p class="tsex">Over our years working together, Zeev brought rich management experience, responsibility, dedication and a rare ability to handle a wide range of tasks. He combines professionalism, excellent people skills and a true sense of service.</p></blockquote>
-      <figcaption><b>Hillel Zorbin</b><span>CEO &amp; Owner, Hadas Capital Group</span></figcaption></figure></div><div class="tsk"><figure class="tsq">
+      <figcaption><b>Hillel Zorbin</b><span>CEO &amp; Owner, Hadas Capital Group</span><button class="tsm" type="button" aria-expanded="false"><i>Read more</i><i>Read less</i></button></figcaption></figure></div><div class="tsk"><figure class="tsq">
       <svg class="tsqm" viewBox="0 0 40 30" aria-hidden="true"><path d="M0 30V17Q0 3 15 0l2 4Q8 7 8 15h8v15zM23 30V17q0-14 15-17l2 4q-9 3-9 11h8v15z"></path></svg>
       <blockquote><p class="tshl">Someone sees the full picture and takes care of every detail.</p><p class="tsex">I saw how he combines experience, availability, attention to detail and a broad view of the client’s needs, giving his clients security and peace of mind. Whoever chooses Ravitz will enjoy professional, personal service of the highest level.</p></blockquote>
-      <figcaption><b>Itzik Alis</b><span>Engineering Supervision Manager, Hadas Capital Group</span></figcaption></figure></div><div class="tsk tsk-v"><button class="tsar" id="ts-play" type="button" aria-label="Play video testimonial, Hadas Capital Group, 53 seconds"><img src="assets/47b5e75ed7.jpg" loading="lazy" decoding="async" alt="">
+      <figcaption><b>Itzik Alis</b><span>Engineering Supervision Manager, Hadas Capital Group</span><button class="tsm" type="button" aria-expanded="false"><i>Read more</i><i>Read less</i></button></figcaption></figure></div><div class="tsk tsk-v"><button class="tsar" id="ts-play" type="button" aria-label="Play video testimonial, Hadas Capital Group, 53 seconds"><img src="assets/47b5e75ed7.jpg" loading="lazy" decoding="async" alt="">
       <span class="tsvp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></span></button>
       <p class="tsvn">VIDEO TESTIMONIAL</p><p class="tsvs">Hadas Capital Group · 0:53</p></div><div class="tsk"><figure class="tsq">
       <svg class="tsqm" viewBox="0 0 40 30" aria-hidden="true"><path d="M0 30V17Q0 3 15 0l2 4Q8 7 8 15h8v15zM23 30V17q0-14 15-17l2 4q-9 3-9 11h8v15z"></path></svg>
       <blockquote><p class="tshl">Knowing they were in Zeev’s hands gave me calm and confidence.</p><p class="tsex">What stands out in Zeev is his genuine care for people and for clients. As a marketing manager, it mattered to me that clients would keep getting a professional, personal and reliable answer long after they received their keys.</p></blockquote>
-      <figcaption><b>Yoan Kadosh</b><span>VP Marketing, Hadas Capital Group</span></figcaption></figure></div><div class="tsk"><figure class="tsq">
+      <figcaption><b>Yoan Kadosh</b><span>VP Marketing, Hadas Capital Group</span><button class="tsm" type="button" aria-expanded="false"><i>Read more</i><i>Read less</i></button></figcaption></figure></div><div class="tsk"><figure class="tsq">
       <svg class="tsqm" viewBox="0 0 40 30" aria-hidden="true"><path d="M0 30V17Q0 3 15 0l2 4Q8 7 8 15h8v15zM23 30V17q0-14 15-17l2 4q-9 3-9 11h8v15z"></path></svg>
       <blockquote><p class="tshl">He sees things through to the end and never looks for shortcuts.</p><p class="tsex">Zeev is serious, determined and thorough. He understands what managing properties and buildings really means, and how important it is to answer tenants and keep a high standard of service. He knows how to take responsibility.</p></blockquote>
-      <figcaption><b>Hillel Zeiger</b><span>Planning Manager, Hadas Capital Group</span></figcaption></figure></div><div class="tsk"><figure class="tsq">
+      <figcaption><b>Hillel Zeiger</b><span>Planning Manager, Hadas Capital Group</span><button class="tsm" type="button" aria-expanded="false"><i>Read more</i><i>Read less</i></button></figcaption></figure></div><div class="tsk"><figure class="tsq">
       <svg class="tsqm" viewBox="0 0 40 30" aria-hidden="true"><path d="M0 30V17Q0 3 15 0l2 4Q8 7 8 15h8v15zM23 30V17q0-14 15-17l2 4q-9 3-9 11h8v15z"></path></svg>
       <blockquote><p class="tshl">A level of service and management that is truly exceptional.</p><p class="tsex">His professionalism, attention to every detail, reliability and the high standards he sets for himself show at every stage of the work. Zeev brings a quality you don’t meet every day. I recommend him very warmly.</p></blockquote>
-      <figcaption><b>Yossi Raskas</b><span>CEO &amp; Founder, YR Manpower</span></figcaption></figure></div></div></div></div>
+      <figcaption><b>Yossi Raskas</b><span>CEO &amp; Founder, YR Manpower</span><button class="tsm" type="button" aria-expanded="false"><i>Read more</i><i>Read less</i></button></figcaption></figure></div></div></div></div>
   <div class="tslb" id="ts-lb" role="dialog" aria-modal="true" aria-label="Video testimonial"><button class="tsx" id="ts-x" type="button" aria-label="Close">×</button>
     <video id="ts-vid" src="assets/671881250e.mp4" poster="assets/47b5e75ed7.jpg" controls playsinline preload="none"></video></div>
 </section>
@@ -1345,8 +1391,8 @@ html.calm .tsc-run{overflow-x:auto;align-items:flex-start;scrollbar-color:#C6A46
     <div class="ktc">
       <a class="ktph" href="tel:+972545054046" aria-label="Call 054-505-4046"><span class="ktic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"></path></svg></span>054-505-4046</a>
       <a class="ktph" href="tel:+972534938746" aria-label="Call 053-493-8746"><span class="ktic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"></path></svg></span>053-493-8746</a>
-      <a class="ktem" href="mailto:office@zravitz.com" aria-controls="kt-form">office@zravitz.com</a>
-      <a class="ktwa" href="https://wa.me/972545054046" target="_blank" rel="noopener" aria-label="WhatsApp (opens in a new tab)">WhatsApp</a>
+      <a class="ktem" href="mailto:office@zravitz.com" aria-controls="kt-form"><svg class="ktbi" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.5h18v13H3zM3.4 6l8.6 7 8.6-7" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"></path></svg>office@zravitz.com</a>
+      <a class="ktwa" href="https://wa.me/972545054046" target="_blank" rel="noopener" aria-label="WhatsApp (opens in a new tab)"><svg class="ktbi" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.25-.12-1.47-.72-1.7-.8s-.39-.12-.56.12-.64.8-.78.97-.29.18-.53.06a6.7 6.7 0 0 1-3.35-2.93c-.25-.44.25-.4.72-1.34a.45.45 0 0 0-.02-.43c-.06-.12-.56-1.34-.76-1.84s-.4-.42-.56-.43h-.48a.92.92 0 0 0-.67.31 2.8 2.8 0 0 0-.87 2.08 4.9 4.9 0 0 0 1.02 2.58 11.2 11.2 0 0 0 4.28 3.78c1.6.69 2.22.75 3.02.63a2.57 2.57 0 0 0 1.7-1.2 2.1 2.1 0 0 0 .14-1.2c-.06-.1-.22-.16-.47-.28z"></path></svg>WhatsApp</a>
     </div>
     <form class="ktfm" id="kt-form" data-on-submit="submit">
       <label class="kthp" aria-hidden="true">Leave this empty<input name="_honey" type="text" tabindex="-1" autocomplete="off"></label>
@@ -1890,6 +1936,7 @@ class Component extends DCLogic {
       if (e.key === 'Escape') close();
       if (e.key === 'Tab') { const f = [x, v].filter(Boolean), i = f.indexOf(document.activeElement); e.preventDefault(); f[(i + (e.shiftKey ? f.length - 1 : 1)) % f.length].focus(); }
     };
+    document.querySelectorAll('.tsm').forEach((b) => { b.onclick = () => b.setAttribute('aria-expanded', String(b.closest('.tsq').classList.toggle('open'))); });   // phones: the full letter
     document.addEventListener('keydown', this.onKey);
     this.update();
   }

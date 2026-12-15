@@ -197,6 +197,7 @@ export const T = [
   ['Hillel Zeiger', 'הלל צייגר'], ['Planning Manager, Hadas Capital Group', 'מנהל תכנון, הדס קפיטל גרופ'],
   ['Play video testimonial, Hadas Capital Group, 53 seconds', 'הפעלת המלצה בווידאו, הדס קפיטל גרופ, 53 שניות'],
   ['Video testimonial', 'המלצה בווידאו'],
+  ['Read more', 'קראו עוד'], ['Read less', 'לסגירה'],
   // contact (all pages)
   ['08 — CONTACT', '08 — צור קשר'], ['05 — CONTACT', '05 — צור קשר'],
   ['Book a private meeting and tell us about your property, in Israel or from abroad.', 'קבעו פגישה אישית וספרו לנו על הנכס שלכם, מישראל או מחו״ל.'],
