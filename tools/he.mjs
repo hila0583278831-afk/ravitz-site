@@ -325,8 +325,9 @@ export const T = [
 ];
 
 // "Kitchen, open the tour of Residence 1 here" and friends are built from the two names, so they are translated by pattern
+const word = (en) => (T.find(([k]) => k === en) || T.find(([k]) => k === en.toUpperCase()) || [, en])[1];
 export const PATTERNS = [
-  [/aria-label="([^",]+), open the tour of ([^"]+) here"/g, (m, area, place) => `aria-label="${area}, פתיחת הסיור ב${place} כאן"`],
+  [/aria-label="([^",]+), open the tour of ([^"]+) here"/g, (m, area, place) => `aria-label="${word(area)}, פתיחת הסיור ב${word(place)} כאן"`],
 ];
 
 // English that stays: the brand, names written in Latin letters, addresses, numbers
