@@ -102,7 +102,7 @@ export const T = [
   ['More than management. A lifestyle.', 'יותר מניהול. סגנון חיים.'],
   ['Private residences in Jerusalem, a drive past the Old City walls, a private chef and a set dinner table', 'דירות פרטיות בירושלים, נסיעה מול חומות העיר העתיקה, שף פרטי ושולחן ערוך לארוחת ערב'],
   ['About', 'אודות'],
-  ['Lobby lounge at Spirit Tower, Jerusalem', 'טרקלין הלובי במגדל ספיריט, ירושלים'],
+  ['Marble and brass kitchen in a private residence, Jerusalem', 'מטבח שיש ופליז בדירה פרטית בירושלים'],
   // home: expertise
   ['OUR EXPERTISE', 'המומחיות שלנו'],
   ['COMPREHENSIVE PROPERTY MANAGEMENT, END-TO-END.', 'ניהול נכסים מקיף, מקצה לקצה.'],
