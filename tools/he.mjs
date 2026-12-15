@@ -167,8 +167,7 @@ export const T = [
   ['PLAN', 'תכנון'], ['COLLECT', 'גבייה'], ['CHECK', 'בקרה'], ['REPORT', 'דיווח'],
   ['You see every number.', 'כל מספר גלוי לך.'],
   // home: testimonials
-  ['07 — TESTIMONIALS', '07'],
-  ['IN THEIR OWN WORDS', 'מרוצים וממליצים:'],
+  ['HAPPY TO RECOMMEND:', 'מרוצים וממליצים:'],
   ['Letters and a few words on camera from the people Zeev works with.', 'מכתבים וכמה מילים מול המצלמה מהאנשים שעובדים עם זאב.'],
   ['A serious professional, trustworthy and highly capable.', 'איש מקצוע רציני, אמין ובעל יכולות גבוהות.'],
   ['Over our years working together, Zeev brought rich management experience, responsibility, dedication and a rare ability to handle a wide range of tasks. He combines professionalism, excellent people skills and a true sense of service.',
