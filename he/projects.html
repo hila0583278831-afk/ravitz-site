@@ -170,7 +170,7 @@ html.a11y-contrast.a11y-gray section.hg > *:not(#rv-menu):not(#rv-burger):not(.r
 html.a11y-gray .wafab{filter:grayscale(1)}
 /* larger text: the reading text grows by a sixth */
 html.a11y-text :is(main p,main li,main label,main td,main th,main blockquote,main figcaption,.ds,.hs-r span,.ktdb){zoom:1.16}
-@media (min-width:1101px), (min-width:761px) and (orientation:landscape){ html.a11y-text .pn .ds{zoom:1.06} }   /* the desktop cards have a fixed height */
+@media (min-width:1101px), (min-width:761px) and (orientation:landscape){ html.a11y-text .pn .ds{zoom:1.06} html.a11y-text:not(.calm) #expertise .ph{height:calc(10.8 * var(--u))} html.a11y-text .ab-copy p{zoom:1.06} html.a11y-text .ab-copy p br{display:none} html.a11y-text .tsk{width:max(27cqw,calc(930px - 36cqw))} }   /* the desktop cards have a fixed height */
 /* phones, every page: one small menu button and WhatsApp only; the accessibility options open from the menu */
 .m-a11y{display:none}
 @media (max-width:760px), (max-width:1100px) and (orientation:portrait){
@@ -614,7 +614,7 @@ html[dir="rtl"] body{text-align:right}
 [dir="rtl"] .pw-l button{text-align:right}
 [dir="rtl"] .pw-l button::before{left:auto;right:0}
 [dir="rtl"] .pw-l button.on{padding-left:0;padding-right:3.2cqw}
-@media (max-width:760px){ [dir="rtl"] .pw-l button.on{padding-right:18px} }
+@media (max-width:760px){ [dir="rtl"] .pw-l button.on{padding:0 18px} }
 /* the sukkah: the frame on the left, the words on the right */
 @media (min-width:761px){
   [dir="rtl"] .pk-a{padding-left:0 !important;padding-right:7.85cqw !important}

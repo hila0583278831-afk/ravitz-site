@@ -93,7 +93,7 @@ html[dir="rtl"] body{text-align:right}
 [dir="rtl"] .pw-l button{text-align:right}
 [dir="rtl"] .pw-l button::before{left:auto;right:0}
 [dir="rtl"] .pw-l button.on{padding-left:0;padding-right:3.2cqw}
-@media (max-width:760px){ [dir="rtl"] .pw-l button.on{padding-right:18px} }
+@media (max-width:760px){ [dir="rtl"] .pw-l button.on{padding:0 18px} }
 /* the sukkah: the frame on the left, the words on the right */
 @media (min-width:761px){
   [dir="rtl"] .pk-a{padding-left:0 !important;padding-right:7.85cqw !important}
