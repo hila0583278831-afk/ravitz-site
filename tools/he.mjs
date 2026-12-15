@@ -196,6 +196,8 @@ export const T = [
    'זאב רציני, נחוש ויסודי. הוא מבין מה באמת אומר לנהל נכסים ובניינים, וכמה חשוב לתת מענה לדיירים ולשמור על רמת שירות גבוהה. הוא יודע לקחת אחריות.'],
   ['Hillel Zeiger', 'הלל צייגר'], ['Planning Manager, Hadas Capital Group', 'מנהל תכנון, הדס קפיטל גרופ'],
   ['Play video testimonial, Hadas Capital Group, 53 seconds', 'הפעלת המלצה בווידאו, הדס קפיטל גרופ, 53 שניות'],
+  ['Previous testimonials', 'להמלצות הקודמות'],
+  ['More testimonials', 'לעוד המלצות'],
   ['Video testimonial', 'המלצה בווידאו'],
   ['Read more', 'קראו עוד'], ['Read less', 'לסגירה'],
   // contact (all pages)

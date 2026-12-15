@@ -739,6 +739,12 @@ body{background:#1E332E}
 .tsvp svg{width:42%;fill:#15241F;margin-left:8%}
 .tsal{font-size:max(12px,.7cqw);letter-spacing:.24em;color:#1E332E}
 .tsm{display:none} .tsm i{font-style:normal}
+.tsnv{position:absolute;z-index:3;top:24.9306cqw;width:max(44px,3.6111cqw);height:max(44px,3.6111cqw);transform:translateY(-50%);padding:0;border:1px solid #9A7638;border-radius:50%;background:#1E332E;color:#F1EBDD;display:grid;place-items:center;cursor:pointer;box-shadow:0 .4cqw 1.4cqw rgba(21,36,31,.28);transition:opacity .35s ease,background .35s ease,color .35s ease}
+.tsnv svg{width:38%;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round} .tsnv:hover{background:#C6A46A;color:#15241F} .tsnv:focus-visible{outline:2px solid #9A7638;outline-offset:4px}
+.tsnv-p{inset-inline-start:1.3889cqw} .tsnv-n{inset-inline-end:1.3889cqw} [dir="rtl"] .tsnv svg{transform:scaleX(-1)}
+.tsnv[aria-disabled="true"]{opacity:0;pointer-events:none} .tsnv[aria-disabled="true"]:focus-visible{opacity:.5}
+@media (min-width:761px){.tsc-run{cursor:grab;touch-action:pan-y} .tsc-run.drag{cursor:grabbing;user-select:none;-webkit-user-select:none} .tsc-run.drag *{cursor:grabbing}}
+@media (max-width:760px), (max-width:1100px) and (orientation:portrait){.tsnv{display:none} .tsc-run{touch-action:auto;cursor:auto}}
 .tsc-mark{align-items:center;text-align:center}
 .tsr{width:6.3889cqw;height:auto;fill:none;stroke:#9A7638;stroke-width:9}
 .tsmk{margin:1.5278cqw 0 0;font-family:"TelAviv Brutalist",sans-serif;font-weight:700;font-size:1.6cqw;letter-spacing:.3em;color:#1E332E}
@@ -954,7 +960,7 @@ html.calm *,html.calm *::before,html.calm *::after{animation:none !important;tra
 html.calm .pn{position:relative !important;top:auto !important}
 html.calm .kt .ktlogo{transform:none}
 html.calm .tsc > *{opacity:1;transform:none}
-html.calm .tsc-run{overflow-x:auto;align-items:flex-start;scrollbar-color:#C6A46A #1E332E}
+html.calm .tsc-run{cursor:auto;touch-action:auto;overflow-x:auto;align-items:flex-start;scrollbar-color:#C6A46A #1E332E}
 @media (min-width:1101px), (min-width:761px) and (orientation:landscape){
   html.calm .dcw:has(> .dcs > :is(#expertise,#projects,#peace-of-mind)){aspect-ratio:auto !important}
   html.calm :is(#expertise,#projects,#peace-of-mind){aspect-ratio:auto;height:auto}
@@ -1511,7 +1517,7 @@ html[dir="rtl"] body{text-align:right}
       <figcaption><b>הלל צייגר</b><span>מנהל תכנון, הדס קפיטל גרופ</span><button class="tsm" type="button" aria-expanded="false"><i>קראו עוד</i><i>לסגירה</i></button></figcaption></figure></div><div class="tsk"><figure class="tsq">
       <svg class="tsqm" viewBox="0 0 40 30" aria-hidden="true"><path d="M0 30V17Q0 3 15 0l2 4Q8 7 8 15h8v15zM23 30V17q0-14 15-17l2 4q-9 3-9 11h8v15z"></path></svg>
       <blockquote><p class="tshl">רמת שירות וניהול גבוהה במיוחד.</p><p class="tsex">המקצועיות, תשומת הלב לכל פרט, האמינות והסטנדרטים הגבוהים שהוא מציב לעצמו מורגשים בכל שלב בעבודה. זאב מביא איתו איכות שלא פוגשים בכל יום. ממליץ עליו בחום רב.</p></blockquote>
-      <figcaption><b>יוסי רסקס</b><span>מנכ״ל ומייסד YR כוח אדם</span><button class="tsm" type="button" aria-expanded="false"><i>קראו עוד</i><i>לסגירה</i></button></figcaption></figure></div></div></div></div>
+      <figcaption><b>יוסי רסקס</b><span>מנכ״ל ומייסד YR כוח אדם</span><button class="tsm" type="button" aria-expanded="false"><i>קראו עוד</i><i>לסגירה</i></button></figcaption></figure></div></div></div><button class="tsnv tsnv-p" type="button" aria-label="להמלצות הקודמות"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4M10 6l-6 6 6 6"></path></svg></button><button class="tsnv tsnv-n" type="button" aria-label="לעוד המלצות"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"></path></svg></button></div>
   <div class="tslb" id="ts-lb" role="dialog" aria-modal="true" aria-label="המלצה בווידאו"><button class="tsx" id="ts-x" type="button" aria-label="סגירה">×</button>
     <video id="ts-vid" src="../assets/671881250e.mp4" poster="../assets/47b5e75ed7.jpg" controls playsinline preload="none"><track kind="subtitles" src="../assets/testimonial-he.vtt" srclang="he" label="עברית" default></video></div>
 </section>
@@ -2074,9 +2080,55 @@ class Component extends DCLogic {
     };
     document.querySelectorAll('.tsm').forEach((b) => { b.onclick = () => b.setAttribute('aria-expanded', String(b.closest('.tsq').classList.toggle('open'))); });   // phones: the full letter
     document.addEventListener('keydown', this.onKey);
+    this.browse();
     this.update();
   }
-  componentWillUnmount() { document.removeEventListener('keydown', this.onKey); document.removeEventListener('scroll', this.onScroll, true); window.removeEventListener('resize', this.onScroll); cancelAnimationFrame(this.raf); }
+  // Desktop: the row can be browsed sideways with the arrows, by dragging, or with a trackpad.
+  // From the first touch it stays where the visitor puts it; once the section is off screen it follows the page again.
+  // pos runs from +max (first card) to -max (last card), the same way in both languages.
+  browse() {
+    const tr = document.getElementById('ts-track'), run = tr && tr.parentElement; if (!run) return;
+    const rtl = document.documentElement.dir === 'rtl' ? -1 : 1, still = () => PH() || CALM();
+    const go = (to, jump) => {
+      this.goal = Math.max(-this.max, Math.min(this.max, to)); this.man = true;
+      if (jump) this.pos = this.goal;
+      cancelAnimationFrame(this.glide);
+      const step = () => { const d = this.goal - this.pos; this.pos = Math.abs(d) < .5 ? this.goal : this.pos + d * .13; this.place(); if (this.pos !== this.goal) this.glide = requestAnimationFrame(step); };
+      step();
+    };
+    const card = () => { const k = tr.children; return Math.abs(k[1].offsetLeft - k[0].offsetLeft); };
+    const by = (n) => { if (still()) run.scrollBy({ left: n * rtl * card() }); else go((this.man ? this.goal : this.pos) - n * card()); };
+    document.querySelector('.tsnv-p').onclick = () => by(-1);
+    document.querySelector('.tsnv-n').onclick = () => by(1);
+    run.addEventListener('scroll', () => this.ends());
+    run.addEventListener('wheel', (e) => { if (still() || Math.abs(e.deltaX) <= Math.abs(e.deltaY)) return; e.preventDefault(); go((this.man ? this.goal : this.pos) - rtl * e.deltaX * (e.deltaMode ? 30 : 1)); }, { passive: false });
+    let d = null, moved = false;
+    run.addEventListener('dragstart', (e) => e.preventDefault());
+    run.addEventListener('pointerdown', (e) => { moved = false; if (still() || e.button) return; d = { x: e.clientX, from: this.pos, lx: e.clientX, t: e.timeStamp, v: 0 }; });
+    run.addEventListener('pointermove', (e) => {
+      if (!d) return;
+      const dx = e.clientX - d.x;
+      if (!moved) { if (Math.abs(dx) < 6) return; moved = true; run.setPointerCapture(e.pointerId); run.classList.add('drag'); }
+      const dt = e.timeStamp - d.t; if (dt > 0) { d.v = (e.clientX - d.lx) / dt; d.lx = e.clientX; d.t = e.timeStamp; }
+      go(d.from + rtl * dx, true);
+    });
+    const end = (e) => { if (!d) return; const v = e.timeStamp - d.t < 80 ? d.v : 0; d = null; run.classList.remove('drag'); if (moved) go(this.pos + rtl * v * 180); };
+    run.addEventListener('pointerup', end); run.addEventListener('pointercancel', end);
+    window.addEventListener('pointerup', end);
+    run.addEventListener('click', (e) => { if (moved) { e.preventDefault(); e.stopPropagation(); moved = false; } }, true);   // a drag over the video does not open it
+  }
+  place() {
+    const tr = document.getElementById('ts-track');
+    tr.style.setProperty('--tx', ((document.documentElement.dir === 'rtl' ? -1 : 1) * this.pos).toFixed(1) + 'px');
+    this.ends();
+  }
+  ends() {   // no arrow where there is nothing more to see
+    const run = document.getElementById('ts-track').parentElement, hand = PH() || CALM(), left = Math.abs(run.scrollLeft), to = this.man ? this.goal : this.pos;
+    const set = (c, off) => document.querySelector(c).setAttribute('aria-disabled', String(off));
+    set('.tsnv-p', hand ? left < 4 : to > this.max - 4);
+    set('.tsnv-n', hand ? left > run.scrollWidth - run.clientWidth - 4 : to < 4 - this.max);
+  }
+  componentWillUnmount() { document.removeEventListener('keydown', this.onKey); document.removeEventListener('scroll', this.onScroll, true); window.removeEventListener('resize', this.onScroll); cancelAnimationFrame(this.raf); cancelAnimationFrame(this.glide); }
   update() {
     const sec = document.getElementById('testimonials'); if (!sec) return;
     const vh = window.innerHeight, mob = PH() || CALM();   // no movement: the row is swiped or scrolled by hand, as on phones
@@ -2084,11 +2136,14 @@ class Component extends DCLogic {
     const p = clamp((vh - r.top) / (vh + r.height));
     if (tr) {
       const u = sec.clientWidth / 1440;
-      const dir = document.documentElement.dir === 'rtl' ? -1 : 1;   // Hebrew reads from the right: the row moves the other way
       // a row wider than the screen slides from its first card to its last while it crosses the screen
       const run = tr.parentElement, rr = run.getBoundingClientRect(), ov = Math.max(0, tr.offsetWidth - run.clientWidth);
       const q = clamp(((vh - rr.top) / (vh + rr.height) - .3) / .4);
-      tr.style.setProperty('--tx', mob ? '0px' : (ov ? dir * (ov / 2 + 24 * u) * (1 - 2 * q) : dir * (.56 - p) * 760 * u).toFixed(1) + 'px');
+      this.max = ov / 2 + 24 * u;
+      if (r.bottom < 0 || r.top > vh || mob) { this.man = false; cancelAnimationFrame(this.glide); }
+      if (!this.man) this.pos = mob ? 0 : this.max * (1 - 2 * q);
+      else { this.goal = Math.max(-this.max, Math.min(this.max, this.goal)); this.pos = Math.max(-this.max, Math.min(this.max, this.pos)); }
+      this.place();   // Hebrew reads from the right: the row moves the other way
       tr.querySelectorAll('.tsk').forEach((k, i) => k.style.setProperty('--ky', mob ? '0px' : (Math.sin(p * 6 + i * .9) * 10 * u).toFixed(1) + 'px'));
     }
     sec.querySelectorAll('.tsg > .tsc').forEach((el, i) => {
