@@ -224,7 +224,7 @@ a{color:#E8E5DE}a:hover{color:#C6A46A}
   .ab{aspect-ratio:auto !important;padding:min(14vw,84px) min(6vw,36px) min(16vw,96px) !important}
   .ab-lines,.ab-frame{display:none !important}
   .ab-title{position:relative !important;left:auto !important;top:auto !important;font-size:min(19vw,114px) !important;line-height:1 !important;display:block}
-  .ab-photo{position:relative !important;left:auto !important;top:auto !important;width:100% !important;height:auto !important;aspect-ratio:3/2;margin-top:max(-6vw,-36px)}
+  .ab-photo{position:relative !important;left:auto !important;top:auto !important;width:100% !important;height:auto !important;aspect-ratio:1.05;margin-top:max(-6vw,-36px)}
   .ab-copy{position:relative !important;left:auto !important;top:auto !important;width:100% !important;margin-top:min(6vw,36px) !important;padding:min(7vw,42px) min(6vw,36px) !important;border:1px solid #E8E5DE;border-top-right-radius:min(28vw,168px) min(22vw,132px);font-size:min(4.1vw,24.6px) !important}
   .ab-rs{position:relative !important;left:auto !important;top:auto !important;width:min(66vw,396px) !important;height:auto !important;flex-direction:row !important;gap:min(6vw,36px);margin:min(10vw,60px) auto 0}
   .ab-rs svg{width:min(18vw,108px) !important;flex:none}
@@ -982,8 +982,6 @@ html.calm .tsc-run{cursor:auto;touch-action:auto;overflow-x:auto;align-items:fle
   html.calm #peace-of-mind .fci h3{font-size:calc(1.35 * var(--u))} html.calm #peace-of-mind .fci p{margin-top:calc(.3 * var(--u));max-width:none}
 }
 @media (max-width:760px), (max-width:1100px) and (orientation:portrait){ html.calm .fci{opacity:1 !important} }
-/* credit of the interior designers, on the About photo */
-.ab-cr{position:absolute;inset:auto 0 0 0;padding:28px 12px 8px;font-size:12px;line-height:1.3;letter-spacing:.02em;text-align:end;color:#fff;background:linear-gradient(0deg,rgba(20,16,10,.78) 0%,rgba(20,16,10,.6) 45%,rgba(20,16,10,0) 100%)}
 </style>
 </head>
 <body>
@@ -1149,9 +1147,8 @@ html.calm .tsc-run{cursor:auto;touch-action:auto;overflow-x:auto;align-items:fle
   </div>
 
   <!-- photo: wide top-left curve, overlapping the frame -->
-  <figure class="ab-photo" style="position: absolute; left: 44.45%; top: 25.05%; width: 31.75%; height: 37.9%; margin: 0; overflow: hidden; border-top-left-radius: 25.2% 50.8%">
-    <img src="assets/about-living.jpg" loading="lazy" decoding="async" alt="Living room opening to the dining area and kitchen in a private residence, Jerusalem" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block">
-    <figcaption class="ab-cr">Interior design: Guttman x Abramowitz</figcaption>
+  <figure class="ab-photo" style="position: absolute; left: 44.45%; top: 25.05%; width: 31.75%; height: 53.7%; margin: 0; overflow: hidden; border-top-left-radius: 25.2% 35.9%">
+    <img src="assets/about-kitchen.jpg" loading="lazy" decoding="async" alt="Marble and brass kitchen in a private residence, Jerusalem" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block">
   </figure>
 
   <!-- the R mark, three times: outline, solid (turned), outline -->
