@@ -17,7 +17,7 @@ const head = (file, title, desc) => cut('<meta charset', '<script type="applicat
   .replace(/(<meta property="og:url" content=")[^"]*/, '$1' + url + file.replace('.html', ''))
   .replace(/<link rel="canonical" href="[^"]*">/, `<link rel="canonical" href="${url}${file.replace('.html', '')}">`)
   .replace(/(hreflang="(?:en|x-default)" href=")[^"]*/g, '$1' + url + file.replace('.html', '')).replace(/(hreflang="he" href=")[^"]*/, '$1' + url + 'he/' + file.replace('.html', ''))
-  .replaceAll('og-hero.jpg?v=2', 'og-' + file.replace('.html', '.jpg'))
+  .replaceAll('og-hero.jpg?v=3', 'og-' + file.replace('.html', '.jpg'))
   .replace(/(<meta property="og:image:alt" content=")[^"]*/, '$1' + desc)
   + `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@graph': [{ '@type': 'WebPage', '@id': url + file.replace('.html', ''), url: url + file.replace('.html', ''), name: title, description: desc, about: { '@id': url + '#org' } }, { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Home', item: url }, { '@type': 'ListItem', position: 2, name: title.split(' |')[0], item: url + file.replace('.html', '') }] }] })}</script>\n`;
 const css = cut('\nbody{margin:0;background:#1E332E}', '/* ---- About ---- */') + cut('/* ---- Contact ---- */', '</style>');
