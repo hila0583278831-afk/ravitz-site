@@ -31,7 +31,7 @@ export const RAW = [
   ['>ABOUT</text>', '>אודות</text>'],
   // the inner pages: hero lines
   ['The care every property receives.<br>And the comforts kept for our residences.', 'הטיפול שכל נכס מקבל.<br>והפינוקים השמורים לדירות שלנו.'],
-  ['One tower. Three private residences.<br>Each with extras of its own.', 'מגדל אחד. שלוש דירות פרטיות.<br>לכל אחת התוספות שלה.'],
+  ['Three private residences. One tower.<br>Each with extras of its own.', 'שלוש דירות פרטיות. מגדל אחד.<br>לכל אחד התוספות שלו.'],
   ['ALWAYS<br>INCLUDED', 'תמיד<br>כלול'],
   ['BEYOND THE<br>STANDARD', 'הרבה מעבר<br>לסטנדרט'],
   ['ONE MESSAGE.<br>WE ARRANGE IT.', 'שירות VIP<br>אקסטרה.'],
@@ -299,7 +299,7 @@ export const T = [
   ['Airport pickup', 'הסעה משדה התעופה'], ['Shopping and a full fridge', 'קניות ומקרר מלא'], ['Service staff', 'צוות שירות'], ['Private chef', 'שף פרטי'],
   ['In the building', 'בתוך הבניין'],
   // projects page
-  ['01 — RESIDENTIAL TOWER, JERUSALEM', '01 — מגדל מגורים, ירושלים'],
+  ['04 — RESIDENTIAL TOWER, JERUSALEM', '04 — מגדל מגורים, ירושלים'],
   ['Arched lobbies, a lounge, games rooms, a gym and a playroom, all inside the building.', 'לובים מקושתים, טרקלין, חדרי משחק, חדר כושר וחדר משחקים לילדים, הכול בתוך הבניין.'],
   ['The tower', 'המגדל'], ['Park &amp; city view', 'נוף לפארק ולעיר'], ['Typical floor lobby', 'לובי קומתי טיפוסי'], ['The entrance', 'הכניסה'], ['The lounge', 'הטרקלין'], ['The lobby', 'הלובי'],
   ['Games rooms', 'חדרי משחק'], ['Pilates &amp; gym', 'פילאטיס וחדר כושר'], ['Playroom', 'חדר משחקים לילדים'], ['Parking', 'חניה'],
@@ -311,7 +311,7 @@ export const T = [
   ['Light and heaters', 'תאורה ותנורי חימום'], ['For evenings that go on after dark.', 'לערבים שנמשכים גם אחרי החשכה.'],
   ['WALK THROUGH IT', 'לסיור במרפסת'],
   ['The sukkah terrace: rows of tables with white chairs on a long wooden deck under strips of light', 'מרפסת הסוכה: שורות שולחנות וכיסאות לבנים על דק עץ ארוך, תחת פסי אור'],
-  ['02 — PRIVATE RESIDENCE', '02 — דירה פרטית'], ['03 — PRIVATE RESIDENCE', '03 — דירה פרטית'], ['04 — PRIVATE RESIDENCE', '04 — דירה פרטית'],
+  ['02 — PRIVATE RESIDENCE', '02 — דירה פרטית'], ['03 — PRIVATE RESIDENCE', '03 — דירה פרטית'], ['01 — PRIVATE RESIDENCE', '01 — דירה פרטית'],
   ['RESIDENCE 1', 'דירה 1'], ['RESIDENCE 2', 'דירה 2'], ['RESIDENCE 3', 'דירה 3'], ['RESIDENCE', 'דירה'],
   ['Stone, dark wood and a slatted screen that separates the kitchen from the lounge.', 'אבן, עץ כהה ומחיצת רפפות שמפרידה בין המטבח לפינת הישיבה.'],
   ['Living room', 'סלון'], ['Kitchen', 'מטבח'], ['Lounge', 'פינת ישיבה'], ['Bedroom', 'חדר שינה'], ['En suite', 'חדר רחצה צמוד'], ['Shower', 'מקלחת'],

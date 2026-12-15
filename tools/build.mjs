@@ -76,9 +76,9 @@ page('services.html', { name: 'services', skip: 'included', word: 'SERVICES', ti
   desc: 'What RAVITZ includes for every property it manages in Jerusalem, and what it arranges on request for private apartments: airport pickup, a full fridge, service staff and a private chef.',
   label: 'Services: what RAVITZ does for every property, and what we arrange on request', bg: '<img class="svh-bg" src="assets/services/hero.jpg" alt="" fetchpriority="high">',
   text: 'The care every property receives.<br>And the comforts kept for our residences.', body: get('tools/services.html').replace('{{LOGO}}', () => logo) });
-page('projects.html', { name: 'projects', skip: 'spirit', word: 'PROJECTS', title: 'Projects | RAVITZ Property Management, Jerusalem',
+page('projects.html', { name: 'projects', skip: 'residence-1', word: 'PROJECTS', title: 'Projects | RAVITZ Property Management, Jerusalem',
   desc: 'Spirit Tower and three private residences in Jerusalem, managed by RAVITZ. Walk through every area and see what each project receives, including a sukkah terrace inside the tower.',
-  label: 'Projects: Spirit Tower and three private residences in Jerusalem', bg: pj.hero, text: 'One tower. Three private residences.<br>Each with extras of its own.', body: pj.body, tour });
+  label: 'Projects: Spirit Tower and three private residences in Jerusalem', bg: pj.hero, text: 'Three private residences. One tower.<br>Each with extras of its own.', body: pj.body, tour });
 
 // the Hebrew site: the same three pages, translated and right-to-left (tools/he.mjs, tools/he-build.mjs, tools/rtl.css)
 for (const f of ['index.html', 'services.html', 'projects.html']) hebrew(f, get(f), url);

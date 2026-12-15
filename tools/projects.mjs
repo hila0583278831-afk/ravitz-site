@@ -18,12 +18,27 @@ const strips = [1, 2, 3, 4, 5, 6, 7, 8].map((n) => `assets/projects/strip-${n}.w
 export const hero = `<div class="pjh" aria-hidden="true">${strips.map((s, i) => `<span style="--i:${i}"><img src="${s}" alt="" onload="this.parentNode.classList.add('in')"${i % 2 ? ' loading="lazy"' : ' fetchpriority="high"'}></span>`).join('')}</div>`;
 
 export const body = `
+${HOMES.map((h) => `
+<div class="dcw"><section class="sv pw pw-home${h.n % 2 ? '' : ' pw-dark'}" id="residence-${h.n}" aria-labelledby="pw-${h.k}">
+  <div class="pw-im sv-w">${pics(h.areas, h.first || 0)}</div>
+  <div class="pw-b">
+    <span class="sv-lab">0${h.n} — PRIVATE RESIDENCE</span>
+    <h2 class="sv-h sv-in" id="pw-${h.k}">RESIDENCE ${h.n}</h2>
+    <p class="sv-p">${h.text}</p>
+    ${list(h.k, 'Residence ' + h.n, h.areas, h.first || 0)}
+    <button type="button" class="sv-go" data-tour="${h.k}" aria-haspopup="dialog">TAKE THE TOUR</button>
+  </div>
+  <div class="pw-x">
+    <div><h3>INCLUDED</h3>${BASE('A monthly report')}</div>
+    <div class="pw-only"><h3>ON REQUEST</h3><ul><li><a href="services.html#request">Airport pickup</a></li><li><a href="services.html#request">A full fridge</a></li><li><a href="services.html#request">Service staff</a></li><li><a href="services.html#request">Private chef</a></li></ul><p>Billed separately.</p></div>
+  </div>
+</section></div>`).join('\n')}
 <div class="dcw"><section class="sv pw pw-full" id="spirit" aria-labelledby="pw-spirit">
   <div class="pw-st">
     <div class="pw-im">${pics(SPIRIT, 0)}</div>
     <div class="pw-sh" aria-hidden="true"></div>
     <div class="pw-b">
-      <div><span class="sv-lab">01 — RESIDENTIAL TOWER, JERUSALEM</span>
+      <div><span class="sv-lab">04 — RESIDENTIAL TOWER, JERUSALEM</span>
         <h2 class="sv-h gold" id="pw-spirit">SPIRIT <br>TOWER</h2>
         <p class="sv-p">Arched lobbies, a lounge, games rooms, a gym and a playroom, all inside the building.</p>
         <button type="button" class="sv-go sv-gold" data-tour="spirit" aria-haspopup="dialog">TAKE THE TOUR</button></div>
@@ -52,19 +67,4 @@ export const body = `
     </div>
   </div>
 </section></div>
-${HOMES.map((h) => `
-<div class="dcw"><section class="sv pw pw-home${h.n % 2 ? '' : ' pw-dark'}" id="residence-${h.n}" aria-labelledby="pw-${h.k}">
-  <div class="pw-im sv-w">${pics(h.areas, h.first || 0)}</div>
-  <div class="pw-b">
-    <span class="sv-lab">0${h.n + 1} — PRIVATE RESIDENCE</span>
-    <h2 class="sv-h sv-in" id="pw-${h.k}">RESIDENCE ${h.n}</h2>
-    <p class="sv-p">${h.text}</p>
-    ${list(h.k, 'Residence ' + h.n, h.areas, h.first || 0)}
-    <button type="button" class="sv-go" data-tour="${h.k}" aria-haspopup="dialog">TAKE THE TOUR</button>
-  </div>
-  <div class="pw-x">
-    <div><h3>INCLUDED</h3>${BASE('A monthly report')}</div>
-    <div class="pw-only"><h3>ON REQUEST</h3><ul><li><a href="services.html#request">Airport pickup</a></li><li><a href="services.html#request">A full fridge</a></li><li><a href="services.html#request">Service staff</a></li><li><a href="services.html#request">Private chef</a></li></ul><p>Billed separately.</p></div>
-  </div>
-</section></div>`).join('\n')}
 `;
