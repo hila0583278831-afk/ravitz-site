@@ -100,7 +100,7 @@ export const T = [
   // home: hero
   ['Luxury towers, residences and projects, managed down to the last detail.', 'מגדלי יוקרה, דירות ופרויקטים, מנוהלים עד הפרט האחרון.'],
   ['More than management. A lifestyle.', 'יותר מניהול. סגנון חיים.'],
-  ['Spirit Tower at dusk, the camera rising along the facade', 'מגדל ספיריט בשעת בין ערביים, המצלמה עולה לאורך החזית'],
+  ['A private residence in Jerusalem, the camera gliding from the dining area to the living room', 'דירה פרטית בירושלים, המצלמה נעה מפינת האוכל אל הסלון'],
   ['About', 'אודות'],
   ['Lobby lounge at Spirit Tower, Jerusalem', 'טרקלין הלובי במגדל ספיריט, ירושלים'],
   // home: expertise
