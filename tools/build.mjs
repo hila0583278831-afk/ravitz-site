@@ -44,7 +44,7 @@ const hero = (file, word, label, bg, text, skip) => `<a class="skip" href="#${sk
   <div class="svh-sh" aria-hidden="true"></div>
   ${grid}
   <div class="svh-w" aria-hidden="true">${letters(word)}</div>
-  <a class="svh-logo" href="./" aria-label="RAVITZ, home page"><span style="display: block; width: 100%"><img src="assets/ravitz-word.png" alt=""><svg class="lg-s" viewBox="0 0 948 78" aria-hidden="true" style="display: block; width: 100%; height: auto; margin-top: 7%; overflow: visible"><text x="0" y="66" textLength="948" lengthAdjust="spacing" fill="#EBCF9A" style="font-family: 'Ping HL', sans-serif; font-weight: 500; font-size: 71px">MANAGED TO PERFECTION</text></svg></span></a>
+  <a class="svh-logo" href="./" aria-label="RAVITZ, home page"><span style="display: block; width: 100%"><img src="assets/ravitz-word.png" alt=""><svg class="lg-s" viewBox="0 0 948 78" aria-hidden="true" style="display: block; width: 100%; height: auto; margin-top: 7%; overflow: visible"><text x="0" y="66" textLength="948" lengthAdjust="spacing" fill="#EBCF9A" style="font-family: 'Telem', sans-serif; font-weight: 500; font-size: 71px">MANAGED TO PERFECTION</text></svg></span></a>
   <p class="svh-st ui">${text}</p>
   <a class="svh-cta" href="#contact">Book a private meeting</a>
   ${chrome(file)}

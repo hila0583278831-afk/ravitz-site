@@ -43,16 +43,17 @@ main > .dcw{width:100%;container-type:inline-size;position:relative}
 .dcs{width:100%;height:100%}
 /* ---- Main ---- */
 
-@font-face{font-family:"Ping HL";src:url("assets/bb874b603b.woff2") format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"Telem";src:url("assets/telem-medium.woff2") format("woff2");font-weight:400 500;font-display:swap}
+@font-face{font-family:"Telem";src:url("assets/telem-bold.woff2") format("woff2");font-weight:700;font-display:swap}
 @font-face{font-family:"TelAviv Brutalist";src:url("assets/f249efd1f1.woff2") format("woff2");font-weight:700;font-display:block}
 body{margin:0;background:#05070B}
 a{color:#F4F1EA}a:hover{color:#E9CF97}
-.hg{container-type:inline-size;font-family:'Ping HL',sans-serif}
+.hg{container-type:inline-size;font-family:'Telem',sans-serif}
 @media (max-width:760px){
   #rv-burger:not(.mini){width:18vw !important;height:18vw !important;gap:8px !important}
   #rv-burger:not(.mini) > span:first-child{width:26px !important;gap:6px !important} #rv-burger:not(.mini) > span:last-child{font-size:10px !important;letter-spacing:.14em !important}
 }
-.skip{position:absolute;left:16px;top:-80px;z-index:999;padding:14px 22px;background:#C6A46A;color:#14231E !important;font-family:'Ping HL',sans-serif;font-size:16px}
+.skip{position:absolute;left:16px;top:-80px;z-index:999;padding:14px 22px;background:#C6A46A;color:#14231E !important;font-family:'Telem',sans-serif;font-size:16px}
 .skip:focus{top:16px}
 @media (max-width:760px){
   .hg:not(.svh){aspect-ratio:auto !important;height:150vw;max-height:86vh;max-height:86svh}
@@ -111,12 +112,12 @@ html{overflow-x:clip}
 }
 /* the language switch: in the menu, and in the hero beside the two pages */
 .lsw{font-size:0.95cqw;color:#A3A9AE;white-space:nowrap} .lsw a{color:#E9CF97;text-decoration:none;padding:6px 2px} .lsw a:hover{color:#fff;text-decoration:underline;text-underline-offset:4px} .lsw [aria-current]{color:#F4F1EA}
-.lsw-he{position:absolute;left:50%;top:0;width:12.5%;height:20%;z-index:2;display:flex;align-items:center;justify-content:center;font-family:'Ping HL',sans-serif;font-weight:500;font-size:max(14px,1.05cqw);letter-spacing:.04em;color:#F4F1EA;text-decoration:none;text-shadow:0 1px 10px rgba(0,0,0,.55);transition:background .4s ease,color .4s ease}
+.lsw-he{position:absolute;left:50%;top:0;width:12.5%;height:20%;z-index:2;display:flex;align-items:center;justify-content:center;font-family:'Telem',sans-serif;font-weight:500;font-size:max(14px,1.05cqw);letter-spacing:.04em;color:#F4F1EA;text-decoration:none;text-shadow:0 1px 10px rgba(0,0,0,.55);transition:background .4s ease,color .4s ease}
 .lsw-he:hover{background:#C2A468;color:#0B0E12;text-shadow:none} .lsw-he:focus-visible{outline-offset:-6px}
 @media (max-width:760px){ .lsw-he{left:auto;right:18vw;width:18vw;height:18vw;font-size:15px} }
 /* beside the menu button */
 .tnav{position:absolute;left:62.5%;top:0;width:25%;height:20%;display:grid;grid-template-columns:1fr 1fr;z-index:2}
-.tnav a{display:flex;align-items:center;justify-content:center;font-family:'Ping HL',sans-serif;font-weight:500;font-size:max(12px,.95cqw);letter-spacing:.12em;color:#F4F1EA;text-decoration:none;text-shadow:0 1px 10px rgba(0,0,0,.55);transition:background .4s ease,color .4s ease}
+.tnav a{display:flex;align-items:center;justify-content:center;font-family:'Telem',sans-serif;font-weight:500;font-size:max(12px,.95cqw);letter-spacing:.12em;color:#F4F1EA;text-decoration:none;text-shadow:0 1px 10px rgba(0,0,0,.55);transition:background .4s ease,color .4s ease}
 .tnav a:hover{background:#C2A468;color:#0B0E12;text-shadow:none}
 .tnav a[aria-current]{color:#E9CF97;text-decoration:underline;text-underline-offset:.6em}
 .tnav a[aria-current]:hover{color:#0B0E12}
@@ -140,7 +141,7 @@ html{overflow-x:clip}
   #rv-menu .mnum{font-size:max(12px,.85cqw) !important} #rv-menu .mcta{font-size:max(13px,.85cqw) !important} #rv-menu > div:last-child > span{font-size:max(13px,.95cqw) !important}
 }
 /* accessibility widget: a small, quiet button bottom-left that opens a panel of display options */
-.rva{position:fixed;left:20px;bottom:20px;z-index:960;font-family:'Ping HL',sans-serif}
+.rva{position:fixed;left:20px;bottom:20px;z-index:960;font-family:'Telem',sans-serif}
 .rvab{width:48px;height:48px;border-radius:50%;border:0;background:#1E332E;box-shadow:0 8px 24px rgba(8,16,13,.3),inset 0 0 0 1px rgba(198,164,106,.55);display:grid;place-items:center;cursor:pointer;opacity:.82;transition:opacity .3s,transform .3s}
 .rvab:hover,.rvab[aria-expanded="true"]{opacity:1;transform:scale(1.05)}
 .rvab svg{width:24px;height:24px;fill:#C6A46A}
@@ -183,11 +184,10 @@ html.a11y-text :is(main p,main li,main label,main td,main th,main blockquote,mai
 
 /* ---- Contact ---- */
 
-@font-face{font-family:"NewFont";src:url("assets/6c84735001.woff2") format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:"TelAviv Brutalist Regular";src:url("assets/f48350d134.woff2") format("woff2");font-weight:400;font-display:block}
 @font-face{font-family:"TelAviv Brutalist";src:url("assets/f249efd1f1.woff2") format("woff2");font-weight:700;font-display:block}
 body{margin:0}
-.sx{container-type:inline-size;position:relative;width:100%;overflow:clip;font-family:"NewFont",sans-serif}
+.sx{container-type:inline-size;position:relative;width:100%;overflow:clip;font-family:"Telem",sans-serif}
 .sx *{box-sizing:border-box}
 .grid{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 .spark{position:absolute;pointer-events:none;animation:tw 4s ease-in-out infinite}
@@ -222,7 +222,7 @@ body{background:#1E332E}
 .ktk{grid-column:1 / -1;font-size:max(12px,.9cqw);letter-spacing:.26em;color:#C6A46A}
 .ktf{display:flex;flex-direction:column;gap:.5cqw;font-size:max(12px,.8cqw);letter-spacing:.18em;color:rgba(239,235,227,.78)}
 .ktf.w{grid-column:1 / -1}
-.ktf input,.ktf select,.ktf textarea{all:unset;box-sizing:border-box;border-bottom:1px solid rgba(239,235,227,.28);padding:.55cqw 0;font-family:"NewFont",sans-serif;font-size:max(16px,1.1cqw);letter-spacing:0;color:#EFEBE3;transition:border-color .35s}
+.ktf input,.ktf select,.ktf textarea{all:unset;box-sizing:border-box;border-bottom:1px solid rgba(239,235,227,.28);padding:.55cqw 0;font-family:"Telem",sans-serif;font-size:max(16px,1.1cqw);letter-spacing:0;color:#EFEBE3;transition:border-color .35s}
 .ktf select option{color:#1E332E}
 .ktf input:focus,.ktf select:focus,.ktf textarea:focus{border-bottom-color:#C6A46A}
 .ktf textarea{resize:vertical;min-height:2.4em}
@@ -245,7 +245,7 @@ body{background:#1E332E}
 .ktlk:focus-visible{outline:2px solid #C6A46A;outline-offset:3px}
 .ktdlg{position:fixed;inset:0;z-index:1000;display:none;place-items:center;background:rgba(15,26,22,.82);backdrop-filter:blur(4px)}
 .ktdlg.on{display:grid}
-.ktdb{font-family:"NewFont",sans-serif;position:relative;box-sizing:border-box;width:min(760px,92vw);max-height:84vh;overflow:auto;padding:44px 48px;background:#EFEBE3;color:#1E332E;border-radius:6px;font-size:15px;line-height:1.65}
+.ktdb{font-family:"Telem",sans-serif;position:relative;box-sizing:border-box;width:min(760px,92vw);max-height:84vh;overflow:auto;padding:44px 48px;background:#EFEBE3;color:#1E332E;border-radius:6px;font-size:15px;line-height:1.65}
 .ktdb h3{margin:0 0 14px;font-family:"TelAviv Brutalist Regular",sans-serif;font-weight:400;font-size:24px;letter-spacing:.04em}
 .ktdb h4{margin:20px 0 4px;font-size:15px}
 .ktdb p{margin:0 0 8px}
@@ -326,7 +326,7 @@ html.calm .tsc-run{cursor:auto;touch-action:auto;overflow-x:auto;align-items:fle
 @media (max-width:760px), (max-width:1100px) and (orientation:portrait){ html.calm .fci{opacity:1 !important} }
 
 /* ---- shared by the inner pages: type, buttons, reveal, hero ---- */
-.sv{--gold:#C6A46A;position:relative;width:100%;font-family:"NewFont",sans-serif;overflow:clip}
+.sv{--gold:#C6A46A;position:relative;width:100%;font-family:"Telem",sans-serif;overflow:clip}
 .sv,.sv *{box-sizing:border-box}
 .sv h2,.sv h3,.sv p,.sv ol,.sv figure{margin:0;padding:0}
 .sv p{text-wrap:pretty}
@@ -464,7 +464,7 @@ html.calm .tsc-run{cursor:auto;touch-action:auto;overflow-x:auto;align-items:fle
 .svt .su td{box-shadow:-1px 0 0 #C6A46A}
 .svt .su td:last-child{border-radius:0 999px 999px 0}
 .svt .su td span::before{background:#14231E} .svt .su td.no span{color:rgba(20,35,30,.88)} .svt .su td.no span::before{background:#14231E}
-.svt .su a{display:block;width:max-content;max-width:100%;margin-top:.5em;font-family:"NewFont",sans-serif;font-size:clamp(14px,1.05cqw,20px);color:#14231E;text-underline-offset:4px}
+.svt .su a{display:block;width:max-content;max-width:100%;margin-top:.5em;font-family:"Telem",sans-serif;font-size:clamp(14px,1.05cqw,20px);color:#14231E;text-underline-offset:4px}
 .svt .su a:hover{text-decoration-thickness:2px}
 
 @media (max-width:760px){
@@ -550,23 +550,23 @@ html.a11y-still .svr figure img{transform:none}
 
   
   <div class="svh-w" aria-hidden="true"><svg viewBox="0 0 703 578" preserveAspectRatio="none" style="left:1.125%;--i:0"><text x="-31" y="578">S</text></svg><svg viewBox="0 0 625 578" preserveAspectRatio="none" style="left:13.625%;--i:1"><text x="-63" y="578">E</text></svg><svg viewBox="0 0 718 578" preserveAspectRatio="none" style="left:26.125%;--i:2"><text x="-63" y="578">R</text></svg><svg viewBox="0 0 859 578" preserveAspectRatio="none" style="left:38.625%;--i:3"><text x="0" y="578">V</text></svg><svg viewBox="0 0 171 578" preserveAspectRatio="none" style="left:54.88%;width:2.74%;--i:4"><text x="-63" y="578">I</text></svg><svg viewBox="0 0 735 578" preserveAspectRatio="none" style="left:63.625%;--i:5"><text x="-31" y="578">C</text></svg><svg viewBox="0 0 625 578" preserveAspectRatio="none" style="left:76.125%;--i:6"><text x="-63" y="578">E</text></svg><svg viewBox="0 0 703 578" preserveAspectRatio="none" style="left:88.625%;--i:7"><text x="-31" y="578">S</text></svg></div>
-  <a class="svh-logo" href="./" aria-label="RAVITZ, home page"><span style="display: block; width: 100%"><img src="assets/ravitz-word.png" alt=""><svg class="lg-s" viewBox="0 0 948 78" aria-hidden="true" style="display: block; width: 100%; height: auto; margin-top: 7%; overflow: visible"><text x="0" y="66" textLength="948" lengthAdjust="spacing" fill="#EBCF9A" style="font-family: 'Ping HL', sans-serif; font-weight: 500; font-size: 71px">MANAGED TO PERFECTION</text></svg></span></a>
+  <a class="svh-logo" href="./" aria-label="RAVITZ, home page"><span style="display: block; width: 100%"><img src="assets/ravitz-word.png" alt=""><svg class="lg-s" viewBox="0 0 948 78" aria-hidden="true" style="display: block; width: 100%; height: auto; margin-top: 7%; overflow: visible"><text x="0" y="66" textLength="948" lengthAdjust="spacing" fill="#EBCF9A" style="font-family: 'Telem', sans-serif; font-weight: 500; font-size: 71px">MANAGED TO PERFECTION</text></svg></span></a>
   <p class="svh-st ui">The care every property receives.<br>And the comforts kept for our residences.</p>
   <a class="svh-cta" href="#contact">Book a private meeting</a>
   <!-- MENU: full right half, opens from the burger in the top-right cell -->
   <div id="rv-menu" data-bind-class="menuClass" role="dialog" aria-modal="true" aria-label="Menu" style="position: fixed; top: 0; right: 0; width: 50vw; height: 100vh; z-index: 940; padding-top: 11cqw !important; background: #1E332E; box-sizing: border-box; padding: 11cqw 4cqw 3cqw 5cqw; display: flex; flex-direction: column; justify-content: space-between">
     <nav aria-label="Main" style="display: flex; flex-direction: column">
-      <a class="mi mlink" href="./#about" data-on-click="go" style="display: flex; align-items: baseline; gap: 1.4cqw; padding: 0.55cqw 0; border-top: 1px solid rgba(241,235,221,0.14); text-decoration: none; color: #F1EBDD; font-family: 'TelAviv Brutalist', sans-serif; font-weight: 700; font-size: 2.5cqw; line-height: 1.1"><span class="mnum" style="font-family: 'Ping HL', sans-serif; font-weight: 500; font-size: 0.85cqw; color: #A3A9AE">01</span>ABOUT</a>
-      <a class="mi mlink" href="./#expertise" data-on-click="go" style="display: flex; align-items: baseline; gap: 1.4cqw; padding: 0.55cqw 0; border-top: 1px solid rgba(241,235,221,0.14); text-decoration: none; color: #F1EBDD; font-family: 'TelAviv Brutalist', sans-serif; font-weight: 700; font-size: 2.5cqw; line-height: 1.1"><span class="mnum" style="font-family: 'Ping HL', sans-serif; font-weight: 500; font-size: 0.85cqw; color: #A3A9AE">02</span>EXPERTISE</a>
-      <a class="mi mlink" href="services.html" aria-current="page" style="display: flex; align-items: baseline; gap: 1.4cqw; padding: 0.55cqw 0; border-top: 1px solid rgba(241,235,221,0.14); text-decoration: none; color: #F1EBDD; font-family: 'TelAviv Brutalist', sans-serif; font-weight: 700; font-size: 2.5cqw; line-height: 1.1"><span class="mnum" style="font-family: 'Ping HL', sans-serif; font-weight: 500; font-size: 0.85cqw; color: #A3A9AE">03</span>SERVICES</a>
-      <a class="mi mlink" href="projects.html" style="display: flex; align-items: baseline; gap: 1.4cqw; padding: 0.55cqw 0; border-top: 1px solid rgba(241,235,221,0.14); text-decoration: none; color: #F1EBDD; font-family: 'TelAviv Brutalist', sans-serif; font-weight: 700; font-size: 2.5cqw; line-height: 1.1"><span class="mnum" style="font-family: 'Ping HL', sans-serif; font-weight: 500; font-size: 0.85cqw; color: #A3A9AE">04</span>PROJECTS</a>
-      <a class="mi mlink" href="./#property-types" data-on-click="go" style="display: flex; align-items: baseline; gap: 1.4cqw; padding: 0.55cqw 0; border-top: 1px solid rgba(241,235,221,0.14); text-decoration: none; color: #F1EBDD; font-family: 'TelAviv Brutalist', sans-serif; font-weight: 700; font-size: 2.5cqw; line-height: 1.1"><span class="mnum" style="font-family: 'Ping HL', sans-serif; font-weight: 500; font-size: 0.85cqw; color: #A3A9AE">05</span>PROPERTY TYPES</a>
-      <a class="mi mlink" href="./#peace-of-mind" data-on-click="go" style="display: flex; align-items: baseline; gap: 1.4cqw; padding: 0.55cqw 0; border-top: 1px solid rgba(241,235,221,0.14); text-decoration: none; color: #F1EBDD; font-family: 'TelAviv Brutalist', sans-serif; font-weight: 700; font-size: 2.5cqw; line-height: 1.1"><span class="mnum" style="font-family: 'Ping HL', sans-serif; font-weight: 500; font-size: 0.85cqw; color: #A3A9AE">06</span>PEACE OF MIND</a>
-      <a class="mi mlink" href="./#testimonials" data-on-click="go" style="display: flex; align-items: baseline; gap: 1.4cqw; padding: 0.55cqw 0; border-top: 1px solid rgba(241,235,221,0.14); text-decoration: none; color: #F1EBDD; font-family: 'TelAviv Brutalist', sans-serif; font-weight: 700; font-size: 2.5cqw; line-height: 1.1"><span class="mnum" style="font-family: 'Ping HL', sans-serif; font-weight: 500; font-size: 0.85cqw; color: #A3A9AE">07</span>TESTIMONIALS</a>
-      <a class="mi mlink" href="#contact" data-on-click="go" style="display: flex; align-items: baseline; gap: 1.4cqw; padding: 0.55cqw 0; border-top: 1px solid rgba(241,235,221,0.14); border-bottom: 1px solid rgba(241,235,221,0.14); text-decoration: none; color: #F1EBDD; font-family: 'TelAviv Brutalist', sans-serif; font-weight: 700; font-size: 2.5cqw; line-height: 1.1"><span class="mnum" style="font-family: 'Ping HL', sans-serif; font-weight: 500; font-size: 0.85cqw; color: #A3A9AE">08</span>CONTACT</a>
+      <a class="mi mlink" href="./#about" data-on-click="go" style="display: flex; align-items: baseline; gap: 1.4cqw; padding: 0.55cqw 0; border-top: 1px solid rgba(241,235,221,0.14); text-decoration: none; color: #F1EBDD; font-family: 'TelAviv Brutalist', sans-serif; font-weight: 700; font-size: 2.5cqw; line-height: 1.1"><span class="mnum" style="font-family: 'Telem', sans-serif; font-weight: 500; font-size: 0.85cqw; color: #A3A9AE">01</span>ABOUT</a>
+      <a class="mi mlink" href="./#expertise" data-on-click="go" style="display: flex; align-items: baseline; gap: 1.4cqw; padding: 0.55cqw 0; border-top: 1px solid rgba(241,235,221,0.14); text-decoration: none; color: #F1EBDD; font-family: 'TelAviv Brutalist', sans-serif; font-weight: 700; font-size: 2.5cqw; line-height: 1.1"><span class="mnum" style="font-family: 'Telem', sans-serif; font-weight: 500; font-size: 0.85cqw; color: #A3A9AE">02</span>EXPERTISE</a>
+      <a class="mi mlink" href="services.html" aria-current="page" style="display: flex; align-items: baseline; gap: 1.4cqw; padding: 0.55cqw 0; border-top: 1px solid rgba(241,235,221,0.14); text-decoration: none; color: #F1EBDD; font-family: 'TelAviv Brutalist', sans-serif; font-weight: 700; font-size: 2.5cqw; line-height: 1.1"><span class="mnum" style="font-family: 'Telem', sans-serif; font-weight: 500; font-size: 0.85cqw; color: #A3A9AE">03</span>SERVICES</a>
+      <a class="mi mlink" href="projects.html" style="display: flex; align-items: baseline; gap: 1.4cqw; padding: 0.55cqw 0; border-top: 1px solid rgba(241,235,221,0.14); text-decoration: none; color: #F1EBDD; font-family: 'TelAviv Brutalist', sans-serif; font-weight: 700; font-size: 2.5cqw; line-height: 1.1"><span class="mnum" style="font-family: 'Telem', sans-serif; font-weight: 500; font-size: 0.85cqw; color: #A3A9AE">04</span>PROJECTS</a>
+      <a class="mi mlink" href="./#property-types" data-on-click="go" style="display: flex; align-items: baseline; gap: 1.4cqw; padding: 0.55cqw 0; border-top: 1px solid rgba(241,235,221,0.14); text-decoration: none; color: #F1EBDD; font-family: 'TelAviv Brutalist', sans-serif; font-weight: 700; font-size: 2.5cqw; line-height: 1.1"><span class="mnum" style="font-family: 'Telem', sans-serif; font-weight: 500; font-size: 0.85cqw; color: #A3A9AE">05</span>PROPERTY TYPES</a>
+      <a class="mi mlink" href="./#peace-of-mind" data-on-click="go" style="display: flex; align-items: baseline; gap: 1.4cqw; padding: 0.55cqw 0; border-top: 1px solid rgba(241,235,221,0.14); text-decoration: none; color: #F1EBDD; font-family: 'TelAviv Brutalist', sans-serif; font-weight: 700; font-size: 2.5cqw; line-height: 1.1"><span class="mnum" style="font-family: 'Telem', sans-serif; font-weight: 500; font-size: 0.85cqw; color: #A3A9AE">06</span>PEACE OF MIND</a>
+      <a class="mi mlink" href="./#testimonials" data-on-click="go" style="display: flex; align-items: baseline; gap: 1.4cqw; padding: 0.55cqw 0; border-top: 1px solid rgba(241,235,221,0.14); text-decoration: none; color: #F1EBDD; font-family: 'TelAviv Brutalist', sans-serif; font-weight: 700; font-size: 2.5cqw; line-height: 1.1"><span class="mnum" style="font-family: 'Telem', sans-serif; font-weight: 500; font-size: 0.85cqw; color: #A3A9AE">07</span>TESTIMONIALS</a>
+      <a class="mi mlink" href="#contact" data-on-click="go" style="display: flex; align-items: baseline; gap: 1.4cqw; padding: 0.55cqw 0; border-top: 1px solid rgba(241,235,221,0.14); border-bottom: 1px solid rgba(241,235,221,0.14); text-decoration: none; color: #F1EBDD; font-family: 'TelAviv Brutalist', sans-serif; font-weight: 700; font-size: 2.5cqw; line-height: 1.1"><span class="mnum" style="font-family: 'Telem', sans-serif; font-weight: 500; font-size: 0.85cqw; color: #A3A9AE">08</span>CONTACT</a>
     </nav>
     <div style="display: flex; align-items: center; justify-content: space-between; gap: 2cqw">
-      <a class="mcta" href="#contact" data-on-click="go" style="display: inline-flex; align-items: center; gap: 0.8cqw; min-height: 44px; box-sizing: border-box; padding: 0.75cqw 2cqw 0.75cqw 1.4cqw; border: 1px solid rgba(194,164,104,0.85); border-radius: 0 999px 999px 0; background: transparent; color: #F1EBDD; text-decoration: none; font-family: 'Ping HL', sans-serif; font-weight: 500; font-size: 0.85cqw; letter-spacing: 0.12em">BOOK A PRIVATE MEETING <span aria-hidden="true" style="color: #C2A468">→</span></a>
+      <a class="mcta" href="#contact" data-on-click="go" style="display: inline-flex; align-items: center; gap: 0.8cqw; min-height: 44px; box-sizing: border-box; padding: 0.75cqw 2cqw 0.75cqw 1.4cqw; border: 1px solid rgba(194,164,104,0.85); border-radius: 0 999px 999px 0; background: transparent; color: #F1EBDD; text-decoration: none; font-family: 'Telem', sans-serif; font-weight: 500; font-size: 0.85cqw; letter-spacing: 0.12em">BOOK A PRIVATE MEETING <span aria-hidden="true" style="color: #C2A468">→</span></a>
       <span class="lsw"><span aria-current="true">EN</span> / <a href="he/services.html" lang="he" hreflang="he" aria-label="עב, גרסה בעברית">עב</a></span>
     </div>
   </div>
@@ -599,7 +599,7 @@ html.a11y-still .svr figure img{transform:none}
       <span class="bl b2" style="width: 100%"></span>
       <span class="bl b3" style="width: 60%"></span>
     </span>
-    <span style="font-family: 'Ping HL', sans-serif; font-size: 0.75cqw; letter-spacing: 0.22em; color: #F1EBDD"><span data-text="burgerText"></span></span>
+    <span style="font-family: 'Telem', sans-serif; font-size: 0.75cqw; letter-spacing: 0.22em; color: #F1EBDD"><span data-text="burgerText"></span></span>
   </button>
 
 </section>
@@ -1007,7 +1007,7 @@ DC.mount(document.querySelector('[data-sec="Contact"]'), Component);
 </script>
 <!-- WHATSAPP: bottom-right (the accessibility button sits bottom-left; on every screen size) -->
 <style>
-.wafab{position:fixed;right:20px;bottom:calc(20px + env(safe-area-inset-bottom));z-index:955;display:flex;align-items:center;flex-direction:row-reverse;gap:10px;text-decoration:none;font-family:"NewFont",sans-serif;transition:opacity .35s,transform .35s}
+.wafab{position:fixed;right:20px;bottom:calc(20px + env(safe-area-inset-bottom));z-index:955;display:flex;align-items:center;flex-direction:row-reverse;gap:10px;text-decoration:none;font-family:"Telem",sans-serif;transition:opacity .35s,transform .35s}
 .wafab-i{display:grid;place-items:center;width:56px;height:56px;border-radius:50%;background:#C6A46A;box-shadow:0 10px 28px rgba(8,16,13,.35),inset 0 0 0 1px rgba(255,255,255,.18);transition:transform .35s cubic-bezier(.2,.8,.2,1),background .35s}
 .wafab-i svg{width:28px;height:28px;fill:#15241F}
 .wafab-l{padding:9px 14px;border-radius:999px;background:#1E332E;box-shadow:0 8px 22px rgba(8,16,13,.3),inset 0 0 0 1px rgba(198,164,106,.55);font-size:11px;letter-spacing:.24em;color:#EFEBE3;white-space:nowrap;opacity:0;transform:translateX(8px);pointer-events:none;transition:opacity .35s,transform .45s cubic-bezier(.2,.8,.2,1)}

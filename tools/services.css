@@ -91,7 +91,7 @@
 .svt .su td{box-shadow:-1px 0 0 #C6A46A}
 .svt .su td:last-child{border-radius:0 999px 999px 0}
 .svt .su td span::before{background:#14231E} .svt .su td.no span{color:rgba(20,35,30,.88)} .svt .su td.no span::before{background:#14231E}
-.svt .su a{display:block;width:max-content;max-width:100%;margin-top:.5em;font-family:"NewFont",sans-serif;font-size:clamp(14px,1.05cqw,20px);color:#14231E;text-underline-offset:4px}
+.svt .su a{display:block;width:max-content;max-width:100%;margin-top:.5em;font-family:"Telem",sans-serif;font-size:clamp(14px,1.05cqw,20px);color:#14231E;text-underline-offset:4px}
 .svt .su a:hover{text-decoration-thickness:2px}
 
 @media (max-width:760px){

@@ -130,5 +130,5 @@ html[dir="rtl"] body{text-align:right}
 /* home hero statement: on the right, under the word (cols 4-7 instead of 2-5) */
 @media (min-width:1101px), (min-width:761px) and (orientation:landscape){ [dir="rtl"] .hero-st{left:37.5% !important} }
 /* services "beyond": "only for private apartments" as a heading of its own, above the gold heading */
-[dir="rtl"] .sv-only{margin:.55em 0 .2em;font-family:'Ping HL',sans-serif;font-weight:700;font-size:max(26px,2.6cqw);line-height:1.1;letter-spacing:0;color:#F4F1EA}
+[dir="rtl"] .sv-only{margin:.55em 0 .2em;font-family:'Telem',sans-serif;font-weight:700;font-size:max(26px,2.6cqw);line-height:1.1;letter-spacing:0;color:#F4F1EA}
 @media (max-width:760px), (max-width:1100px) and (orientation:portrait){ [dir="rtl"] .tsqm{right:auto;left:15px} [dir="rtl"] .tshl{padding:0 0 0 26px} [dir="rtl"] .tsq figcaption{padding:8px 0 0 70px} [dir="rtl"] .tsm{right:auto;left:-8px} }

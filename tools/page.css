@@ -1,5 +1,5 @@
 /* ---- shared by the inner pages: type, buttons, reveal, hero ---- */
-.sv{--gold:#C6A46A;position:relative;width:100%;font-family:"NewFont",sans-serif;overflow:clip}
+.sv{--gold:#C6A46A;position:relative;width:100%;font-family:"Telem",sans-serif;overflow:clip}
 .sv,.sv *{box-sizing:border-box}
 .sv h2,.sv h3,.sv p,.sv ol,.sv figure{margin:0;padding:0}
 .sv p{text-wrap:pretty}
